@@ -1,7 +1,9 @@
-// Route table. Journal is a placeholder until phase 4.
+// Route table. Journal is a placeholder until phase 4. Settings is behind
+// the gear, the last header button.
 
 import { combineView } from './views/combine';
 import { elementView } from './views/element';
+import { settingsView } from './views/settings';
 import { tableView } from './views/table';
 
 function placeholder(title: string, body: string, phase: number): () => HTMLElement {
@@ -25,6 +27,7 @@ export const views = {
   element: (params: string[]) => elementView(params[0]),
   combine: (params: string[]) => combineView(params),
   journal: placeholder('Journal', 'Every compound you discover and every hypothesis you write is collected here.', 4),
+  settings: () => settingsView(),
 } satisfies Record<string, (params: string[]) => HTMLElement>;
 
 export type Route = keyof typeof views;

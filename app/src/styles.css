@@ -147,7 +147,6 @@ a {
 }
 
 .header-inner,
-.tabs,
 #view,
 .app-footer {
   width: 100%;
@@ -161,21 +160,29 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px;
   min-height: 56px;
 }
 
+/* Icon, name and version: one button that reloads the app. */
 .brand {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
   min-height: var(--tap);
+  padding: 0;
+  border: 0;
+  background: none;
   color: inherit;
-  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .logo-mark {
   display: block;
+  flex: none;
   border-radius: 6px;
 }
 
@@ -191,49 +198,72 @@ a {
   font-variant-numeric: tabular-nums;
 }
 
-.icon-btn {
-  min-width: var(--tap);
-  min-height: var(--tap);
-  border: 1px solid #3a4148;
-  border-radius: var(--radius);
-  background: transparent;
-  color: var(--header-ink);
-  padding: 0 12px;
-  font: inherit;
-  font-weight: 600;
-  line-height: 1;
-  white-space: nowrap;
-  cursor: pointer;
-}
-
-.icon-btn:active {
-  background: #2a3036;
-}
-
-/* ---- Tabs ---------------------------------------------------------------- */
+/* ---- Header pages -------------------------------------------------------- */
+/* Table (the start), Combine, Journal, then Settings last. The current page
+   is a soft amber pill with a bold label, so it never relies on colour alone. */
 
 .tabs {
   display: flex;
-  gap: 4px;
+  gap: 2px;
+  flex: none;
 }
 
 .tab {
-  flex: 1 1 0;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
+  min-width: var(--tap);
   min-height: var(--tap);
-  padding: 0 12px;
-  color: var(--header-muted);
+  padding: 0;
+  border-radius: 999px;
+  color: #c9ced3;
   text-decoration: none;
   font-weight: 500;
-  border-bottom: 3px solid transparent;
 }
 
 .tab[aria-current='page'] {
-  color: var(--header-ink);
+  background: #3b2f16;
+  color: #f5b638;
   font-weight: 700;
-  border-bottom-color: var(--highlight);
+}
+
+.tab-icon {
+  flex: none;
+}
+
+.tab-label {
+  display: none;
+}
+
+/* Phones: room for the full name and version beside four icons. */
+@media (max-width: 719px) {
+  .brand {
+    gap: 7px;
+  }
+
+  .logo-mark {
+    width: 26px;
+    height: 26px;
+  }
+
+  .wordmark {
+    font-size: 1.1rem;
+  }
+
+  .tabs {
+    gap: 0;
+  }
+}
+
+@media (min-width: 720px) {
+  .tab {
+    padding: 0 14px;
+  }
+
+  .tab-label {
+    display: inline;
+  }
 }
 
 /* ---- Content ------------------------------------------------------------- */

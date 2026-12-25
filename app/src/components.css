@@ -332,6 +332,11 @@
   color: var(--surface);
 }
 
+/* Settings: the colour-mode choice uses the same control, with words. */
+.theme-picker .unit-btn {
+  padding: 0 18px;
+}
+
 /* ---- The atom -------------------------------------------------------------- */
 
 .atom-figure {

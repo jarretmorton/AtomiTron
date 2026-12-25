@@ -92,10 +92,8 @@ describe('3D atom layout', () => {
 });
 
 describe('color mode setting', () => {
-  it('steps System, Light, Dark and back to System', async () => {
-    const { nextSetting } = await import('../app/src/theme');
-    expect(nextSetting('system')).toBe('light');
-    expect(nextSetting('light')).toBe('dark');
-    expect(nextSetting('dark')).toBe('system');
+  it('offers Light, Dark and System, in that order', async () => {
+    const { THEME_OPTIONS } = await import('../app/src/theme');
+    expect(THEME_OPTIONS.map((o) => o.value)).toEqual(['light', 'dark', 'system']);
   });
 });

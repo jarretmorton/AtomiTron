@@ -289,12 +289,26 @@ the same shell model: [app/src/ui/atom3d.ts](../app/src/ui/atom3d.ts).
   nucleons) was checked in a headless browser: it's dense but renders. Worth
   a spin on the iPad to check it stays smooth.
 
-## Color mode: System, Light, Dark
+## Header and Settings (2026-12-25)
 
-Since 2026-11-15 the header button shows the current color mode and steps
-System → Light → Dark ([app/src/theme.ts](../app/src/theme.ts)). System
-follows the iPad's own setting and is the default; choosing it clears the
-saved choice. Checked in headless Chromium, not yet on the real iPad.
+The header is now one row, the shared "Utility" banner used by Rock ID,
+Addonaut and AlphaBrick:
+
+- The icon, name and version are one button. A tap reloads the app, so a
+  new version arrives without closing it.
+- Table (the start page), Combine and Journal moved up from the second row
+  into the banner as icons, with **Settings** (the gear) last. Names show
+  from 720px wide, so on the iPad mini in portrait (744px) they're shown.
+- The current page is a soft amber pill with a bold label, so it doesn't
+  rely on colour alone.
+
+**Color mode moved into Settings** ([app/src/views/settings.ts](../app/src/views/settings.ts)):
+Light, Dark and System as one control, with System the default. Choosing
+System clears the saved choice, as before. About sits at the bottom of
+Settings with the version. Settings holds UI choices only, no facts.
+
+This was a UI change between phases, made at the user's request. Checked in
+headless Chromium at 390px and 744px, light and dark; not yet on the real iPad.
 
 ## The version number counts itself
 
