@@ -301,6 +301,8 @@ Addonaut and AlphaBrick:
   from 720px wide, so on the iPad mini in portrait (744px) they're shown.
 - The current page is a soft amber pill with a bold label, so it doesn't
   rely on colour alone.
+- The name and version share one text baseline, as in Rock ID
+  (2026-12-25).
 
 **Color mode moved into Settings** ([app/src/views/settings.ts](../app/src/views/settings.ts)):
 Light, Dark and System as one control, with System the default. Choosing

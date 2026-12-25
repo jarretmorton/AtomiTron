@@ -192,7 +192,14 @@ a {
   letter-spacing: 0.01em;
 }
 
+/* Name and version are one line of text, so they share a baseline (as in RockID). */
+.brand-text {
+  min-width: 0;
+  white-space: nowrap;
+}
+
 .version-tag {
+  margin-left: 2px;
   font-size: 0.75rem;
   color: var(--header-muted);
   font-variant-numeric: tabular-nums;
