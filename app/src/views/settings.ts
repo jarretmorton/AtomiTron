@@ -1,0 +1,50 @@
+// Settings (behind the gear, always the last header button). Colour mode
+// lives here rather than in the header, and About sits at the bottom.
+
+import { el } from '../ui/fact';
+import { THEME_OPTIONS, currentTheme, setTheme } from '../theme';
+
+function themePicker(): HTMLElement {
+  const wrap = el('div', 'unit-picker theme-picker');
+  wrap.setAttribute('role', 'group');
+  wrap.setAttribute('aria-label', 'Color mode');
+  const buttons = THEME_OPTIONS.map(({ value, name }) => {
+    const b = el('button', 'unit-btn', name);
+    b.type = 'button';
+    b.dataset.value = value;
+    b.addEventListener('click', () => {
+      setTheme(value);
+      sync();
+    });
+    return b;
+  });
+  const sync = () => {
+    const now = currentTheme();
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.value === now));
+  };
+  sync();
+  wrap.append(...buttons);
+  return wrap;
+}
+
+export function settingsView(): HTMLElement {
+  const section = el('section', 'settings-view');
+  const h1 = el('h1', undefined, 'Settings');
+
+  const look = el('div', 'card');
+  look.append(
+    el('h2', undefined, 'Color mode'),
+    themePicker(),
+    el('p', 'fact-note', "System follows the iPad's own Light or Dark setting."),
+  );
+
+  const about = el('div', 'card');
+  about.append(
+    el('h2', undefined, 'About'),
+    el('p', undefined, `AtomiTron v${__APP_VERSION__}`),
+    el('p', 'fact-note', 'Tap the AtomiTron name at the top to reload and get the newest version.'),
+  );
+
+  section.append(h1, look, about);
+  return section;
+}

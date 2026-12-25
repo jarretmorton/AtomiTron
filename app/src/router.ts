@@ -1,11 +1,11 @@
-// Hash routing (#/table, #/element/Na, #/combine, #/journal). GitHub Pages has
+// Hash routing (#/table, #/element/Na, #/combine, #/journal, #/settings). GitHub Pages has
 // no fallback for single-page apps, so path-based routes would 404 on reload.
 
 import { views, type Route } from './views';
 
 const DEFAULT: Route = 'table';
-/** Which tab is highlighted for each route. */
-const TAB: Record<Route, string> = { table: 'table', element: 'table', combine: 'combine', journal: 'journal' };
+/** Which header button is highlighted for each route. */
+const TAB: Record<Route, string> = { table: 'table', element: 'table', combine: 'combine', journal: 'journal', settings: 'settings' };
 
 function parse(hash: string): { route: Route; params: string[] } {
   const [name, ...params] = hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
