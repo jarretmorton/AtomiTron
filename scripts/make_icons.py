@@ -1,8 +1,15 @@
 """Generate the app icons from one geometry, so the vector and rasters can't diverge.
 
 Writes app/public/icon.svg (the master, also the header mark),
-app/public/favicon-32.png and app/public/apple-touch-icon.png (180x180,
-because iOS ignores SVG icons for Add to Home Screen).
+app/public/favicon-32.png, app/public/apple-touch-icon.png (180x180,
+because iOS ignores SVG icons for Add to Home Screen), and
+app/public/icon-android-192.png and -512.png for the web app manifest.
+
+Android masks a home-screen icon (circle, squircle, ...), so the Android
+icons draw the same mark scaled down about the centre until its furthest ink
+(the outer electrons) is 0.355 of the tile width from the centre. Android's
+maskable safe zone is a circle of radius 0.40, so nothing is clipped; the
+manifest declares them "any maskable".
 
 The mark is a Bohr-model carbon atom: nucleus, two shells, and 2 + 4
 electrons, on the header's ink tile. The colors are Okabe-Ito orange
@@ -57,14 +64,20 @@ def svg() -> str:
     return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">' + "".join(parts) + "</svg>\n"
 
 
-def png(size: int, path: Path) -> None:
+# The furthest ink from the centre, in viewBox units: the outer electrons.
+INK_R = max(r for r, _ in SHELLS) + ELECTRON_R
+ANDROID_INK = 0.355  # of the tile width
+
+
+def png(size: int, path: Path, scale: float = 1.0) -> None:
     ss = 8  # supersample, then downscale for clean anti-aliasing
-    s = size * ss / 100
+    s = size * ss / 100 * scale
+    o = size * ss * (1 - scale) / 2  # keeps the scaled mark centred
     img = Image.new("RGB", (size * ss, size * ss), TILE)
     d = ImageDraw.Draw(img)
 
     def circle(cx, cy, r, fill=None, outline=None, width=0):
-        d.ellipse([(cx - r) * s, (cy - r) * s, (cx + r) * s, (cy + r) * s],
+        d.ellipse([o + (cx - r) * s, o + (cy - r) * s, o + (cx + r) * s, o + (cy + r) * s],
                   fill=fill, outline=outline, width=round(width * s))
 
     for r, _ in SHELLS:  # PIL draws the outline inward, so offset by half the stroke
@@ -80,4 +93,6 @@ if __name__ == "__main__":
     (OUT / "icon.svg").write_text(svg(), encoding="utf-8", newline="\n")
     png(32, OUT / "favicon-32.png")
     png(180, OUT / "apple-touch-icon.png")
+    for size in (192, 512):
+        png(size, OUT / f"icon-android-{size}.png", scale=ANDROID_INK * 100 / INK_R)
     print("wrote", ", ".join(p.name for p in sorted(OUT.iterdir())))
