@@ -20,6 +20,10 @@
 <link rel="icon" type="image/svg+xml" href="/icon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- The manifest makes the app installable (Chrome needs one, with 192 and
+     512px icons, to offer Install); its scope is this folder only, so it
+     claims none of the other apps on this origin. -->
+<link rel="manifest" href="/manifest.webmanifest">
 <script>
   // Apply a saved Light or Dark choice before first paint, to avoid a flash.
   // No saved choice means System: follow the device.

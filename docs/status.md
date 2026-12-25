@@ -309,6 +309,16 @@ Light, Dark and System as one control, with System the default. Choosing
 System clears the saved choice, as before. About sits at the bottom of
 Settings with the version. Settings holds UI choices only, no facts.
 
+**Installable as a web app** (2026-12-25): Chrome showed "This app cannot be
+installed" because there was no web app manifest.
+[app/public/manifest.webmanifest](../app/public/manifest.webmanifest) now
+gives the name, standalone display and a scope of this folder only (Rock ID
+and the others share the origin). `scripts/make_icons.py` also writes
+`icon-android-192.png` and `-512.png`: the same mark, scaled so the outer
+electrons sit 0.355 of the width from the centre, inside Android's maskable
+safe circle. No orientation lock, since portrait and landscape both matter.
+Chromium reports no installability errors; not yet installed on a real device.
+
 This was a UI change between phases, made at the user's request. Checked in
 headless Chromium at 390px and 744px, light and dark; not yet on the real iPad.
 
