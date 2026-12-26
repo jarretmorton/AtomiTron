@@ -308,6 +308,9 @@ Addonaut and AlphaBrick:
 Light, Dark and System as one control, with System the default. Choosing
 System clears the saved choice, as before. About sits at the bottom of
 Settings with the version. Settings holds UI choices only, no facts.
+The setting was renamed **Appearance** on 2026-12-26, the name every app now
+uses (Jarret's app style guide). About is now folded, last in Settings, and
+holds the line naming the three sources, which was a footer on every page.
 
 **Installable as a web app** (2026-12-25): Chrome showed "This app cannot be
 installed" because there was no web app manifest.

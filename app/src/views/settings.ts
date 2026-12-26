@@ -1,5 +1,5 @@
-// Settings (behind the gear, always the last header button). Colour mode
-// lives here rather than in the header, and About sits at the bottom.
+// Settings (behind the gear, always the last header button). Appearance
+// (light or dark) lives here rather than in the header, and About sits at the bottom.
 
 import { el } from '../ui/fact';
 import { THEME_OPTIONS, currentTheme, setTheme } from '../theme';
@@ -7,7 +7,7 @@ import { THEME_OPTIONS, currentTheme, setTheme } from '../theme';
 function themePicker(): HTMLElement {
   const wrap = el('div', 'unit-picker theme-picker');
   wrap.setAttribute('role', 'group');
-  wrap.setAttribute('aria-label', 'Color mode');
+  wrap.setAttribute('aria-label', 'Appearance');
   const buttons = THEME_OPTIONS.map(({ value, name }) => {
     const b = el('button', 'unit-btn', name);
     b.type = 'button';
@@ -33,16 +33,35 @@ export function settingsView(): HTMLElement {
 
   const look = el('div', 'card');
   look.append(
-    el('h2', undefined, 'Color mode'),
+    el('h2', undefined, 'Appearance'),
     themePicker(),
     el('p', 'fact-note', "System follows the iPad's own Light or Dark setting."),
   );
 
-  const about = el('div', 'card');
+  // About is always last in Settings, folded.
+  const about = el('details', 'card about');
+  const sources = el('p', 'about-sources');
+  const link = (href: string, name: string) => {
+    const a = el('a', undefined, name);
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    return a;
+  };
+  sources.append(
+    'Every fact links to its source: ',
+    link('https://pubchem.ncbi.nlm.nih.gov/', 'PubChem'),
+    ', ',
+    link('https://webbook.nist.gov/', 'NIST Chemistry WebBook'),
+    ', or ',
+    link('https://chem.libretexts.org/', 'LibreTexts Chemistry'),
+    '.',
+  );
   about.append(
-    el('h2', undefined, 'About'),
+    el('summary', undefined, 'About'),
     el('p', undefined, `AtomiTron v${__APP_VERSION__}`),
     el('p', 'fact-note', 'Tap the AtomiTron name at the top to reload and get the newest version.'),
+    sources,
   );
 
   section.append(h1, look, about);
