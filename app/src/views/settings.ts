@@ -35,7 +35,7 @@ export function settingsView(): HTMLElement {
   look.append(
     el('h2', undefined, 'Appearance'),
     themePicker(),
-    el('p', 'fact-note', "System follows the iPad's own Light or Dark setting."),
+    el('p', 'fact-note', 'System follows this device’s light or dark setting.'),
   );
 
   // About is always last in Settings, folded.
