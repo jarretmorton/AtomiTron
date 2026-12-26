@@ -120,7 +120,7 @@
   display: none;
   margin: 0 0 4px;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
 }
 
 /* Only when the 18 columns can't fit (44 px each plus gaps and gutters). */
@@ -137,7 +137,7 @@
   margin: 4px 0 8px;
   padding: 0;
   list-style: none;
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
 }
 
 .legend-item {
@@ -155,7 +155,7 @@
   border-radius: 4px;
   background: var(--c-bg, transparent);
   color: var(--c-edge);
-  font-size: 11px;
+  font-size: var(--fs-xs);
 }
 
 .legend-swatch.dashed {
@@ -165,7 +165,7 @@
 .table-note {
   margin: 0;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
 }
 
 /* ---- Element page ---------------------------------------------------------- */
@@ -188,13 +188,17 @@
 .nav-btn {
   display: inline-flex;
   align-items: center;
-  min-height: var(--tap);
+  position: relative;
+  min-height: var(--btn-md);
   padding: 0 14px;
   border: 1px solid var(--rule);
   border-radius: var(--radius);
   background: var(--surface);
   color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-md);
   font-weight: 600;
+  cursor: pointer;
   text-decoration: none;
 }
 
@@ -246,14 +250,14 @@
 .about > summary {
   min-height: var(--tap);
   padding: 9px 0;
-  font-size: 1.2rem;
+  font-size: var(--fs-xl);
   font-weight: 700;
   cursor: pointer;
 }
 
 .card h2 {
   margin: 0 0 8px;
-  font-size: 1.2rem;
+  font-size: var(--fs-xl);
 }
 
 .fact {
@@ -263,18 +267,18 @@
 
 .fact-label {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
 }
 
 .fact-value {
-  font-size: 1.15rem;
+  font-size: var(--fs-lg);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
 .fact-note {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
 }
 
 .cite {
@@ -286,7 +290,7 @@
   border: 1px solid var(--rule);
   border-radius: 999px;
   color: var(--link);
-  font-size: 0.85rem;
+  font-size: var(--fs-md);
   text-decoration: none;
 }
 
@@ -296,7 +300,7 @@
 
 .concept {
   margin: 6px 0 0;
-  font-size: 0.95rem;
+  font-size: var(--fs-lg);
 }
 
 .concept .cite {
@@ -309,7 +313,7 @@
   border: 1.5px dashed currentColor;
   border-radius: 999px;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: var(--fs-xs);
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -319,20 +323,49 @@
 .unit-picker {
   display: inline-flex;
   margin-bottom: 4px;
-  overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: var(--radius);
 }
 
 .unit-btn {
   min-width: var(--tap);
-  min-height: var(--tap);
+  position: relative;
+  min-height: var(--btn-md);
   border: 0;
   background: transparent;
   color: var(--ink);
   font: inherit;
+  font-size: var(--fs-md);
   font-weight: 600;
   cursor: pointer;
+}
+
+.unit-btn:first-child {
+  border-radius: 9px 0 0 9px;
+}
+
+.unit-btn:last-child {
+  border-radius: 0 9px 9px 0;
+}
+
+/* 36px buttons take taps 44px high, by an invisible area around them (spec 10.5).
+   It stops 3px out at the sides, so keep buttons 6px apart, 8px above and below. */
+.nav-btn::after,
+.unit-btn::after,
+.chip::after,
+.atom-open-hint::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -3px;
+  left: -3px;
+  height: max(100%, var(--tap));
+  transform: translateY(-50%);
+}
+
+.unit-btn::after {
+  right: 0;
+  left: 0;
 }
 
 .unit-btn[aria-pressed="true"] {
@@ -405,7 +438,9 @@
   width: fit-content;
   margin: 4px auto 0;
   align-items: center;
-  min-height: var(--tap);
+  position: relative;
+  min-height: var(--btn-md);
+  font-size: var(--fs-md);
   padding: 0 14px;
   border: 1px solid var(--rule);
   border-radius: var(--radius);
@@ -442,15 +477,12 @@
 .atom3d-bar h2 {
   flex: 1;
   margin: 0;
-  font-size: 1.15rem;
+  font-size: var(--fs-xl);
 }
 
 .atom3d-bar .nav-btn {
   min-width: var(--tap);
   justify-content: center;
-  cursor: pointer;
-  font: inherit;
-  font-weight: 600;
 }
 
 .atom3d-canvas {
@@ -474,7 +506,7 @@
   margin: 6px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
 }
 
 .atom-legend li {
@@ -504,14 +536,14 @@
 
 .isotope h3 {
   margin: 8px 0 0;
-  font-size: 1rem;
+  font-size: var(--fs-lg);
 }
 
 /* ---- Discovery and uses ---------------------------------------------------- */
 
 .card h3 {
   margin: 14px 0 4px;
-  font-size: 1rem;
+  font-size: var(--fs-lg);
 }
 
 .statements {
@@ -540,7 +572,7 @@
   min-height: var(--tap);
   padding: 0 4px;
   color: var(--link);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
   cursor: pointer;
 }
 
@@ -548,7 +580,7 @@
   margin: 4px 0 8px;
   padding: 0;
   list-style: none;
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
   font-variant-numeric: tabular-nums;
 }
 
@@ -560,7 +592,7 @@
 
 .combine-view h2 {
   margin: 20px 0 8px;
-  font-size: 1.1rem;
+  font-size: var(--fs-xl);
 }
 
 .combine-tray,
@@ -589,15 +621,17 @@
   display: inline-flex;
   align-items: baseline;
   gap: 6px;
-  min-height: var(--tap);
+  position: relative;
+  min-height: var(--btn-md);
   padding: 0 14px;
   border: 1.5px solid var(--rule);
   border-radius: 999px;
   background: var(--surface);
   color: var(--ink);
   font: inherit;
+  font-size: var(--fs-md);
   font-weight: 600;
-  line-height: var(--tap);
+  line-height: 33px;
   cursor: pointer;
 }
 
@@ -629,6 +663,7 @@ span.chip {
 
 .combine-actions {
   display: flex;
+  align-items: center;
   gap: 8px;
   margin: 10px 0;
 }
@@ -636,11 +671,12 @@ span.chip {
 .primary-btn {
   display: inline-flex;
   align-items: center;
-  min-height: var(--tap);
+  min-height: var(--btn-lg);
   padding: 0 18px;
   border-radius: var(--radius);
   background: var(--link);
   color: #fff;
+  font-size: var(--fs-md);
   font-weight: 700;
   text-decoration: none;
 }
@@ -713,7 +749,7 @@ button.tile[aria-pressed="true"] {
   border-radius: 50%;
   background: var(--ink);
   color: var(--surface);
-  font-size: 0.85rem;
+  font-size: var(--fs-md);
 }
 
 .layer[open] {
@@ -722,7 +758,7 @@ button.tile[aria-pressed="true"] {
 
 .layer h4 {
   margin: 14px 0 4px;
-  font-size: 0.95rem;
+  font-size: var(--fs-lg);
 }
 
 .hazard-box {
@@ -739,7 +775,7 @@ button.tile[aria-pressed="true"] {
 }
 
 .equation {
-  font-size: 1.2rem;
+  font-size: var(--fs-xl);
   font-variant-numeric: tabular-nums;
 }
 
@@ -774,7 +810,7 @@ button.tile[aria-pressed="true"] {
   padding: 0 6px;
   border: 1px solid var(--rule);
   border-radius: 4px;
-  font-size: 0.8rem;
+  font-size: var(--fs-sm);
   font-variant-numeric: tabular-nums;
 }
 
@@ -784,7 +820,7 @@ button.tile[aria-pressed="true"] {
   border: 1.5px solid currentColor;
   border-radius: 999px;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: var(--fs-xs);
 }
 
 .note {
@@ -816,7 +852,7 @@ button.tile[aria-pressed="true"] {
 
 .bond-figure figcaption {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
   text-align: center;
 }
 
@@ -910,7 +946,7 @@ button.tile[aria-pressed="true"] {
 .photo figcaption {
   margin-top: 4px;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: var(--fs-md);
 }
 
 .ba-row {
@@ -933,7 +969,7 @@ button.tile[aria-pressed="true"] {
 
 .ba-plus,
 .ba-arrow {
-  font-size: 1.6rem;
+  font-size: var(--fs-2xl);
   font-weight: 700;
   color: var(--muted);
 }
@@ -991,7 +1027,7 @@ button.tile[aria-pressed="true"] {
 
 .hill-fig figcaption {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
 }
 
 
@@ -1026,7 +1062,7 @@ button.tile[aria-pressed="true"] {
 .drawing figcaption,
 .model-fig figcaption {
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: var(--fs-md);
 }
 
 .model-fig {

@@ -307,6 +307,15 @@ Addonaut and AlphaBrick:
   rely on colour alone.
 - The name and version share one text baseline, as in Rock ID
   (2026-12-25).
+- On a phone the version sits under the name (2026-12-26): beside it, it ran
+  under the Table button at 360px. Journal stays in the banner as a reminder
+  that it's coming, though it's only a placeholder until phase 4.
+- **Common sizes** (2026-12-26): text is 11, 12, 14, 16, 20 or 24px and
+  buttons are 36 or 44px, as `--fs-*` and `--btn-*` in `styles.css`, the
+  same as in the other apps. A 36px button still takes taps 44px high (spec
+  10.5). Element symbols, tiles and diagrams keep their own sizes.
+- **With a mouse, only the page under the banner scrolls** (2026-12-26), with
+  a slim scrollbar. iPads and phones scroll as before.
 
 **Color mode moved into Settings** ([app/src/views/settings.ts](../app/src/views/settings.ts)):
 Light, Dark and System as one control, with System the default. Choosing
