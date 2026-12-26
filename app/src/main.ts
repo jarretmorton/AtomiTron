@@ -8,3 +8,4 @@ const brand = document.getElementById('brand-btn')!;
 brand.setAttribute('aria-label', `AtomiTron v${__APP_VERSION__}. Reload`);
 brand.addEventListener('click', () => location.reload());
 startRouter(document.getElementById('view')!);
+window.appStarted = true; // index.html says so when this is never reached
