@@ -464,6 +464,9 @@ Still open from requirements section 9:
      uses text verified through the Claude API.
 3. ~~Checkpoint 1.~~ Done 2026-11-15: see the section above. Its four
    fixes are built.
+4. **To consider: combine Table and Combine into one page** (Jarret,
+   2026-12-26). The banner's four buttons leave no room for the version
+   number on a narrow phone. Only an idea so far; nothing is designed.
 
 ## Picking it back up
 
