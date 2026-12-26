@@ -307,6 +307,17 @@ Addonaut and AlphaBrick:
   rely on colour alone.
 - The name and version share one text baseline, as in Rock ID
   (2026-12-25).
+- On a phone the version follows the name on one line, as in the other apps
+  (2026-12-26). To make room beside four buttons, the name is 16px up to 400px
+  wide, and the version is hidden under 350px (it's still in Settings, under
+  About). Journal stays in the banner as a reminder that it's coming, though
+  it's only a placeholder until phase 4.
+- **Common sizes** (2026-12-26): text is 11, 12, 14, 16, 20 or 24px and
+  buttons are 36 or 44px, as `--fs-*` and `--btn-*` in `styles.css`, the
+  same as in the other apps. A 36px button still takes taps 44px high (spec
+  10.5). Element symbols, tiles and diagrams keep their own sizes.
+- **With a mouse, only the page under the banner scrolls** (2026-12-26), with
+  a slim scrollbar. iPads and phones scroll as before.
 
 **Color mode moved into Settings** ([app/src/views/settings.ts](../app/src/views/settings.ts)):
 Light, Dark and System as one control, with System the default. Choosing
@@ -464,6 +475,9 @@ Still open from requirements section 9:
      uses text verified through the Claude API.
 3. ~~Checkpoint 1.~~ Done 2026-11-15: see the section above. Its four
    fixes are built.
+4. **To consider: combine Table and Combine into one page** (Jarret,
+   2026-12-26). The banner's four buttons leave no room for the version
+   number on a narrow phone. Only an idea so far; nothing is designed.
 
 ## Picking it back up
 

@@ -42,6 +42,18 @@
   --shell: #b9bdb6;
 
   --tap: 44px; /* minimum touch target (spec 10.5) */
+
+  /* One set of sizes, shared with the other apps (Jarret's app style guide).
+     Never write a new number, apart from the element symbols and diagrams.
+     A 36px button still takes taps 44px high (the ::after below). */
+  --fs-xs: 0.6875rem; /* 11px: version, badges */
+  --fs-sm: 0.75rem; /* 12px: small details */
+  --fs-md: 0.875rem; /* 14px: buttons, tabs, labels, notes */
+  --fs-lg: 1rem; /* 16px: reading text, card titles */
+  --fs-xl: 1.25rem; /* 20px: app name, headings */
+  --fs-2xl: 1.5rem; /* 24px: page titles */
+  --btn-md: 36px; /* most buttons */
+  --btn-lg: 44px; /* a screen's main action */
   --radius: 10px;
   --gutter: max(16px, env(safe-area-inset-left));
   --gutter-r: max(16px, env(safe-area-inset-right));
@@ -115,7 +127,7 @@ body {
   flex-direction: column;
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font: var(--fs-lg)/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -186,7 +198,7 @@ a {
 }
 
 .wordmark {
-  font-size: 1.2rem;
+  font-size: var(--fs-xl);
   font-weight: 650;
   letter-spacing: 0.01em;
 }
@@ -199,7 +211,7 @@ a {
 
 .version-tag {
   margin-left: 2px;
-  font-size: 0.75rem;
+  font-size: var(--fs-xs);
   color: var(--header-muted);
   font-variant-numeric: tabular-nums;
 }
@@ -224,6 +236,7 @@ a {
   padding: 0;
   border-radius: 999px;
   color: #c9ced3;
+  font-size: var(--fs-md);
   text-decoration: none;
   font-weight: 500;
 }
@@ -253,12 +266,43 @@ a {
     height: 26px;
   }
 
-  .wordmark {
-    font-size: 1.1rem;
+  .version-tag {
+    margin-left: 0;
   }
 
+  /* The gear's own blank edge sits in the page margin, which leaves the version its room. */
   .tabs {
     gap: 0;
+    margin-right: -8px;
+  }
+}
+
+/* Common phone widths: a smaller name, so the version still fits after it. */
+@media (max-width: 400px) {
+  .wordmark {
+    font-size: var(--fs-lg);
+  }
+}
+
+@media (max-width: 370px) {
+  .header-inner {
+    padding-left: max(8px, env(safe-area-inset-left));
+  }
+
+  .brand {
+    gap: 5px;
+  }
+
+  .logo-mark {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Very narrow, or large zoom: the version is still in Settings, under About. */
+@media (max-width: 349px) {
+  .version-tag {
+    display: none;
   }
 }
 
@@ -274,8 +318,11 @@ a {
 
 /* ---- Content ------------------------------------------------------------- */
 
-#view {
+#page {
   flex: 1;
+}
+
+#view {
   padding-top: 24px;
   padding-bottom: max(32px, env(safe-area-inset-bottom));
 }
@@ -286,7 +333,7 @@ a {
 
 h1 {
   margin: 0 0 8px;
-  font-size: 1.75rem;
+  font-size: var(--fs-2xl);
   line-height: 1.2;
 }
 
@@ -305,7 +352,7 @@ h1 {
 .placeholder .coming {
   margin: 16px 0 0;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
 }
 
 /* ---- Footer -------------------------------------------------------------- */
@@ -322,5 +369,57 @@ h1 {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* With a mouse, only the page under the banner scrolls, with a slim scrollbar,
+   like the other apps. Touch screens keep the browser's own scrolling.
+   scroller() in router.ts finds whichever one scrolls. */
+@media (hover: hover) and (pointer: fine) {
+  body {
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  .app-header {
+    flex: none;
+  }
+
+  /* The scrollbar's 8px come off the right, so the column stays under the banner's. */
+  #page {
+    flex: 1;
+    min-height: 0;
+    overflow-y: scroll;
+    padding-left: 8px;
+  }
+
+  #page:focus {
+    outline: none;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--shell);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted);
+  }
+
+  @supports not selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: var(--shell) var(--bg);
+    }
   }
 }

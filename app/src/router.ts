@@ -13,6 +13,12 @@ function parse(hash: string): { route: Route; params: string[] } {
   return { route, params };
 }
 
+/** What scrolls the page: with a mouse, #page under the banner; on touch screens, the window. */
+function scroller(): Window | HTMLElement {
+  const page = document.getElementById('page');
+  return page && matchMedia('(hover: hover) and (pointer: fine)').matches ? page : window;
+}
+
 export function startRouter(outlet: HTMLElement): void {
   let first = true;
   const render = () => {
@@ -25,8 +31,10 @@ export function startRouter(outlet: HTMLElement): void {
     }
     // Move focus to the new view for screen readers, except on first load.
     if (!first) outlet.focus({ preventScroll: true });
+    // At the start, focus the page itself so the arrow keys scroll it straight away.
+    else if (scroller() !== window) document.getElementById('page')?.focus({ preventScroll: true });
     first = false;
-    window.scrollTo(0, 0);
+    scroller().scrollTo(0, 0);
   };
   window.addEventListener('hashchange', render);
   render();
