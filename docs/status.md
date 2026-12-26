@@ -111,6 +111,10 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
 
 ## Where things stand
 
+**When the app can't start (2026-12-26):** the page reloads once, then shows a
+message with the reason and a Reload button (`app/index.html`), the same as
+RockID and Addonaut.
+
 **Phase 1 (skeleton): complete.** Merged through
 [PR #1](https://github.com/jarretmorton/AtomiTron/pull/1) and live at
 <https://jarretmorton.github.io/AtomiTron/>. It was checked on the iPad mini in
