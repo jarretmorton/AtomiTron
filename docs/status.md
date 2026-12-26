@@ -321,6 +321,9 @@ and the others share the origin). `scripts/make_icons.py` also writes
 electrons sit 0.355 of the width from the centre, inside Android's maskable
 safe circle. No orientation lock, since portrait and landscape both matter.
 Chromium reports no installability errors; not yet installed on a real device.
+On 2026-12-26 the manifest lost its `id`: `./` there resolves to the site root,
+not the app's folder, so five apps claimed the same install identity. Without
+one, the browser uses `start_url`, which is this app's own.
 
 This was a UI change between phases, made at the user's request. Checked in
 headless Chromium at 390px and 744px, light and dark; not yet on the real iPad.
