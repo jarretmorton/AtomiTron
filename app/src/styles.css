@@ -266,20 +266,43 @@ a {
     height: 26px;
   }
 
-  /* The version goes under the name: beside it there's no room for four buttons. */
-  .brand-text {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    line-height: 1.15;
-  }
-
   .version-tag {
     margin-left: 0;
   }
 
+  /* The gear's own blank edge sits in the page margin, which leaves the version its room. */
   .tabs {
     gap: 0;
+    margin-right: -8px;
+  }
+}
+
+/* Common phone widths: a smaller name, so the version still fits after it. */
+@media (max-width: 400px) {
+  .wordmark {
+    font-size: var(--fs-lg);
+  }
+}
+
+@media (max-width: 370px) {
+  .header-inner {
+    padding-left: max(8px, env(safe-area-inset-left));
+  }
+
+  .brand {
+    gap: 5px;
+  }
+
+  .logo-mark {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Very narrow, or large zoom: the version is still in Settings, under About. */
+@media (max-width: 349px) {
+  .version-tag {
+    display: none;
   }
 }
 
