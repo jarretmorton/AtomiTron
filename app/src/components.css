@@ -243,6 +243,14 @@
   background: var(--surface);
 }
 
+.about > summary {
+  min-height: var(--tap);
+  padding: 9px 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
 .card h2 {
   margin: 0 0 8px;
   font-size: 1.2rem;

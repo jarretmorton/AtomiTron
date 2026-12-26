@@ -147,8 +147,7 @@ a {
 }
 
 .header-inner,
-#view,
-.app-footer {
+#view {
   width: 100%;
   max-width: 960px;
   margin-inline: auto;
@@ -278,7 +277,7 @@ a {
 #view {
   flex: 1;
   padding-top: 24px;
-  padding-bottom: 32px;
+  padding-bottom: max(32px, env(safe-area-inset-bottom));
 }
 
 #view:focus {
@@ -311,19 +310,7 @@ h1 {
 
 /* ---- Footer -------------------------------------------------------------- */
 
-.app-footer {
-  padding-top: 16px;
-  padding-bottom: max(16px, env(safe-area-inset-bottom));
-  border-top: 1px solid var(--rule);
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.app-footer p {
-  margin: 0;
-}
-
-.app-footer a {
+.about-sources a {
   display: inline-block;
   padding-block: 11px; /* 11 + 23 line + 11 = 45px tall */
 }
