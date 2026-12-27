@@ -129,7 +129,7 @@ body {
   /* Only #page scrolls, under the banner, on every device, like the other apps:
      pulled past its end, it bounces and the banner stays still. */
   height: 100vh;
-  height: 100dvh;
+  height: 100svh;
   overflow: hidden;
   display: flex;
   flex-direction: column;
