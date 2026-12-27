@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AtomiTron — explore the elements</title>
-<meta name="description" content="Explore the periodic table, combine elements, and check every fact against its source.">
+<meta name="description" content="Learn the chemistry of atoms">
 <meta name="theme-color" content="#14171b">
 <meta name="color-scheme" content="light dark">
 <!--
@@ -35,13 +35,13 @@
 </head>
 <body>
   <header class="app-header">
-    <!-- One row: the icon, name and version are one button that reloads the
+    <!-- One row: the icon, name, version and tagline are one button that reloads the
          app (so a new version arrives); then Table (the start), Combine,
          Journal, and Settings last. Icons only on a phone; names from 720px. -->
     <div class="header-inner">
       <button id="brand-btn" class="brand" type="button" title="Reload">
-        <img class="logo-mark" src="/icon.svg" width="32" height="32" alt="">
-        <span class="brand-text"><span class="wordmark">AtomiTron</span> <span id="app-version" class="version-tag"></span></span>
+        <img class="logo-mark" src="/icon.svg" width="36" height="36" alt="">
+        <span class="brand-text"><span class="brand-line"><span class="wordmark">AtomiTron</span> <span id="app-version" class="version-tag"></span></span><span class="brand-tagline">Learn the chemistry of atoms</span></span>
       </button>
       <nav class="tabs" aria-label="Sections">
         <a class="tab" href="#/table" data-route="table" aria-label="Table" title="Table"><svg class="tab-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 4.5h4v15h-4zM16.5 4.5h4v15h-4zM7.5 11h9v8.5h-9zM12 11v8.5M7.5 15.2h9"/></svg><span class="tab-label">Table</span></a>
