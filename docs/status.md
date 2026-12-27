@@ -324,9 +324,9 @@ Addonaut and AlphaBrick:
   lettering. Source links are drawn 28px tall and still take taps 44px high.
 - **The banner matches HarkenJot's and DinnerCart's** (2026-12-27, replacing
   the banner sizes above): 58px tall, a 36px icon, a 24px name and the tagline
-  "Learn about the chemistry of atoms" under it, the same in all four Utility
-  apps. Under 460px four buttons leave no room, so the tagline is hidden and
-  the name is 20px, or 16px up to 400px. The "Tap an element…" line above the
+  "Learn the chemistry of atoms" under it, the same in all four Utility
+  apps. Under 460px four buttons leave little room, so the name is 20px, or
+  16px up to 400px; the tagline is 11px up to 419px and hidden up to 383px. The "Tap an element…" line above the
   table is gone.
 - **With a mouse, only the page under the banner scrolls** (2026-12-26), with
   a slim scrollbar. iPads and phones scroll as before.

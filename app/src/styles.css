@@ -322,19 +322,27 @@ a {
   }
 }
 
-/* Four buttons leave no room for the tagline on a phone: the name sits alone in
-   the middle of the icon, a little smaller, so the version still fits after it. */
+/* Four buttons leave little room on a phone: the name is a little smaller, so
+   the version still fits after it. */
 @media (max-width: 459px) {
-  .brand-text {
-    justify-content: center;
-  }
-
   .brand-line {
     font-size: var(--fs-xl);
   }
+}
+
+/* Smaller letters and margins, so the tagline still fits. */
+@media (max-width: 419px) {
+  .header-inner {
+    gap: 4px;
+    padding-left: max(12px, env(safe-area-inset-left));
+  }
+
+  .brand {
+    gap: 5px;
+  }
 
   .brand-tagline {
-    display: none;
+    font-size: var(--fs-xs);
   }
 }
 
@@ -344,8 +352,17 @@ a {
   }
 }
 
-/* Below this the 32px icon would leave no room for the version. */
+/* Below this there is no room for the tagline, so the name sits alone in the
+   middle of the icon, and a smaller icon leaves the version its room. */
 @media (max-width: 383px) {
+  .brand-text {
+    justify-content: center;
+  }
+
+  .brand-tagline {
+    display: none;
+  }
+
   .logo-mark {
     width: 26px;
     height: 26px;
