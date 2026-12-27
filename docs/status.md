@@ -316,6 +316,10 @@ Addonaut and AlphaBrick:
   buttons are 36 or 44px, as `--fs-*` and `--btn-*` in `styles.css`, the
   same as in the other apps. A 36px button still takes taps 44px high (spec
   10.5). Element symbols, tiles and diagrams keep their own sizes.
+- **Closer to Rock ID** (2026-12-27): fields and buttons have 2px outlines,
+  Settings has thin lines instead of cards and is 640px wide, and symbols are
+  drawn icons (`app/src/ui/icons.ts`). In dark mode the main button has dark
+  lettering. Source links are drawn 28px tall and still take taps 44px high.
 - **With a mouse, only the page under the banner scrolls** (2026-12-26), with
   a slim scrollbar. iPads and phones scroll as before.
 

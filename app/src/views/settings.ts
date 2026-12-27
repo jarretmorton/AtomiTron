@@ -31,7 +31,7 @@ export function settingsView(): HTMLElement {
   const section = el('section', 'settings-view');
   const h1 = el('h1', undefined, 'Settings');
 
-  const look = el('div', 'card');
+  const look = el('div');
   look.append(
     el('h2', undefined, 'Appearance'),
     themePicker(),
@@ -39,7 +39,7 @@ export function settingsView(): HTMLElement {
   );
 
   // About is always last in Settings, folded.
-  const about = el('details', 'card about');
+  const about = el('details', 'about');
   const sources = el('p', 'about-sources');
   const link = (href: string, name: string) => {
     const a = el('a', undefined, name);

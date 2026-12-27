@@ -5,6 +5,7 @@
 // A combination AtomiTron has no entry for says exactly that: it never
 // claims that nothing happens.
 
+import { icon } from '../ui/icons';
 import { CONCEPTS } from '../content/concepts';
 import { parseFormula } from '../data/chemistry';
 import { ELEMENTS, findBySymbol, loadElement } from '../data/elements';
@@ -80,9 +81,11 @@ function pickerView(data: ReactionData): HTMLElement {
     if (!selection.length) tray.append(el('span', 'tray-empty', 'Nothing picked yet.'));
     for (const t of selection) {
       const p = byToken.get(t)!;
+      const x = el('span', 'chip-x');
+      x.append(icon('close', 12));
       const chip = el('button', 'chip selected');
       chip.type = 'button';
-      chip.append(formulaNode(p.formula), el('span', 'chip-name', p.name), el('span', 'chip-x', '×'));
+      chip.append(formulaNode(p.formula), el('span', 'chip-name', p.name), x);
       chip.setAttribute('aria-label', `Remove ${p.name}`);
       chip.addEventListener('click', () => toggle(t));
       tray.append(chip);
@@ -186,7 +189,7 @@ function layer(n: number, title: string, open: boolean, ...children: (Node | nul
   // ?layers=open (development only) opens every layer, for screenshots.
   d.open = open || (import.meta.env.DEV && location.search.includes('layers=open'));
   const s = el('summary', undefined);
-  s.append(el('span', 'layer-n', String(n)), ` ${title}`);
+  s.append(el('span', 'layer-n', String(n)), ` ${title}`, icon('toggle', 20));
   d.append(s, ...children.filter((c): c is Node => c !== null));
   return d;
 }
@@ -196,7 +199,9 @@ function hazardBox(r: Reaction): HTMLElement | null {
   if (!why) return null;
   const box = el('aside', 'hazard-box');
   box.setAttribute('aria-label', 'Hazard');
-  box.append(el('p', 'hazard-badge', '⚠ Hazard: why this is dangerous'), why);
+  const badge = el('p', 'hazard-badge');
+  badge.append(icon('warning', 20), 'Hazard: why this is dangerous');
+  box.append(badge, why);
   return box;
 }
 

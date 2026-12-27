@@ -21,6 +21,7 @@
   --muted: #535a62;
   --rule: #d6d8d3;
   --link: #0068a3;
+  --on-link: #ffffff; /* lettering on a button filled with --link */
 
   /* Periodic-table classes: Okabe-Ito hues as tints, with darker edges and
      shapes so color never carries meaning alone. Edges clear 3:1 on their tint. */
@@ -52,6 +53,7 @@
   --fs-lg: 1rem; /* 16px: reading text, card titles */
   --fs-xl: 1.25rem; /* 20px: app name, headings */
   --fs-2xl: 1.5rem; /* 24px: page titles */
+  --btn-sm: 28px; /* source links */
   --btn-md: 36px; /* most buttons */
   --btn-lg: 44px; /* a screen's main action */
   --radius: 10px;
@@ -69,6 +71,7 @@
     --muted: #a2a8af;
     --rule: #2e343b;
     --link: #56b4e9;
+    --on-link: #121519;
     --metal-bg: #183449;
     --metal-edge: #56b4e9;
     --semi-bg: #133a30;
@@ -93,6 +96,7 @@
   --muted: #a2a8af;
   --rule: #2e343b;
   --link: #56b4e9;
+  --on-link: #121519;
   --metal-bg: #183449;
   --metal-edge: #56b4e9;
   --semi-bg: #133a30;
@@ -323,7 +327,7 @@ a {
 }
 
 #view {
-  padding-top: 24px;
+  padding-top: 16px;
   padding-bottom: max(32px, env(safe-area-inset-bottom));
 }
 
@@ -358,8 +362,14 @@ h1 {
 /* ---- Footer -------------------------------------------------------------- */
 
 .about-sources a {
-  display: inline-block;
-  padding-block: 11px; /* 11 + 23 line + 11 = 45px tall */
+  position: relative;
+}
+
+/* Links in a sentence: normal line spacing, with taps up to 44px high. */
+.about-sources a::after {
+  content: '';
+  position: absolute;
+  inset: -10px 0;
 }
 
 @media (prefers-reduced-motion: reduce) {
