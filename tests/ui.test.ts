@@ -62,6 +62,7 @@ describe('concepts', () => {
   });
 });
 
+import { nucleusSpots } from '../app/src/ui/atom';
 import { buildRings, packNucleus, ringCounts } from '../app/src/ui/atom3d';
 
 describe('3D atom layout', () => {
@@ -88,6 +89,25 @@ describe('3D atom layout', () => {
     const pts = packNucleus(51, 0.03);
     expect(pts).toHaveLength(51);
     expect(pts.flat().every(Number.isFinite)).toBe(true);
+  });
+});
+
+describe('the nucleus sits in the middle of the shells', () => {
+  const middle = (axes: number[][]) => axes.map((v) => v.reduce((a, b) => a + b, 0) / v.length);
+
+  it('puts hydrogen’s one proton exactly in the centre, flat and in 3D', () => {
+    const flat = nucleusSpots(1, 18.5)[0]!;
+    for (const v of [flat.x, flat.y, ...packNucleus(1, 0.075)[0]!]) expect(v).toBeCloseTo(0, 9);
+  });
+
+  it('balances any other nucleus on the centre too', () => {
+    for (const n of [2, 4, 51, 294]) {
+      const flat = nucleusSpots(n, 5);
+      const ball = packNucleus(n, 0.03);
+      expect(flat).toHaveLength(n);
+      const means = [...middle([flat.map((p) => p.x), flat.map((p) => p.y)]), ...middle([0, 1, 2].map((k) => ball.map((p) => p[k]!)))];
+      for (const v of means) expect(v).toBeCloseTo(0, 6);
+    }
   });
 });
 
