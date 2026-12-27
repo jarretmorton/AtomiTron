@@ -50,6 +50,13 @@ whenever work pauses.
    mode is visually unmistakable (distinct color scheme plus a persistent
    banner). Leaving it restores the verified data immediately.
 
+## Style
+
+This app follows the app style guide (`2026-12-25-app-style-guide.md` in the private `notes` repo), shared by
+HarkenJot, DinnerCart, RockID, Addonaut, AtomiTron and AlphaBrick. Before changing anything people can see, read
+the part it touches. Before asking for a look or a merge, do its section "Before Jarret looks": run the style
+check, compare with the sibling apps, look for the same fault in all six, and say what only a real device can show.
+
 ## Data rules (spec 10.3)
 
 The schema lives in [data/schema/](data/schema/) (JSON Schema 2020-12, shared
