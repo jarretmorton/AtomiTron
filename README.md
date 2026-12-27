@@ -1,16 +1,28 @@
 # AtomiTron
 
-An interactive chemistry explorer for a young learner on an iPad. Start at the
-periodic table, combine elements, and dig as deep as curiosity goes. Every fact
-links to a whitelisted source (PubChem, NIST Chemistry WebBook, or LibreTexts
-Chemistry), and nothing ships without a passing verification record.
+<img width="120" height="120" alt="AtomiTron icon" src="app/public/apple-touch-icon.png"/>
+
+**Learn the chemistry of atoms**
 
 **[Open AtomiTron →](https://jarretmorton.github.io/AtomiTron/)** Built for an
 iPad in Safari; it works in any modern browser.
 
+AtomiTron is an interactive chemistry explorer for a young learner. Start at the
+periodic table, combine elements, and dig as deep as curiosity goes. Every fact
+links to a whitelisted source (PubChem, NIST Chemistry WebBook, or LibreTexts
+Chemistry), and nothing ships without a passing verification record.
+
 <img src="docs/screenshots/table.png" width="640" alt="The periodic table on an iPad in landscape, each element marked metal, semi-metal or non-metal with a matching symbol">
 
 <img src="docs/screenshots/element.png" width="316" alt="Sodium's page: its atom drawn with protons, neutrons and electrons, and each number with its source link"> <img src="docs/screenshots/combine.png" width="316" alt="Combine mode for sodium and chlorine: a hazard note, what happens, and the starting substances and product, each with a source link">
+
+## Features
+
+- **Table:** all 118 elements, each marked metal, semi-metal or non-metal by a symbol as well as a color.
+- **Element pages:** the atom drawn in 2D or 3D, its numbers and what they mean, and its history and uses.
+- **Combine:** pick two substances to see what happens, why, how much energy it takes or gives off, and a hazard note where one is needed.
+- **Journal:** not built yet.
+- **Light, Dark and System,** in Settings (the gear), chosen per device.
 
 ## How facts are verified
 
@@ -52,13 +64,21 @@ Every run's drafts, verdicts and reports are in
 [verification/agent-runs/](verification/agent-runs/), and the prompts are in
 [pipeline/prompts/](pipeline/prompts/).
 
-## Working on it
+## Add to your Home Screen
 
-- Spec: [docs/requirements.md](docs/requirements.md)
-- Project rules: [CLAUDE.md](CLAUDE.md)
-- Data schema: [data/schema/](data/schema/)
+- **iPhone or iPad (Safari):** Share → **Add to Home Screen**
+- **Android (Chrome or Edge):** ⋮ → **Add to Home screen**, or **Install app**
 
-### Local development
+It needs an internet connection, even when installed.
+
+## Data and backup
+
+There is no account, no server and no tracking. The app keeps only
+your Appearance and temperature unit choices, in that browser, so there is nothing
+to back up yet. The journal
+will come with its own backup.
+
+## Local development
 
 ```bash
 npm install
@@ -68,9 +88,18 @@ npm run build      # typecheck, then build to dist/
 npm run preview    # serve the built site
 ```
 
-### Deploy to GitHub Pages
+- Spec: [docs/requirements.md](docs/requirements.md)
+- Project rules: [CLAUDE.md](CLAUDE.md)
+- Data schema: [data/schema/](data/schema/)
 
-Live at <https://jarretmorton.github.io/AtomiTron/>, on the same host as Rock ID
+### Icons
+
+`app/public/icon.svg` is the master. Regenerate the PNGs with
+`python scripts/make_icons.py` (needs Pillow).
+
+## Deploy to GitHub Pages
+
+Live at <https://jarretmorton.github.io/AtomiTron/>, on the same host as RockID
 and Addonaut. Unlike those, AtomiTron has a build step, so it deploys through
 GitHub Actions instead of straight from the branch.
 
@@ -79,11 +108,6 @@ GitHub Actions instead of straight from the branch.
    builds, and publishes `dist/`. If any test fails, nothing deploys.
 
 Pull requests run the tests and the build but don't deploy.
-
-### Icons
-
-`app/public/icon.svg` is the master. Regenerate the PNGs with
-`python scripts/make_icons.py` (needs Pillow).
 
 ## License
 
