@@ -176,16 +176,22 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  min-height: 68px;
+  padding-top: 12px;
+  padding-bottom: 10px;
 }
 
-/* Icon, name and version: one button that reloads the app. */
+/* Icon, name, version and tagline: one button that reloads the app. The banner
+   is 58px tall, the same as HarkenJot's and DinnerCart's above their tabs, with
+   their icon and text sizes: the name's capitals start level with the icon's top
+   edge, and the tagline ends just above its bottom edge. RockID, Addonaut and
+   AlphaBrick have the same banner; change the four together. */
 .brand {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   min-width: 0;
-  min-height: var(--tap);
+  height: 36px;
   padding: 0;
   border: 0;
   background: none;
@@ -195,6 +201,13 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Taps up to 44px high. */
+.brand::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+
 .logo-mark {
   display: block;
   flex: none;
@@ -202,15 +215,47 @@ a {
 }
 
 .wordmark {
-  font-size: var(--fs-xl);
   font-weight: 650;
   letter-spacing: 0.01em;
 }
 
-/* Name and version are one line of text, so they share a baseline (as in RockID). */
 .brand-text {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   min-width: 0;
+  text-align: left;
   white-space: nowrap;
+}
+
+/* Name and version are one line of text, so they share a baseline (as in RockID). */
+.brand-line {
+  margin-top: -2px;
+  font-size: var(--fs-2xl);
+  line-height: 20px;
+}
+
+.brand-tagline {
+  margin: auto 0 -2px;
+  color: var(--header-muted);
+  font-size: var(--fs-sm);
+  line-height: 16px;
+}
+
+/* Measured from the letters themselves, so every device's typeface lines up. */
+@supports (text-box: trim-both cap alphabetic) {
+  .brand-line,
+  .brand-tagline {
+    text-box: trim-both cap alphabetic;
+  }
+
+  .brand-line {
+    margin-top: 0;
+  }
+
+  .brand-tagline {
+    margin-bottom: 2px;
+  }
 }
 
 .version-tag {
@@ -228,6 +273,7 @@ a {
   display: flex;
   gap: 2px;
   flex: none;
+  margin-block: -4px; /* 44px buttons, centred on the 36px icon */
 }
 
 .tab {
@@ -276,9 +322,24 @@ a {
   }
 }
 
-/* Common phone widths: a smaller name, so the version still fits after it. */
+/* Four buttons leave no room for the tagline on a phone: the name sits alone in
+   the middle of the icon, a little smaller, so the version still fits after it. */
+@media (max-width: 459px) {
+  .brand-text {
+    justify-content: center;
+  }
+
+  .brand-line {
+    font-size: var(--fs-xl);
+  }
+
+  .brand-tagline {
+    display: none;
+  }
+}
+
 @media (max-width: 400px) {
-  .wordmark {
+  .brand-line {
     font-size: var(--fs-lg);
   }
 }

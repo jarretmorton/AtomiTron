@@ -58,7 +58,6 @@ function legend(): HTMLElement {
 export function tableView(): HTMLElement {
   const section = el('section', 'table-view');
   section.append(el('h1', 'visually-hidden', 'Periodic table'));
-  section.append(el('p', 'lede', 'Tap an element to see its atom, what its numbers mean, and where every fact comes from.'));
 
   // f-block elements fill rows 9 and 10 in atomic-number order.
   const fIndex = new Map<number, number>();
