@@ -204,6 +204,13 @@ a {
   font: inherit;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
+  /* Part of the mark: its words must fit the 36px icon, so they don't grow with
+     the browser's text size. */
+  --fs-2xl: 24px;
+  --fs-xl: 20px;
+  --fs-lg: 16px;
+  --fs-sm: 12px;
+  --fs-xs: 11px;
 }
 
 /* Taps up to 44px high. */
@@ -414,7 +421,7 @@ a {
 
 #view {
   padding-top: 16px;
-  padding-bottom: max(32px, env(safe-area-inset-bottom));
+  padding-bottom: calc(32px + env(safe-area-inset-bottom)); /* room under the last line, above the phone's bar */
 }
 
 #view:focus {
