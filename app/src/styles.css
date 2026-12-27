@@ -208,10 +208,12 @@ a {
   inset: -4px 0;
 }
 
+/* The atom has a blank margin inside its tile, which is the header's own color.
+   Scaled up so the atom itself fills the 36px, level with the words beside it. */
 .logo-mark {
   display: block;
   flex: none;
-  border-radius: 6px;
+  transform: scale(1.185);
 }
 
 .wordmark {
@@ -346,17 +348,15 @@ a {
   }
 }
 
-@media (max-width: 400px) {
-  .brand-line {
-    font-size: var(--fs-lg);
-  }
-}
-
 /* Below this there is no room for the tagline, so the name sits alone in the
    middle of the icon, and a smaller icon leaves the version its room. */
 @media (max-width: 383px) {
   .brand-text {
     justify-content: center;
+  }
+
+  .brand-line {
+    font-size: var(--fs-lg);
   }
 
   .brand-tagline {
