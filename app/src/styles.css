@@ -477,11 +477,13 @@ h1 {
     flex: none;
   }
 
-  /* The scrollbar's 8px come off the right, so the column stays under the banner's. */
+  /* The scrollbar shows only when there is more to see. Its 8px are kept free on the
+     right either way, so the column stays under the banner's. */
   #page {
     flex: 1;
     min-height: 0;
-    overflow-y: scroll;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
     padding-left: 8px;
   }
 
