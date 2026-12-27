@@ -226,7 +226,7 @@
 .big-tile .tile-z {
   top: 6px;
   left: 8px;
-  font-size: 13px;
+  font-size: var(--fs-sm);
 }
 
 .big-tile .tile-symbol {
