@@ -176,7 +176,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  min-height: 56px;
+  min-height: 68px;
 }
 
 /* Icon, name and version: one button that reloads the app. */
@@ -265,11 +265,6 @@ a {
     gap: 7px;
   }
 
-  .logo-mark {
-    width: 26px;
-    height: 26px;
-  }
-
   .version-tag {
     margin-left: 0;
   }
@@ -285,6 +280,14 @@ a {
 @media (max-width: 400px) {
   .wordmark {
     font-size: var(--fs-lg);
+  }
+}
+
+/* Below this the 32px icon would leave no room for the version. */
+@media (max-width: 383px) {
+  .logo-mark {
+    width: 26px;
+    height: 26px;
   }
 }
 
