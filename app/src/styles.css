@@ -126,7 +126,11 @@ html {
 
 body {
   margin: 0;
-  min-height: 100dvh;
+  /* Only #page scrolls, under the banner, on every device, like the other apps:
+     pulled past its end, it bounces and the banner stays still. */
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   background: var(--bg);
@@ -154,6 +158,7 @@ a {
 /* ---- Header -------------------------------------------------------------- */
 
 .app-header {
+  flex: none;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -463,32 +468,23 @@ h1 {
   }
 }
 
-/* With a mouse, only the page under the banner scrolls, with a slim scrollbar,
-   like the other apps. Touch screens keep the browser's own scrolling.
-   scroller() in router.ts finds whichever one scrolls. */
+#page {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+#page:focus {
+  outline: none;
+}
+
+/* With a mouse, a slim scrollbar. */
 @media (hover: hover) and (pointer: fine) {
-  body {
-    height: 100vh;
-    height: 100dvh;
-    overflow: hidden;
-  }
-
-  .app-header {
-    flex: none;
-  }
-
   /* The scrollbar shows only when there is more to see. Its 8px are kept free on the
      right either way, so the column stays under the banner's. */
   #page {
-    flex: 1;
-    min-height: 0;
-    overflow-y: auto;
     scrollbar-gutter: stable;
     padding-left: 8px;
-  }
-
-  #page:focus {
-    outline: none;
   }
 
   ::-webkit-scrollbar {

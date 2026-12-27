@@ -328,8 +328,9 @@ Addonaut and AlphaBrick:
   apps. Under 460px four buttons leave little room, so the name is 20px, or
   16px up to 383px; the tagline is 11px up to 419px and hidden up to 383px. The "Tap an element…" line above the
   table is gone. The atom is scaled to fill the 36px, so it lines up with the words.
-- **With a mouse, only the page under the banner scrolls** (2026-12-26), with
-  a slim scrollbar. iPads and phones scroll as before.
+- **Only the page under the banner scrolls** (2026-12-26 with a mouse, with a
+  slim scrollbar; 2026-12-27 on iPads and phones too), so a hard scroll
+  bounces the page and never the banner.
 
 **Color mode moved into Settings** ([app/src/views/settings.ts](../app/src/views/settings.ts)):
 Light, Dark and System as one control, with System the default. Choosing
