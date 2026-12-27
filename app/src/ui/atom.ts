@@ -41,6 +41,21 @@ function particleKinds(p: number, n: number): ('p' | 'n')[] {
   return out;
 }
 
+/**
+ * Places for the nucleus's particles, balanced around (0, 0). The spiral alone
+ * is lopsided when there are only a few: hydrogen's one proton sat off to the side.
+ */
+export function nucleusSpots(count: number, spacing: number): { x: number; y: number }[] {
+  const spots = Array.from({ length: count }, (_, i) => {
+    const d = spacing * Math.sqrt(i + 0.5);
+    const a = i * 2.39996323; // golden angle
+    return { x: d * Math.cos(a), y: d * Math.sin(a) };
+  });
+  const mx = spots.reduce((n, p) => n + p.x, 0) / count;
+  const my = spots.reduce((n, p) => n + p.y, 0) / count;
+  return spots.map((p) => ({ x: p.x - mx, y: p.y - my }));
+}
+
 export function atomSvg(m: AtomModel): SVGSVGElement {
   const root = svg('svg', { viewBox: `0 0 ${SIZE} ${SIZE}`, class: 'atom', role: 'img', 'aria-label': m.label });
 
@@ -50,13 +65,12 @@ export function atomSvg(m: AtomModel): SVGSVGElement {
   const spacing = r * 1.85;
   const nucleusRadius = spacing * Math.sqrt(count) + r;
   const nucleus = svg('g', { class: 'nucleus' });
+  const spots = nucleusSpots(count, spacing);
   particleKinds(m.protons, m.neutrons).forEach((kind, i) => {
-    const d = spacing * Math.sqrt(i + 0.5);
-    const a = i * 2.39996323; // golden angle
     nucleus.append(
       svg('circle', {
-        cx: (C + d * Math.cos(a)).toFixed(2),
-        cy: (C + d * Math.sin(a)).toFixed(2),
+        cx: (C + spots[i]!.x).toFixed(2),
+        cy: (C + spots[i]!.y).toFixed(2),
         r,
         class: kind === 'p' ? 'proton' : 'neutron',
       }),

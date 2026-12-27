@@ -119,7 +119,9 @@ export function packNucleus(count: number, r: number): Vec[] {
       a[0] *= 0.97; a[1] *= 0.97; a[2] *= 0.97;
     }
   }
-  return pts;
+  // Balance the ball on the centre, so a lone proton sits exactly in the middle.
+  const mean = [0, 1, 2].map((k) => pts.reduce((n, p) => n + p[k]!, 0) / count);
+  return pts.map((p) => [p[0] - mean[0]!, p[1] - mean[1]!, p[2] - mean[2]!]);
 }
 
 interface Drawable {
