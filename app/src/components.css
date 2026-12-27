@@ -17,6 +17,7 @@
 .lede {
   margin: 0 0 12px;
   color: var(--muted);
+  font-size: var(--fs-md);
 }
 
 .loading,
@@ -188,10 +189,11 @@
 .nav-btn {
   display: inline-flex;
   align-items: center;
+  gap: 6px;
   position: relative;
   min-height: var(--btn-md);
   padding: 0 14px;
-  border: 1px solid var(--rule);
+  border: 2px solid var(--rule);
   border-radius: var(--radius);
   background: var(--surface);
   color: var(--ink);
@@ -247,6 +249,27 @@
   background: var(--surface);
 }
 
+/* Settings: a thin line between sections, no cards, as in RockID. */
+.settings-view {
+  max-width: 608px; /* 640 with the page's side margins */
+  margin-inline: auto;
+}
+
+.settings-view h2 {
+  margin: 0 0 8px;
+  font-size: var(--fs-xl);
+}
+
+.settings-view p {
+  margin: 8px 0;
+}
+
+.about {
+  margin-top: 20px;
+  padding-top: 6px;
+  border-top: 1px solid var(--rule);
+}
+
 .about > summary {
   min-height: var(--tap);
   padding: 9px 0;
@@ -282,20 +305,32 @@
 }
 
 .cite {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  min-height: var(--tap);
+  min-height: var(--btn-sm);
   margin-top: 2px;
-  padding: 0 12px;
+  padding: 0 10px;
   border: 1px solid var(--rule);
   border-radius: 999px;
   color: var(--link);
-  font-size: var(--fs-md);
+  font-size: var(--fs-sm);
   text-decoration: none;
 }
 
 .cite::after {
   content: "\00a0\2197";
+}
+
+/* Drawn 28px tall, and still takes taps 44px high (spec 10.5). */
+.cite::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  height: var(--tap);
+  transform: translateY(-50%);
 }
 
 .concept {
@@ -323,7 +358,7 @@
 .unit-picker {
   display: inline-flex;
   margin-bottom: 4px;
-  border: 1px solid var(--rule);
+  border: 2px solid var(--rule);
   border-radius: var(--radius);
 }
 
@@ -341,11 +376,11 @@
 }
 
 .unit-btn:first-child {
-  border-radius: 9px 0 0 9px;
+  border-radius: 8px 0 0 8px;
 }
 
 .unit-btn:last-child {
-  border-radius: 0 9px 9px 0;
+  border-radius: 0 8px 8px 0;
 }
 
 /* 36px buttons take taps 44px high, by an invisible area around them (spec 10.5).
@@ -442,7 +477,7 @@
   min-height: var(--btn-md);
   font-size: var(--fs-md);
   padding: 0 14px;
-  border: 1px solid var(--rule);
+  border: 2px solid var(--rule);
   border-radius: var(--radius);
   background: var(--surface);
   font-weight: 600;
@@ -608,7 +643,7 @@
 .combine-tray {
   min-height: var(--tap);
   padding: 8px;
-  border: 1px dashed var(--rule);
+  border: 2px dashed var(--rule);
   border-radius: var(--radius);
   background: var(--surface);
 }
@@ -624,14 +659,14 @@
   position: relative;
   min-height: var(--btn-md);
   padding: 0 14px;
-  border: 1.5px solid var(--rule);
+  border: 2px solid var(--rule);
   border-radius: 999px;
   background: var(--surface);
   color: var(--ink);
   font: inherit;
   font-size: var(--fs-md);
   font-weight: 600;
-  line-height: 33px;
+  line-height: 32px;
   cursor: pointer;
 }
 
@@ -654,7 +689,7 @@
 }
 
 .chip-x {
-  font-weight: 700;
+  align-self: center;
 }
 
 span.chip {
@@ -675,7 +710,7 @@ span.chip {
   padding: 0 18px;
   border-radius: var(--radius);
   background: var(--link);
-  color: #fff;
+  color: var(--on-link);
   font-size: var(--fs-md);
   font-weight: 700;
   text-decoration: none;
@@ -731,14 +766,18 @@ button.tile[aria-pressed="true"] {
   display: none;
 }
 
-.layer > summary::after {
-  content: '＋';
+.layer > summary > .icon {
   margin-left: auto;
   color: var(--muted);
 }
 
-.layer[open] > summary::after {
-  content: '−';
+/* A plus while folded, a minus while open. */
+.layer[open] > summary .icon-up {
+  display: none;
+}
+
+.icon {
+  flex: none;
 }
 
 .layer-n {
@@ -771,6 +810,9 @@ button.tile[aria-pressed="true"] {
 
 .hazard-badge {
   margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-weight: 800;
 }
 

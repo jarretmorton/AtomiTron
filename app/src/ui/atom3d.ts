@@ -7,6 +7,7 @@
 // to spin it, pinch (or wheel, or the buttons) to zoom. With reduced motion on,
 // nothing moves until the reader drags it.
 
+import { icon } from './icons';
 import type { AtomModel } from './atom';
 
 type Vec = [number, number, number];
@@ -411,17 +412,17 @@ export function openAtom3d(m: AtomModel, title: string, legend: HTMLElement): vo
   const close = document.createElement('button');
   close.type = 'button';
   close.className = 'nav-btn';
-  close.textContent = '✕ Close';
-  const zoomButton = (text: string, label: string) => {
+  close.append(icon('close'), 'Close');
+  const zoomButton = (name: 'minus' | 'plus', label: string) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'nav-btn';
-    b.textContent = text;
+    b.append(icon(name));
     b.setAttribute('aria-label', label);
     return b;
   };
-  const zoomOut = zoomButton('−', 'Zoom out');
-  const zoomIn = zoomButton('+', 'Zoom in');
+  const zoomOut = zoomButton('minus', 'Zoom out');
+  const zoomIn = zoomButton('plus', 'Zoom in');
   bar.append(h, zoomOut, zoomIn, close);
 
   const canvas = document.createElement('canvas');
