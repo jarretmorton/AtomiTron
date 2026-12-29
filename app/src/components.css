@@ -1024,6 +1024,10 @@ span.chip {
   --el-cl: #009e73;
   --el-s: #f0e442;
   --el-br: #d55e00;
+  --el-cu: #c98a62;
+  --el-au: #e3c04a;
+  --el-noble: #b7a5ea;
+  --el-metal: #a9b8c6;
 }
 
 
@@ -1188,4 +1192,143 @@ span.chip {
 
 .photos .photo {
   flex: 1 1 260px;
+}
+
+/* ---- The reaction stage (top of a result) ------------------------------------------ */
+
+/* Dark in both modes, so light shows as light. */
+:root {
+  --stage-bg: #0e1114;
+  --stage-label: #111111;
+  --stage-shell: #6c7986;
+  --stage-bond: #cfd6dc;
+  --stage-electron: #ffd633;
+  --stage-energy: #ffb84d;
+  --stage-ink: #f2f2ee;
+  --light-plain: #ffe9c2;
+  --light-white: #ffffff;
+  --light-red: #ff6a55;
+  --light-lilac: #c79bff;
+  --light-blue: #4f8dff;
+  --light-pale-blue: #9cc4ff;
+}
+
+.stage {
+  margin: 8px 0 12px;
+}
+
+.stage-view,
+.stage-slot {
+  position: relative;
+  /* The picture is drawn 2 wide to 1 tall; short screens get a lower one. */
+  aspect-ratio: 2;
+  width: 100%;
+  max-height: max(200px, 44vh);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--stage-bg);
+}
+
+.stage-slot {
+  margin: 8px 0 12px;
+}
+
+.stage-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: ew-resize;
+  touch-action: pan-y; /* sideways drags run the reaction; up and down still scroll */
+}
+
+.stage-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.stage-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.stage-play {
+  flex: none;
+  width: 104px;
+  min-height: var(--btn-lg);
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--link);
+  color: var(--on-link);
+  font: inherit;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.stage-slider {
+  flex: 1;
+  min-width: 0;
+  height: var(--tap);
+  margin: 0;
+  accent-color: var(--link);
+}
+
+/* Room for the longest caption, so the page below stays still. */
+.stage-caption {
+  min-height: 4.5em;
+  margin: 4px 0;
+}
+
+@media (max-width: 719px) {
+  .stage-caption {
+    min-height: 9em;
+  }
+}
+
+.stage-note {
+  color: var(--muted);
+  font-size: var(--fs-md);
+}
+
+.stage-found {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  margin: 0;
+  padding: 8px 16px;
+  border: 2px solid var(--highlight);
+  border-radius: var(--radius);
+  background: var(--stage-bg);
+  color: var(--stage-ink);
+  transform: translateX(-50%);
+  animation: stage-found 0.5s ease-out both;
+  pointer-events: none;
+}
+
+.stage-found .icon {
+  color: var(--highlight);
+}
+
+.stage-count {
+  display: block;
+  font-size: var(--fs-md);
+}
+
+@keyframes stage-found {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -16px) scale(0.9);
+  }
 }

@@ -21,10 +21,12 @@ import {
   type ReactionData,
 } from '../data/reactions';
 import type { Compound, Fact, Phase, Range, Reaction } from '../data/schema';
-import { bondDiagram, planBond, type AtomInfo } from '../ui/bond-diagram';
+import { bondDiagram, planBond, type AtomInfo, type BondPlan } from '../ui/bond-diagram';
 import { citation, conceptNote, el, factRow } from '../ui/fact';
 import { num } from '../ui/format';
-import { beforeAfter, crystal3d, energyHill, energyScale, formulaNode, molecule3d, photosFor, pubchemDrawing } from '../ui/visuals';
+import { reactionStage } from '../ui/stage';
+import { PHOTOS } from '../content/media';
+import { beforeAfter, crystal3d, hasCrystal, energyHill, energyScale, formulaNode, molecule3d, photosFor, pubchemDrawing } from '../ui/visuals';
 
 const PHASE: Record<Phase, string> = { s: 's', l: 'l', g: 'g' };
 
@@ -137,7 +139,7 @@ function substanceCard(c: Compound): HTMLElement {
   // What it looks like as a structure: PubChem's drawing, and a 3D model you
   // can turn (molecules) or a small crystal (salts with a verified statement).
   const visuals = el('div', 'visual-row');
-  visuals.append(pubchemDrawing(c));
+  if (!c.element) visuals.append(pubchemDrawing(c)); // pure elements have no drawing in the bundle
   const model = molecule3d(c) ?? crystal3d(c);
   if (model) visuals.append(model);
   card.append(visuals);
@@ -183,8 +185,8 @@ async function atomInfo(symbol: string): Promise<AtomInfo | undefined> {
   return { symbol, shells: shells.value as number[], valence: valence.value as number, metal: e.classification.value === 'Metal' };
 }
 
-/** The bond diagram for a reaction with one product, when the data fits one. */
-async function diagramFor(r: Reaction, data: ReactionData): Promise<HTMLElement | null> {
+/** The electron plan for a reaction with one product, when the data fits one. */
+async function bondFor(r: Reaction, data: ReactionData): Promise<BondPlan | null> {
   const type = r.bonding?.type;
   if (!type || !isRenderable(type) || r.products?.length !== 1) return null;
   const product = data.compounds.get(r.products[0]!.substance);
@@ -193,8 +195,7 @@ async function diagramFor(r: Reaction, data: ReactionData): Promise<HTMLElement 
   if (!formula) return null;
   const infos = new Map<string, AtomInfo | undefined>();
   for (const s of Object.keys(formula)) infos.set(s, await atomInfo(s));
-  const plan = planBond(type.value, formula, (s) => infos.get(s));
-  return plan ? bondDiagram(plan, `How the electrons move when ${nameOf(product)} forms`) : null;
+  return planBond(type.value, formula, (s) => infos.get(s));
 }
 
 function shellsList(r: Reaction, data: ReactionData): HTMLElement | null {
@@ -219,8 +220,26 @@ function shellsList(r: Reaction, data: ReactionData): HTMLElement | null {
 function entryView(r: Reaction, data: ReactionData, scale: number): HTMLElement {
   const art = el('article', 'card entry');
   art.append(el('h2', undefined, r.title));
+  // The stage keeps its place while it loads, so the page doesn't jump.
+  const stageSlot = el('div', 'stage-slot');
   const hz = hazardBox(r);
+  art.append(stageSlot);
   if (hz) art.append(hz);
+  const product = r.products?.length === 1 ? data.compounds.get(r.products[0]!.substance) : undefined;
+  const bond = bondFor(r, data);
+  bond
+    .then((plan) =>
+      reactionStage(r, {
+        data,
+        energyMax: scale,
+        bond: plan,
+        info: atomInfo,
+        photo: PHOTOS.find((p) => p.endsStage && p.reactions.includes(r.id.slice('reaction:'.length))),
+        lattice: !!product && hasCrystal(product),
+      }),
+    )
+    .then((stage) => (stage ? stageSlot.replaceWith(stage) : stageSlot.remove()))
+    .catch(() => stageSlot.remove()); // the layers below hold every fact without it
 
   if (r.kind === 'no-reaction') {
     art.append(statements(r.summary) ?? el('p', undefined, ''), el('h3', undefined, 'Why'), statements(r.whyNot) ?? el('p'));
@@ -230,16 +249,16 @@ function entryView(r: Reaction, data: ReactionData, scale: number): HTMLElement 
   }
 
   const diagramSlot = el('div', 'diagram-slot');
-  diagramFor(r, data).then((d) => {
-    if (d) diagramSlot.replaceWith(d);
+  bond.then((plan) => {
+    if (plan && product) diagramSlot.replaceWith(bondDiagram(plan, `How the electrons move when ${nameOf(product)} forms`));
     else diagramSlot.remove();
-  });
-  art.append(layer(1, 'What happens', true, statements(r.summary), beforeAfter(r, data.compounds), diagramSlot, photosFor(r)));
+  }, () => diagramSlot.remove());
+  art.append(layer(1, 'What happens', true, statements(r.summary), beforeAfter(r, data.compounds), photosFor(r)));
 
   const bt = r.bonding?.type;
   art.append(
     bt && isRenderable(bt)
-      ? layer(2, 'The bond', false, factRow('Kind of bond', bt), statements(r.bonding?.why), shellsList(r, data))
+      ? layer(2, 'The bond', false, factRow('Kind of bond', bt), statements(r.bonding?.why), diagramSlot, shellsList(r, data))
       : layer(2, 'The bond', false, el('p', 'note', 'The bond for this reaction hasn’t been checked against a source yet.')),
   );
 

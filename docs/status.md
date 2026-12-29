@@ -5,6 +5,40 @@ elements, and Combine mode with 57 compounds and 49 reactions. Phase 4
 (journal and challenges) hasn't started. The element data was refreshed from
 PubChem on 2026-12-29 (see below).*
 
+## The reaction stage (2026-12-29)
+
+Jarret chose all of the ideas from a
+[playable prototype](https://claude.ai/artifact/CWx2ba3SB5e9cyAN4PBJZm). Every
+result now opens with a stage where the combination plays out. It can be
+dragged forward or back, by the picture or the slider.
+
+- **What it draws, and from what** (`app/src/ui/stage.ts`, `stage-plan.ts`):
+  atoms from the balanced equation, molecule shapes and bonds from PubChem's
+  models, electrons from `planBond()`. Metals, salts and the two-atom
+  elements have no model here, so their atoms touch with no bond line.
+- **Energy** is rings moving out or in, their area in proportion to the
+  reaction energy, on one scale. **Light, bubbles, smoke and settling solid**
+  are drawn only where a verified statement describes them
+  (`app/src/content/effects.ts`, matched by record id and wording; a test
+  fails if they part). So rusting iron gets rings but no light.
+- **Captions** are verified statements with citations, or counts from the
+  equation. No new facts were written.
+- **Salt** ends on its crystal, then NASA's photo. A photo needs a stated
+  licence and `endsStage` in `media.ts`; salt is the only one so far.
+- **New discovery:** the first time a compound is made on a device, the stage
+  says so and counts it. Ids and dates are in `localStorage` under
+  `atomitron.discoveries` (`app/src/data/discoveries.ts`), ready for the
+  phase 4 journal, which should also back them up.
+- **Moved:** the hazard box sits right under the stage, and the looping
+  electron diagram is now in "The bond".
+- **Fixed on the way:** pure elements among the products (splitting water)
+  showed a broken drawing.
+- **Still to do:** PubChem's 3D or 2D records for H2, O2, N2, Cl2 and Br2
+  would give those their bond lines. PubChem refused requests from the cloud
+  container that day ("server too busy").
+- **Still to see on the iPad mini:** that sideways dragging doesn't fight
+  scrolling, and that it plays smoothly.
+
 ## Element data refreshed (2026-12-29)
 
 PubChem updated its element pages after our November run: a new Los Alamos

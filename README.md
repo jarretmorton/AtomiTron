@@ -20,7 +20,7 @@ Chemistry), and nothing ships without a passing verification record.
 
 - **Table:** all 118 elements, each marked metal, semi-metal or non-metal by a symbol as well as a color.
 - **Element pages:** the atom drawn in 2D or 3D, its numbers and what they mean, and its history and uses.
-- **Combine:** press and hold an element on the table, then tap another, to see what happens, why, how much energy it takes or gives off, and a hazard note where one is needed.
+- **Combine:** press and hold an element on the table, then tap another. The reaction plays out atom by atom, and can be dragged forward or back. Below it: what happens, why, how much energy it takes or gives off, and a hazard note where one is needed.
 - **Journal:** not built yet.
 - **Light, Dark and System,** in Settings (the gear), chosen per device.
 
