@@ -14,13 +14,13 @@ Chemistry), and nothing ships without a passing verification record.
 
 <img src="docs/screenshots/table.png" width="640" alt="The periodic table on an iPad in landscape, each element marked metal, semi-metal or non-metal with a matching symbol">
 
-<img src="docs/screenshots/element.png" width="316" alt="Sodium's page: its atom drawn with protons, neutrons and electrons, and each number with its source link"> <img src="docs/screenshots/combine.png" width="316" alt="Combine mode for sodium and chlorine: a hazard note, what happens, and the starting substances and product, each with a source link">
+<img src="docs/screenshots/element.png" width="316" alt="Sodium's page: its atom drawn with protons, neutrons and electrons, and each number with its source link"> <img src="docs/screenshots/combine.png" width="316" alt="The full result for sodium and chlorine: a hazard note, what happens, and the starting substances and product, each with a source link">
 
 ## Features
 
 - **Table:** all 118 elements, each marked metal, semi-metal or non-metal by a symbol as well as a color.
 - **Element pages:** the atom drawn in 2D or 3D, its numbers and what they mean, and its history and uses.
-- **Combine:** pick two substances to see what happens, why, how much energy it takes or gives off, and a hazard note where one is needed.
+- **Combine:** press and hold an element on the table, then tap another, to see what happens, why, how much energy it takes or gives off, and a hazard note where one is needed.
 - **Journal:** not built yet.
 - **Light, Dark and System,** in Settings (the gear), chosen per device.
 
@@ -50,7 +50,7 @@ Where it stands:
 - **Elements** ([report, 2026-11-15](verification/reports/elements-2026-11-15.md)):
   all 118, with 3,835 facts. 66 values are left out, each listed with the reason.
 - **Reactions** ([report, 2026-11-16](verification/reports/reactions-2026-11-16.md)):
-  49 reactions and 57 compounds in Combine mode, with 925 facts between them.
+  49 reactions and 57 compounds to combine, with 925 facts between them.
   Reaction energies are calculated from NIST formation enthalpies, with the
   math shown.
 - **Human spot check** ([checkpoint 1, 2026-11-15](verification/spot-reviews/checkpoint-1.md)):

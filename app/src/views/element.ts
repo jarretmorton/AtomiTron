@@ -4,6 +4,7 @@
 import { CONCEPTS } from '../content/concepts';
 import { ELEMENTS, findBySymbol, loadElement, type IndexRow } from '../data/elements';
 import { isRenderable } from '../data/facts';
+import { entriesWith, loadReactions } from '../data/reactions';
 import type { Element, Fact, Isotope } from '../data/schema';
 import { atomLegend, atomSvg, type AtomModel } from '../ui/atom';
 import { openAtom3d } from '../ui/atom3d';
@@ -225,6 +226,15 @@ function nav(row: IndexRow): HTMLElement {
   const i = ELEMENTS.indexOf(row);
   const prev = ELEMENTS[i - 1];
   const next = ELEMENTS[i + 1];
+  // Combine: the table with this element picked, when a checked reaction uses it.
+  const combine = el('a', 'nav-btn', 'Combine');
+  combine.href = `#/table/${row.symbol}`;
+  combine.setAttribute('aria-label', `Combine ${row.name}`);
+  loadReactions()
+    .then((data) => {
+      if (entriesWith([`element:${row.symbol}`], data).length) back.after(combine);
+    })
+    .catch(() => {}); // the table says so when the reactions can't load
   const spacer = el('span', 'nav-spacer');
   n.append(spacer);
   if (prev) {
