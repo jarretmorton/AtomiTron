@@ -25,9 +25,17 @@ against them. Every changed value is listed in
   predicted temperatures rule it out (oganesson, copernicium).
 - **Los Alamos densities aren't used.** Several gases are 1,000 times too
   high (nitrogen 1.2506 "g/cm³").
-- **Still to do: history and uses.** 167 of the 758 statements cite Los
-  Alamos passages that have been reworded. They need re-checking through the
-  Claude API, which costs money, so it waits for Jarret's go-ahead.
+- **History and uses re-checked (2026-12-29):** 167 of the 758 statements
+  cited Los Alamos passages that had been reworded. Three independent Claude
+  API verifiers checked each one against the new text: 44 stayed and 123 were
+  removed (68 uses, 50 history, 5 discovery years), leaving 635. It cost
+  about $4.29. Reasons are in
+  [the re-check report](../verification/agent-runs/2026-12-29-api-recheck-52483612226/report.md).
+  Many removed statements aren't known to be wrong; the new passage just
+  doesn't say them. Moscovium and oganesson now have no history, and plutonium no
+  uses.
+  Writing new statements from the new passages would be another paid run and
+  hasn't been decided.
 - `python -m pipeline.elements --only 33 --recheck density` updates single
   fields. After any change to element temperatures, run
   `python -m pipeline.compounds --states`.
@@ -536,8 +544,8 @@ Still open from requirements section 9:
      uses text verified through the Claude API.
 3. ~~Checkpoint 1.~~ Done 2026-11-15: see the section above. Its four
    fixes are built.
-4. **Re-check the 167 history and uses statements** whose Los Alamos passages
-   changed (see the top of this file).
+4. ~~Re-check the 167 history and uses statements.~~ Done 2026-12-29 (see the
+   top of this file).
 5. **Phase 4:** the discovery journal, badges, challenges, export and import.
    Checkpoint 2 follows it.
 6. ~~Combine Table and Combine into one page.~~ Built 2026-12-29: see

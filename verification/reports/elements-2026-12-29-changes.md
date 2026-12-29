@@ -2,7 +2,7 @@
 
 Every published element value compared with the version it replaces (verified 2026-11-15). Reasons for anything left out are in [elements-2026-12-29.md](elements-2026-12-29.md).
 
-History and uses statements are carried over unchanged. 167 of them cite Los Alamos passages that PubChem has since reworded, so they still need checking against the new text.
+The tables below cover the element values. History and uses were re-checked separately: 167 of the 758 statements cited Los Alamos passages that PubChem had reworded. 44 are still supported and 123 were removed, which leaves 635. Every removed statement and the reason is in [the re-check report](../agent-runs/2026-12-29-api-recheck-52483612226/report.md).
 
 ## Added (13)
 
