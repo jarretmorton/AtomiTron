@@ -518,16 +518,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/13#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin word alumen, alum.",
-      "evidence": "From the Latin word alumen, alum.",
+      "retrievedValue": "The name aluminum comes from the Latin word alumen, which refers to alum, a type of aluminum sulfate.",
+      "evidence": "The name aluminum comes from the Latin word alumen, which refers to alum, a type of aluminum sulfate.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Al.discovery.story.1",
@@ -630,28 +630,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "It can be deposited on the surface of glass to make mirrors",
       "evidence": "It can be deposited on the surface of glass to make mirrors",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Al.uses.3",
-      "subject": {
-        "entity": "element:Al",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Aluminum alloys are important in the construction of modern aircraft and rockets.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/13#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "These alloys are of vital importance in the construction of modern aircraft and rockets.",
-      "evidence": "These alloys are of vital importance in the construction of modern aircraft and rockets.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

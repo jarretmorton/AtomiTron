@@ -1067,28 +1067,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Ca.discovery.story.1",
-      "subject": {
-        "entity": "element:Ca",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
-      "claimedValue": "The Romans made lime under the name calx, but calcium metal was not discovered until 1808.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/20#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Though lime was prepared by the Romans in the first century under the name calx, the metal was not discovered until 1808.",
-      "evidence": "Though lime was prepared by the Romans in the first century under the name calx, the metal was not discovered until 1808.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Ca.uses.0",
       "subject": {
         "entity": "element:Ca",

@@ -380,7 +380,7 @@
           "uncertain": false,
           "source": {
             "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Uses",
-            "retrieved": "2026-11-14",
+            "retrieved": "2026-12-29",
             "via": "Los Alamos National Laboratory"
           },
           "verification": {
@@ -406,20 +406,6 @@
       "discovery": {
         "story": [
           {
-            "value": "The name cesium comes from the Latin word caesius, which means sky blue.",
-            "unit": null,
-            "uncertain": false,
-            "source": {
-              "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-              "retrieved": "2026-11-14",
-              "via": "Los Alamos National Laboratory"
-            },
-            "verification": {
-              "status": "pass",
-              "recordId": "Cs.discovery.story.0"
-            }
-          },
-          {
             "value": "Cesium was discovered in 1860 by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff.",
             "unit": null,
             "uncertain": false,
@@ -430,7 +416,7 @@
             },
             "verification": {
               "status": "pass",
-              "recordId": "Cs.discovery.story.1"
+              "recordId": "Cs.discovery.story.0"
             }
           },
           {
@@ -444,24 +430,10 @@
             },
             "verification": {
               "status": "pass",
-              "recordId": "Cs.discovery.story.2"
+              "recordId": "Cs.discovery.story.1"
             }
           }
-        ],
-        "year": {
-          "value": 1860,
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Cs.discovery.year"
-          }
-        }
+        ]
       }
     }
   ]

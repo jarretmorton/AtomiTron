@@ -44,21 +44,7 @@
           "recordId": "Xe.discovery.story.2"
         }
       }
-    ],
-    "year": {
-      "value": 1898,
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=History",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Xe.discovery.year"
-      }
-    }
+    ]
   },
   "uses": [
     {
@@ -102,45 +88,9 @@
         "status": "pass",
         "recordId": "Xe.uses.2"
       }
-    },
-    {
-      "value": "Xenon gas is used in making electron tubes.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Xe.uses.3"
-      }
     }
   ],
   "records": [
-    {
-      "id": "Xe.discovery.year",
-      "subject": {
-        "entity": "element:Xe",
-        "field": "/discovery/year"
-      },
-      "method": "agent",
-      "claimedValue": 1898,
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered in 1898 by Ramsay and Travers in residue left after evaporating liquid air.",
-      "evidence": "Discovered in 1898 by Ramsay and Travers in residue left after evaporating liquid air.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
     {
       "id": "Xe.discovery.story.0",
       "subject": {
@@ -264,28 +214,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "xenon ions were used as a fuel in an experimental ion engine aboard the space probe Deep Space 1.",
       "evidence": "xenon ions were used as a fuel in an experimental ion engine aboard the space probe Deep Space 1.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Xe.uses.3",
-      "subject": {
-        "entity": "element:Xe",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Xenon gas is used in making electron tubes.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The gas is used in making electron tubes",
-      "evidence": "The gas is used in making electron tubes",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

@@ -561,16 +561,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/53#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered by Courtois in 1811",
-      "evidence": "Discovered by Courtois in 1811",
+      "retrievedValue": "It was discovered in 1811 by Bernard Courtois, a French chemist",
+      "evidence": "It was discovered in 1811 by Bernard Courtois, a French chemist",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "I.discovery.story.0",
@@ -651,28 +651,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Potassium iodide (KI) is used to make photographic film",
       "evidence": "Potassium iodide (KI) is used to make photographic film",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "I.uses.1",
-      "subject": {
-        "entity": "element:I",
-        "field": "/uses/1"
-      },
-      "method": "agent",
-      "claimedValue": "Iodine compounds are very useful in medicine.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/53#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Iodine compounds are important in organic chemistry and very useful in medicine.",
-      "evidence": "Iodine compounds are important in organic chemistry and very useful in medicine.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

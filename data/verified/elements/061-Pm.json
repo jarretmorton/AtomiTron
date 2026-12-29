@@ -324,52 +324,10 @@
             "status": "pass",
             "recordId": "Pm.uses.1"
           }
-        },
-        {
-          "value": "Light made with promethium and a phosphor can be used for signs or signals that need to work dependably.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Pm.uses.2"
-          }
-        },
-        {
-          "value": "Promethium has applications as a source of beta radiation in gauges that measure thickness.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Pm.uses.3"
-          }
         }
       ],
       "discovery": {
         "story": [
-          {
-            "value": "Promethium is named after Prometheus, a figure from Greek mythology who stole fire from heaven.",
-            "unit": null,
-            "uncertain": false,
-            "source": {
-              "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=History",
-              "retrieved": "2026-11-14",
-              "via": "Los Alamos National Laboratory"
-            },
-            "verification": {
-              "status": "pass",
-              "recordId": "Pm.discovery.story.0"
-            }
-          },
           {
             "value": "The Czech chemist Bohuslav Brauner predicted in 1902 that promethium existed.",
             "unit": null,
@@ -381,7 +339,7 @@
             },
             "verification": {
               "status": "pass",
-              "recordId": "Pm.discovery.story.1"
+              "recordId": "Pm.discovery.story.0"
             }
           },
           {
@@ -395,7 +353,7 @@
             },
             "verification": {
               "status": "pass",
-              "recordId": "Pm.discovery.story.2"
+              "recordId": "Pm.discovery.story.1"
             }
           }
         ]

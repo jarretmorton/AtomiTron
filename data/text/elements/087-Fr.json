@@ -29,20 +29,6 @@
           "status": "pass",
           "recordId": "Fr.discovery.story.1"
         }
-      },
-      {
-        "value": "Marguerite Perey, who worked at the Curie Institute in Paris, discovered francium in 1939.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/87#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Fr.discovery.story.2"
-        }
       }
     ],
     "year": {
@@ -134,28 +120,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "in 1939 while analyzing actinium's decay sequence",
       "evidence": "in 1939 while analyzing actinium's decay sequence",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Fr.discovery.story.2",
-      "subject": {
-        "entity": "element:Fr",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Marguerite Perey, who worked at the Curie Institute in Paris, discovered francium in 1939.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/87#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered in 1939 by Mlle. Marguerite Perey of the Curie Institute, Paris.",
-      "evidence": "Discovered in 1939 by Mlle. Marguerite Perey of the Curie Institute, Paris.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

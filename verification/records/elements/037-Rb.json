@@ -660,16 +660,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/37#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered in 1861 by Bunsen and Kirchoff in the mineral lepidolite by use of the spectroscope.",
-      "evidence": "Discovered in 1861 by Bunsen and Kirchoff in the mineral lepidolite by use of the spectroscope.",
+      "retrievedValue": "In 1861, rubidium was discovered by two famed German scientists",
+      "evidence": "In 1861, rubidium was discovered by two famed German scientists",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Rb.discovery.story.0",
@@ -766,48 +766,26 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Rubidium is used as a part of photocells.",
+      "claimedValue": "Rubidium has been used in making special glasses.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/37#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Rubidium is used as a getter in vacuum tubes and as a photocell component.",
-      "evidence": "Rubidium is used as a getter in vacuum tubes and as a photocell component.",
+      "retrievedValue": "Rubidium can also be used to make special types of glass",
+      "evidence": "Rubidium can also be used to make special types of glass",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Rb.uses.2",
       "subject": {
         "entity": "element:Rb",
         "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Rubidium has been used in making special glasses.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/37#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It has been used in making special glasses.",
-      "evidence": "It has been used in making special glasses.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Rb.uses.3",
-      "subject": {
-        "entity": "element:Rb",
-        "field": "/uses/3"
       },
       "method": "agent",
       "claimedValue": "Because rubidium is easily ionized, it might be used as a propellant in ion engines on spacecraft.",

@@ -480,16 +480,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/85#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Synthesized in 1940 by D.R. Corson, K.R. MacKenzie, and E. Segre at the University of California",
-      "evidence": "Synthesized in 1940 by D.R. Corson, K.R. MacKenzie, and E. Segre at the University of California",
+      "retrievedValue": "In 1940, D.R. Corson, K.R. MacKenzie, and Emilio Segrè were able to create element 85",
+      "evidence": "In 1940, D.R. Corson, K.R. MacKenzie, and Emilio Segrè were able to create element 85",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "At.discovery.story.0",
@@ -502,16 +502,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/85#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek astatos meaning unstable.",
-      "evidence": "From the Greek astatos meaning unstable.",
+      "retrievedValue": "They chose the name astatine for their discovery, inspired by the Greek word astatos, meaning \"unstable.\"",
+      "evidence": "They chose the name astatine for their discovery, inspired by the Greek word astatos, meaning \"unstable.\"",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "At.discovery.story.1",
@@ -524,16 +524,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/85#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Synthesized in 1940 by D.R. Corson, K.R. MacKenzie, and E. Segre at the University of California",
-      "evidence": "Synthesized in 1940 by D.R. Corson, K.R. MacKenzie, and E. Segre at the University of California",
+      "retrievedValue": "In 1940, D.R. Corson, K.R. MacKenzie, and Emilio Segrè were able to create element 85 in a particle accelerator",
+      "evidence": "In 1940, D.R. Corson, K.R. MacKenzie, and Emilio Segrè were able to create element 85 in a particle accelerator",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "At.uses.0",

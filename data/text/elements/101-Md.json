@@ -22,26 +22,12 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/101#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
           "status": "pass",
           "recordId": "Md.discovery.story.1"
-        }
-      },
-      {
-        "value": "When mendelevium was first identified, it was made one atom at a time.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/101#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Md.discovery.story.2"
         }
       }
     ],
@@ -73,20 +59,6 @@
       "verification": {
         "status": "pass",
         "recordId": "Md.uses.0"
-      }
-    },
-    {
-      "value": "Scientists have used one form of mendelevium to learn about some of its chemical properties in aqueous solution.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/101#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Md.uses.1"
       }
     }
   ],
@@ -146,38 +118,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/101#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Mendelevium is named after Dmitri Mendeleev.",
-      "evidence": "Mendelevium is named after Dmitri Mendeleev.",
+      "retrievedValue": "the new element would be named after Dmitri Mendeleev, the father of the periodic table",
+      "evidence": "the new element would be named after Dmitri Mendeleev, the father of the periodic table",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Md.discovery.story.2",
-      "subject": {
-        "entity": "element:Md",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "When mendelevium was first identified, it was made one atom at a time.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/101#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "This first identification was notable in that 256Md was synthesized on a one-atom-at-a-time basis.",
-      "evidence": "This first identification was notable in that 256Md was synthesized on a one-atom-at-a-time basis.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Md.uses.0",
@@ -192,28 +142,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "it currently has no uses outside of basic scientific research.",
       "evidence": "it currently has no uses outside of basic scientific research.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Md.uses.1",
-      "subject": {
-        "entity": "element:Md",
-        "field": "/uses/1"
-      },
-      "method": "agent",
-      "claimedValue": "Scientists have used one form of mendelevium to learn about some of its chemical properties in aqueous solution.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/101#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "256Md has been used to elucidate some of the chemical properties of mendelevium in aqueous solution.",
-      "evidence": "256Md has been used to elucidate some of the chemical properties of mendelevium in aqueous solution.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

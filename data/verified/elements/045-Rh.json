@@ -339,20 +339,6 @@
       },
       "uses": [
         {
-          "value": "Rhodium is used in jewelry.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Rh.uses.0"
-          }
-        },
-        {
           "value": "Rhodium is used to make electrical contacts.",
           "unit": null,
           "uncertain": false,
@@ -363,7 +349,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "Rh.uses.1"
+            "recordId": "Rh.uses.0"
           }
         },
         {
@@ -377,21 +363,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "Rh.uses.2"
-          }
-        },
-        {
-          "value": "Rhodium is mixed into platinum and palladium as an alloying agent to make them harder.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Rh.uses.3"
+            "recordId": "Rh.uses.1"
           }
         }
       ],

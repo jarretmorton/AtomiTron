@@ -3,20 +3,6 @@
   "discovery": {
     "story": [
       {
-        "value": "Thulium is named after Thule, the earliest name for Scandinavia.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/69#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Tm.discovery.story.0"
-        }
-      },
-      {
         "value": "Thulium was discovered by the Swedish chemist Per Theodor Cleve in 1879.",
         "unit": null,
         "uncertain": false,
@@ -27,7 +13,7 @@
         },
         "verification": {
           "status": "pass",
-          "recordId": "Tm.discovery.story.1"
+          "recordId": "Tm.discovery.story.0"
         }
       },
       {
@@ -41,7 +27,7 @@
         },
         "verification": {
           "status": "pass",
-          "recordId": "Tm.discovery.story.2"
+          "recordId": "Tm.discovery.story.1"
         }
       }
     ]
@@ -60,34 +46,6 @@
         "status": "pass",
         "recordId": "Tm.uses.0"
       }
-    },
-    {
-      "value": "Natural thulium has possible use in ferrites, which are ceramic magnetic materials used in microwave equipment.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/69#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Tm.uses.1"
-      }
-    },
-    {
-      "value": "Natural thulium can be used for doping fiber lasers.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/69#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Tm.uses.2"
-      }
     }
   ],
   "records": [
@@ -96,28 +54,6 @@
       "subject": {
         "entity": "element:Tm",
         "field": "/discovery/story/0"
-      },
-      "method": "agent",
-      "claimedValue": "Thulium is named after Thule, the earliest name for Scandinavia.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/69#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Named after Thule, the earliest name for Scandinavia.",
-      "evidence": "Named after Thule, the earliest name for Scandinavia.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Tm.discovery.story.1",
-      "subject": {
-        "entity": "element:Tm",
-        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Thulium was discovered by the Swedish chemist Per Theodor Cleve in 1879.",
@@ -136,10 +72,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Tm.discovery.story.2",
+      "id": "Tm.discovery.story.1",
       "subject": {
         "entity": "element:Tm",
-        "field": "/discovery/story/2"
+        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Thulium was first isolated by the American chemist Charles James in 1911.",
@@ -170,50 +106,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "although one of its isotopes, thulium-169, could be used as a radiation source for portable X-ray machines.",
       "evidence": "although one of its isotopes, thulium-169, could be used as a radiation source for portable X-ray machines.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Tm.uses.1",
-      "subject": {
-        "entity": "element:Tm",
-        "field": "/uses/1"
-      },
-      "method": "agent",
-      "claimedValue": "Natural thulium has possible use in ferrites, which are ceramic magnetic materials used in microwave equipment.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/69#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Natural thulium also has possible use in ferrites (ceramic magnetic materials) used in microwave equipment",
-      "evidence": "Natural thulium also has possible use in ferrites (ceramic magnetic materials) used in microwave equipment",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Tm.uses.2",
-      "subject": {
-        "entity": "element:Tm",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Natural thulium can be used for doping fiber lasers.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/69#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Natural thulium also has possible use in ferrites (ceramic magnetic materials) used in microwave equipment, and can be used for doping fiber lasers.",
-      "evidence": "Natural thulium also has possible use in ferrites (ceramic magnetic materials) used in microwave equipment, and can be used for doping fiber lasers.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

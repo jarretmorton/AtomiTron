@@ -731,16 +731,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/10#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered by Ramsay and Travers in 1898.",
-      "evidence": "Discovered by Ramsay and Travers in 1898.",
+      "retrievedValue": "In 1898, during a six-week period, British chemists William Ramsay and Morris Travers discovered three noble gases",
+      "evidence": "In 1898, during a six-week period, British chemists William Ramsay and Morris Travers discovered three noble gases",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Ne.discovery.story.0",
@@ -775,16 +775,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/10#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered by Ramsay and Travers in 1898.",
-      "evidence": "Discovered by Ramsay and Travers in 1898.",
+      "retrievedValue": "In 1898, during a six-week period, British chemists William Ramsay and Morris Travers discovered three noble gases",
+      "evidence": "In 1898, during a six-week period, British chemists William Ramsay and Morris Travers discovered three noble gases",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Ne.discovery.story.2",
@@ -865,28 +865,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Neon is also used to make high voltage indicators and is combined with helium to make helium-neon lasers.",
       "evidence": "Neon is also used to make high voltage indicators and is combined with helium to make helium-neon lasers.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Ne.uses.3",
-      "subject": {
-        "entity": "element:Ne",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Neon is used in devices such as lightning arrestors and TV tubes.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/10#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "neon also functions in high-voltage indicators, lightning arrestors, wave meter tubes, and TV tubes.",
-      "evidence": "neon also functions in high-voltage indicators, lightning arrestors, wave meter tubes, and TV tubes.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

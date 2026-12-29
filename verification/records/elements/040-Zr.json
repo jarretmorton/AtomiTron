@@ -961,28 +961,6 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Zirconium oxide, also called zircon, is used as a gem material.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Zirconium oxide (zircon) has a high index of refraction and is used as a gem material.",
-      "evidence": "Zirconium oxide (zircon) has a high index of refraction and is used as a gem material.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Zr.uses.2",
-      "subject": {
-        "entity": "element:Zr",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "Zirconium dioxide can withstand very high temperatures and is used to line the walls of high temperature furnaces.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
@@ -999,10 +977,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Zr.uses.3",
+      "id": "Zr.uses.2",
       "subject": {
         "entity": "element:Zr",
-        "field": "/uses/3"
+        "field": "/uses/2"
       },
       "method": "agent",
       "claimedValue": "Zirconium is widely used in nuclear reactors.",

@@ -88,20 +88,6 @@
         "status": "pass",
         "recordId": "Ta.uses.2"
       }
-    },
-    {
-      "value": "Tantalum oxide is used to make special glass for camera lenses.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/73#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Ta.uses.3"
-      }
     }
   ],
   "records": [
@@ -228,28 +214,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Tantalum pentoxide (Ta2O5), one of tantalum's compounds, is a dielectric material and is used to make capacitors.",
       "evidence": "Tantalum pentoxide (Ta2O5), one of tantalum's compounds, is a dielectric material and is used to make capacitors.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Ta.uses.3",
-      "subject": {
-        "entity": "element:Ta",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Tantalum oxide is used to make special glass for camera lenses.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/73#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Tantalum oxide is used to make special glass with high index of refraction for camera lenses.",
-      "evidence": "Tantalum oxide is used to make special glass with high index of refraction for camera lenses.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

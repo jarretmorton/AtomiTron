@@ -74,20 +74,6 @@
         "status": "pass",
         "recordId": "As.uses.1"
       }
-    },
-    {
-      "value": "Arsenic is used in bronzing.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/33#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "As.uses.2"
-      }
     }
   ],
   "records": [
@@ -192,28 +178,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Gallium arsenide (GaAs) can produce laser light directly from electricity.",
       "evidence": "Gallium arsenide (GaAs) can produce laser light directly from electricity.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "As.uses.2",
-      "subject": {
-        "entity": "element:As",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Arsenic is used in bronzing.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/33#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Arsenic is used in bronzing, pyrotechny, and for hardening and improving the sphericity of shot.",
-      "evidence": "Arsenic is used in bronzing, pyrotechny, and for hardening and improving the sphericity of shot.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

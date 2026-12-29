@@ -90,20 +90,6 @@
       }
     },
     {
-      "value": "Uranium metal is used as a target to produce high-energy X-rays.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "U.uses.2"
-      }
-    },
-    {
       "value": "Uranium compounds have been used for centuries to color glass.",
       "unit": null,
       "uncertain": false,
@@ -114,7 +100,7 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "U.uses.3"
+        "recordId": "U.uses.2"
       }
     }
   ],
@@ -256,28 +242,6 @@
       "subject": {
         "entity": "element:U",
         "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Uranium metal is used as a target to produce high-energy X-rays.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Uranium metal is used for X-ray targets for production of high-energy X-rays",
-      "evidence": "Uranium metal is used for X-ray targets for production of high-energy X-rays",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "U.uses.3",
-      "subject": {
-        "entity": "element:U",
-        "field": "/uses/3"
       },
       "method": "agent",
       "claimedValue": "Uranium compounds have been used for centuries to color glass.",

@@ -612,16 +612,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/4#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Beryllium is used as an alloying agent in producing beryllium copper, which is extensively used for springs, electrical contacts",
-      "evidence": "Beryllium is used as an alloying agent in producing beryllium copper, which is extensively used for springs, electrical contacts",
+      "retrievedValue": "The alloy beryllium copper is used for springs, electrical contacts, spot-welding electrodes, and non-sparking tools.",
+      "evidence": "The alloy beryllium copper is used for springs, electrical contacts, spot-welding electrodes, and non-sparking tools.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Be.uses.2",
@@ -630,42 +630,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Beryllium is used in parts of the space shuttle, such as the windshield frame and brake discs.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/4#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Other uses include windshield frame, brake discs, support beams, and other structural components of the space shuttle.",
-      "evidence": "Other uses include windshield frame, brake discs, support beams, and other structural components of the space shuttle.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Be.uses.3",
-      "subject": {
-        "entity": "element:Be",
-        "field": "/uses/3"
-      },
-      "method": "agent",
       "claimedValue": "Beryllium is used in things such as gyroscopes and computer parts.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/4#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It is used in gyroscopes, computer parts, and instruments where lightness, stiffness, and dimensional stability are required.",
-      "evidence": "It is used in gyroscopes, computer parts, and instruments where lightness, stiffness, and dimensional stability are required.",
+      "retrievedValue": "It is used in computer parts, gyroscopes and other aircraft components, space-telescope mirrors, and a variety of other instruments.",
+      "evidence": "It is used in computer parts, gyroscopes and other aircraft components, space-telescope mirrors, and a variety of other instruments.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     }
   ]
 }

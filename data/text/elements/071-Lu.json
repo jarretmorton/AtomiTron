@@ -74,34 +74,6 @@
         "status": "pass",
         "recordId": "Lu.uses.0"
       }
-    },
-    {
-      "value": "Stable forms of lutetium can be used as catalysts in processes such as hydrogenation and polymerization.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/71#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Lu.uses.1"
-      }
-    },
-    {
-      "value": "Almost no other commercial uses have been found for lutetium yet.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/71#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Lu.uses.2"
-      }
     }
   ],
   "records": [
@@ -206,50 +178,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Lutetium is one of the most difficult elements to prepare and has no large scale practical uses",
       "evidence": "Lutetium is one of the most difficult elements to prepare and has no large scale practical uses",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Lu.uses.1",
-      "subject": {
-        "entity": "element:Lu",
-        "field": "/uses/1"
-      },
-      "method": "agent",
-      "claimedValue": "Stable forms of lutetium can be used as catalysts in processes such as hydrogenation and polymerization.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/71#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Stable lutetium nuclides, which emit pure beta radiation after thermal neutron activation, can be used as catalysts in cracking, alkylation, hydrogenation, and polymerization.",
-      "evidence": "Stable lutetium nuclides, which emit pure beta radiation after thermal neutron activation, can be used as catalysts in cracking, alkylation, hydrogenation, and polymerization.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Lu.uses.2",
-      "subject": {
-        "entity": "element:Lu",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Almost no other commercial uses have been found for lutetium yet.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/71#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Virtually no other commercial uses have been found yet for lutetium.",
-      "evidence": "Virtually no other commercial uses have been found yet for lutetium.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

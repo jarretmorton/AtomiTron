@@ -48,20 +48,6 @@
   },
   "uses": [
     {
-      "value": "Samarium, along with other rare earth elements, is used in carbon-arc lighting for the motion picture industry.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/62#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Sm.uses.0"
-      }
-    },
-    {
       "value": "Samarium forms a compound with cobalt that is a powerful permanent magnet.",
       "unit": null,
       "uncertain": false,
@@ -72,21 +58,7 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "Sm.uses.1"
-      }
-    },
-    {
-      "value": "Samarium oxide has been used in optical glass to absorb infrared.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/62#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Sm.uses.2"
+        "recordId": "Sm.uses.0"
       }
     },
     {
@@ -100,7 +72,7 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "Sm.uses.3"
+        "recordId": "Sm.uses.1"
       }
     }
   ],
@@ -178,28 +150,6 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "Samarium, along with other rare earth elements, is used in carbon-arc lighting for the motion picture industry.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/62#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Samarium, along with other rare earths, is used for carbon-arc lighting for the motion picture industry.",
-      "evidence": "Samarium, along with other rare earths, is used for carbon-arc lighting for the motion picture industry.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Sm.uses.1",
-      "subject": {
-        "entity": "element:Sm",
-        "field": "/uses/1"
-      },
-      "method": "agent",
       "claimedValue": "Samarium forms a compound with cobalt that is a powerful permanent magnet.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/62#section=Uses",
@@ -216,32 +166,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Sm.uses.2",
+      "id": "Sm.uses.1",
       "subject": {
         "entity": "element:Sm",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Samarium oxide has been used in optical glass to absorb infrared.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/62#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Samarium oxide has been used in optical glass to absorb the infrared.",
-      "evidence": "Samarium oxide has been used in optical glass to absorb the infrared.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Sm.uses.3",
-      "subject": {
-        "entity": "element:Sm",
-        "field": "/uses/3"
+        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Samarium is part of misch metal, a material used to make flints for lighters.",

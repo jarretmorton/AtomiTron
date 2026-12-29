@@ -74,20 +74,6 @@
         "status": "pass",
         "recordId": "Os.uses.1"
       }
-    },
-    {
-      "value": "Osmium is combined with other platinum group metals to make very hard alloys for items such as fountain pen tips and electrical contacts.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/76#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Os.uses.2"
-      }
     }
   ],
   "records": [
@@ -192,28 +178,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Osmium alloys can be found in ball point pen tips, fountain pen tips, record player needles, electrical contacts",
       "evidence": "Osmium alloys can be found in ball point pen tips, fountain pen tips, record player needles, electrical contacts",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Os.uses.2",
-      "subject": {
-        "entity": "element:Os",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Osmium is combined with other platinum group metals to make very hard alloys for items such as fountain pen tips and electrical contacts.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/76#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "very hard alloys with other metals of the platinum group for fountain pen tips, instrument pivots, phonograph needles, and electrical contacts",
-      "evidence": "very hard alloys with other metals of the platinum group for fountain pen tips, instrument pivots, phonograph needles, and electrical contacts",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

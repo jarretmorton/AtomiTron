@@ -659,28 +659,6 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Sc.uses.3",
-      "subject": {
-        "entity": "element:Sc",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Mercury vapor lamps with added scandium iodide give light resembling sunlight, which is important for indoor or night-time color TV.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/21#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Scandium iodide added to mercury vapor lamps produces a highly efficient light source resembling sunlight, which is important for indoor or night-time color TV.",
-      "evidence": "Scandium iodide added to mercury vapor lamps produces a highly efficient light source resembling sunlight, which is important for indoor or night-time color TV.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     }
   ]
 }

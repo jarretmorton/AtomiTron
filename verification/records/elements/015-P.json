@@ -547,28 +547,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "P.discovery.story.2",
-      "subject": {
-        "entity": "element:P",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "The Greek word phosphoros was an ancient name for the planet Venus when it appears before sunrise.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/15#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek phosphoros, light bearing; ancient name for the planet Venus when appearing before sunrise.",
-      "evidence": "From the Greek phosphoros, light bearing; ancient name for the planet Venus when appearing before sunrise.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "P.uses.0",
       "subject": {
         "entity": "element:P",
@@ -625,28 +603,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Calcium phosphate (Ca3(PO4)2) is used to make china and in the production of baking powder.",
       "evidence": "Calcium phosphate (Ca3(PO4)2) is used to make china and in the production of baking powder.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "P.uses.3",
-      "subject": {
-        "entity": "element:P",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Phosphates are used to make special glasses, such as those used for sodium lamps.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/15#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Phosphates are used in the production of special glasses, such as those used for sodium lamps.",
-      "evidence": "Phosphates are used in the production of special glasses, such as those used for sodium lamps.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

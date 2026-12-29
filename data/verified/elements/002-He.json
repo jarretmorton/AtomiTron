@@ -413,20 +413,6 @@
           }
         },
         {
-          "value": "Liquid helium is used in magnetic resonance imaging, known as MRI, in medicine.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "He.uses.1"
-          }
-        },
-        {
           "value": "Helium is combined with oxygen to make a nitrogen-free atmosphere for deep sea divers.",
           "unit": null,
           "uncertain": false,
@@ -437,7 +423,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "He.uses.2"
+            "recordId": "He.uses.1"
           }
         },
         {
@@ -451,7 +437,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "He.uses.3"
+            "recordId": "He.uses.2"
           }
         }
       ],
@@ -463,7 +449,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
-              "retrieved": "2026-11-14",
+              "retrieved": "2026-12-29",
               "via": "Los Alamos National Laboratory"
             },
             "verification": {
@@ -483,20 +469,6 @@
             "verification": {
               "status": "pass",
               "recordId": "He.discovery.story.1"
-            }
-          },
-          {
-            "value": "Lockyer and Frankland suggested the name helium for the new element.",
-            "unit": null,
-            "uncertain": false,
-            "source": {
-              "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
-              "retrieved": "2026-11-14",
-              "via": "Los Alamos National Laboratory"
-            },
-            "verification": {
-              "status": "pass",
-              "recordId": "He.discovery.story.2"
             }
           }
         ],

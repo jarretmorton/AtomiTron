@@ -422,20 +422,6 @@
       },
       "uses": [
         {
-          "value": "Hydrogen is used for filling balloons.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
-            "retrieved": "2026-11-13",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "H.uses.0"
-          }
-        },
-        {
           "value": "Hydrogen is added to fats and oils, such as peanut oil, through a process called hydrogenation.",
           "unit": null,
           "uncertain": false,
@@ -446,21 +432,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "H.uses.1"
-          }
-        },
-        {
-          "value": "The hydrogen fuel cell is a developing technology for obtaining electrical power from hydrogen gas.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
-            "retrieved": "2026-11-13",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "H.uses.2"
+            "recordId": "H.uses.0"
           }
         },
         {
@@ -474,7 +446,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "H.uses.3"
+            "recordId": "H.uses.1"
           }
         }
       ],

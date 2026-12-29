@@ -8,7 +8,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/3#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -60,20 +60,6 @@
         "status": "pass",
         "recordId": "Li.uses.1"
       }
-    },
-    {
-      "value": "Some lithium compounds are used in dry cells and storage batteries.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/3#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Li.uses.2"
-      }
     }
   ],
   "records": [
@@ -88,16 +74,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/3#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek word lithos, stone.",
-      "evidence": "From the Greek word lithos, stone.",
+      "retrievedValue": "Berzelius named the element lithium, from the Greek word lithos, meaning \"stone,\"",
+      "evidence": "Berzelius named the element lithium, from the Greek word lithos, meaning \"stone,\"",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Li.discovery.story.1",
@@ -156,28 +142,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Lithium hydroxide (LiOH) is used to remove carbon dioxide from the atmosphere of spacecraft.",
       "evidence": "Lithium hydroxide (LiOH) is used to remove carbon dioxide from the atmosphere of spacecraft.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Li.uses.2",
-      "subject": {
-        "entity": "element:Li",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Some lithium compounds are used in dry cells and storage batteries.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/3#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Other lithium compounds are used in dry cells and storage batteries.",
-      "evidence": "Other lithium compounds are used in dry cells and storage batteries.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

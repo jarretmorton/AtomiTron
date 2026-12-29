@@ -397,20 +397,6 @@
       },
       "uses": [
         {
-          "value": "Sterling silver is used for things such as jewelry and silverware.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Ag.uses.0"
-          }
-        },
-        {
           "value": "Silver has been used to make coins, although today other metals are usually used instead.",
           "unit": null,
           "uncertain": false,
@@ -421,7 +407,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "Ag.uses.1"
+            "recordId": "Ag.uses.0"
           }
         },
         {
@@ -435,7 +421,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "Ag.uses.2"
+            "recordId": "Ag.uses.1"
           }
         },
         {
@@ -449,7 +435,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "Ag.uses.3"
+            "recordId": "Ag.uses.2"
           }
         }
       ],
@@ -475,7 +461,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=History",
-              "retrieved": "2026-11-14",
+              "retrieved": "2026-12-29",
               "via": "Los Alamos National Laboratory"
             },
             "verification": {
@@ -483,21 +469,7 @@
               "recordId": "Ag.discovery.story.1"
             }
           }
-        ],
-        "year": {
-          "value": "Ancient",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=History",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Ag.discovery.year"
-          }
-        }
+        ]
       }
     }
   ]

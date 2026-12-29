@@ -559,48 +559,6 @@
             "status": "pass",
             "recordId": "S.uses.0"
           }
-        },
-        {
-          "value": "Sulfur is used in making phosphatic fertilizers.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "S.uses.1"
-          }
-        },
-        {
-          "value": "Sulfur is used in the vulcanization of natural rubber.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "S.uses.2"
-          }
-        },
-        {
-          "value": "Sulfur is used to make papers, including sulfite paper.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "S.uses.3"
-          }
         }
       ],
       "discovery": {
@@ -647,21 +605,7 @@
               "recordId": "S.discovery.story.2"
             }
           }
-        ],
-        "year": {
-          "value": "Ancient",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=History",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "S.discovery.year"
-          }
-        }
+        ]
       }
     }
   ]

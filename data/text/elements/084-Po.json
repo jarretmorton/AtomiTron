@@ -22,7 +22,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/84#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -88,20 +88,6 @@
         "status": "pass",
         "recordId": "Po.uses.1"
       }
-    },
-    {
-      "value": "Polonium has attracted attention as a possible lightweight heat source for thermoelectric power in space satellites.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/84#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Po.uses.2"
-      }
     }
   ],
   "records": [
@@ -160,16 +146,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/84#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Named after Poland, native country of Madam Curie.",
-      "evidence": "Named after Poland, native country of Madam Curie.",
+      "retrievedValue": "They opted to name element 84 polonium after Marie Curie's homeland, Poland",
+      "evidence": "They opted to name element 84 polonium after Marie Curie's homeland, Poland",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Po.discovery.story.2",
@@ -228,28 +214,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Polonium can be used to eliminate static electricity in machinery that is caused by processes such as the rolling of paper, wire or sheet metal",
       "evidence": "Polonium can be used to eliminate static electricity in machinery that is caused by processes such as the rolling of paper, wire or sheet metal",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Po.uses.2",
-      "subject": {
-        "entity": "element:Po",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Polonium has attracted attention as a possible lightweight heat source for thermoelectric power in space satellites.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/84#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "polonium has attracted attention for uses as a lightweight heat source for thermoelectric power in space satellites.",
-      "evidence": "polonium has attracted attention for uses as a lightweight heat source for thermoelectric power in space satellites.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

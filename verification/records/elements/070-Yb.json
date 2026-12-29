@@ -1140,28 +1140,6 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Yb.uses.2",
-      "subject": {
-        "entity": "element:Yb",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "An isotope of ytterbium is reported to have been used as a radiation source for a portable X-ray machine where electricity is unavailable.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/70#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "One isotope is reported to have been used as a radiation source substitute for a portable X-ray machine where electricity is unavailable.",
-      "evidence": "One isotope is reported to have been used as a radiation source substitute for a portable X-ray machine where electricity is unavailable.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     }
   ]
 }

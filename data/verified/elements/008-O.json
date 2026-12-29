@@ -485,34 +485,6 @@
       },
       "uses": [
         {
-          "value": "Plants and animals rely on oxygen for respiration.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
-            "retrieved": "2026-11-13",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "O.uses.0"
-          }
-        },
-        {
-          "value": "Hospitals frequently prescribe oxygen for patients with breathing illnesses.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
-            "retrieved": "2026-11-13",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "O.uses.1"
-          }
-        },
-        {
           "value": "Oxygen is used in making steel, where it burns away impurities in molten iron.",
           "unit": null,
           "uncertain": false,
@@ -523,7 +495,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "O.uses.2"
+            "recordId": "O.uses.0"
           }
         },
         {
@@ -537,7 +509,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "O.uses.3"
+            "recordId": "O.uses.1"
           }
         }
       ],

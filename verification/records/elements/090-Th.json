@@ -677,28 +677,6 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "In the past, thorium's main use was making Welsbach mantles for portable gaslights.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/90#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The principal historic use of thorium has been in the preparation of the Welsbach mantle, used for portable gaslights.",
-      "evidence": "The principal historic use of thorium has been in the preparation of the Welsbach mantle, used for portable gaslights.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Th.uses.1",
-      "subject": {
-        "entity": "element:Th",
-        "field": "/uses/1"
-      },
-      "method": "agent",
       "claimedValue": "Thorium oxide is used to make glass for high quality camera lenses.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/90#section=Uses",
@@ -715,10 +693,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Th.uses.2",
+      "id": "Th.uses.1",
       "subject": {
         "entity": "element:Th",
-        "field": "/uses/2"
+        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Thorium is used to coat tungsten filaments in electronic devices, such as television sets.",
@@ -737,10 +715,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Th.uses.3",
+      "id": "Th.uses.2",
       "subject": {
         "entity": "element:Th",
-        "field": "/uses/3"
+        "field": "/uses/2"
       },
       "method": "agent",
       "claimedValue": "Thorium is used as an alloying agent to make magnesium stronger at high temperatures.",

@@ -29,20 +29,6 @@
           "status": "pass",
           "recordId": "Ga.discovery.story.1"
         }
-      },
-      {
-        "value": "The name comes from the Latin word Gallia, meaning France, and also from the Latin gallus, a cock, a translation of \"Lecoq.\"",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/31#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Ga.discovery.story.2"
-        }
       }
     ],
     "year": {
@@ -176,28 +162,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "gallium was discovered spectroscopically by the French chemist Paul-Émile Lecoq de Boisbaudran in 1875",
       "evidence": "gallium was discovered spectroscopically by the French chemist Paul-Émile Lecoq de Boisbaudran in 1875",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Ga.discovery.story.2",
-      "subject": {
-        "entity": "element:Ga",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "The name comes from the Latin word Gallia, meaning France, and also from the Latin gallus, a cock, a translation of \"Lecoq.\"",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/31#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin word Gallia, France; also from Latin, gallus, a translation of \"Lecoq,\" a cock.",
-      "evidence": "From the Latin word Gallia, France; also from Latin, gallus, a translation of \"Lecoq,\" a cock.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

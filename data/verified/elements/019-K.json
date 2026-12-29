@@ -461,20 +461,6 @@
       },
       "uses": [
         {
-          "value": "The greatest demand for potash has been for use in fertilizers.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/19#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "K.uses.0"
-          }
-        },
-        {
           "value": "Potassium hydroxide is used to make soaps, detergents and drain cleaners.",
           "unit": null,
           "uncertain": false,
@@ -485,7 +471,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "K.uses.1"
+            "recordId": "K.uses.0"
           }
         },
         {
@@ -499,7 +485,7 @@
           },
           "verification": {
             "status": "pass",
-            "recordId": "K.uses.2"
+            "recordId": "K.uses.1"
           }
         }
       ],

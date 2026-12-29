@@ -722,28 +722,6 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Vanadium is used in producing rust resistant and high speed tool steels.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/23#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Vanadium is used in producing rust resistant and high speed tool steels.",
-      "evidence": "Vanadium is used in producing rust resistant and high speed tool steels.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "V.uses.2",
-      "subject": {
-        "entity": "element:V",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "A vanadium compound called vanadium pentoxide is used as a mordant, a material that permanently fixes dyes to fabrics.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/23#section=Uses",
@@ -760,10 +738,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "V.uses.3",
+      "id": "V.uses.2",
       "subject": {
         "entity": "element:V",
-        "field": "/uses/3"
+        "field": "/uses/2"
       },
       "method": "agent",
       "claimedValue": "Vanadium pentoxide is used in the manufacture of ceramics.",

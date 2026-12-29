@@ -810,28 +810,6 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "The greatest demand for potash has been for use in fertilizers.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/19#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The greatest demand for potash has been in its use for fertilizers.",
-      "evidence": "The greatest demand for potash has been in its use for fertilizers.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "K.uses.1",
-      "subject": {
-        "entity": "element:K",
-        "field": "/uses/1"
-      },
-      "method": "agent",
       "claimedValue": "Potassium hydroxide is used to make soaps, detergents and drain cleaners.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/19#section=Uses",
@@ -848,10 +826,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "K.uses.2",
+      "id": "K.uses.1",
       "subject": {
         "entity": "element:K",
-        "field": "/uses/2"
+        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Potassium chloride is used as a salt substitute.",

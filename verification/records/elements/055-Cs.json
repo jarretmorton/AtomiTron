@@ -550,54 +550,10 @@
       "notes": "valence-main-group from Cs.electronConfiguration, Cs.group"
     },
     {
-      "id": "Cs.discovery.year",
-      "subject": {
-        "entity": "element:Cs",
-        "field": "/discovery/year"
-      },
-      "method": "agent",
-      "claimedValue": 1860,
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Cesium was discovered spectroscopically in 1860 by Bunsen and Kirchhoff in mineral water from Durkheim.",
-      "evidence": "Cesium was discovered spectroscopically in 1860 by Bunsen and Kirchhoff in mineral water from Durkheim.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Cs.discovery.story.0",
       "subject": {
         "entity": "element:Cs",
         "field": "/discovery/story/0"
-      },
-      "method": "agent",
-      "claimedValue": "The name cesium comes from the Latin word caesius, which means sky blue.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin word caesius, sky blue.",
-      "evidence": "From the Latin word caesius, sky blue.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Cs.discovery.story.1",
-      "subject": {
-        "entity": "element:Cs",
-        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Cesium was discovered in 1860 by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff.",
@@ -616,10 +572,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Cs.discovery.story.2",
+      "id": "Cs.discovery.story.1",
       "subject": {
         "entity": "element:Cs",
-        "field": "/discovery/story/2"
+        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Cesium was first isolated in 1882 by the German chemist Carl Setterberg.",
@@ -670,16 +626,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It is also used in photoelectric cells",
-      "evidence": "It is also used in photoelectric cells",
+      "retrievedValue": "Cesium metal is used in photoelectric cells",
+      "evidence": "Cesium metal is used in photoelectric cells",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Cs.uses.2",

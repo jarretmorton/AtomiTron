@@ -863,28 +863,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Pb.discovery.story.2",
-      "subject": {
-        "entity": "element:Pb",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Lead has long been known and is mentioned in Exodus.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/82#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Long known, mentioned in Exodus.",
-      "evidence": "Long known, mentioned in Exodus.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Pb.uses.0",
       "subject": {
         "entity": "element:Pb",
@@ -941,28 +919,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Lead is also used as a covering on some wires and cables to protect them from corrosion",
       "evidence": "Lead is also used as a covering on some wires and cables to protect them from corrosion",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Pb.uses.3",
-      "subject": {
-        "entity": "element:Pb",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Lead oxide, a lead compound, is used to make crystal glass and flint glass.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/82#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Lead oxide is used in producing fine \"crystal glass\" and \"flint glass\"",
-      "evidence": "Lead oxide is used in producing fine \"crystal glass\" and \"flint glass\"",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

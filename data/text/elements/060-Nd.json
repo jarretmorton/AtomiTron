@@ -29,20 +29,6 @@
           "status": "pass",
           "recordId": "Nd.discovery.story.1"
         }
-      },
-      {
-        "value": "Mosander named the element didymium because it was an inseparable twin brother of lanthanum.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Nd.discovery.story.2"
-        }
       }
     ]
   },
@@ -62,20 +48,6 @@
       }
     },
     {
-      "value": "Didymium, which contains neodymium, is used to color glass for making welders' goggles.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Nd.uses.1"
-      }
-    },
-    {
       "value": "Some neodymium salts are used to color enamels and glazes.",
       "unit": null,
       "uncertain": false,
@@ -86,21 +58,7 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "Nd.uses.2"
-      }
-    },
-    {
-      "value": "Glass containing neodymium can be used as a laser material.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Nd.uses.3"
+        "recordId": "Nd.uses.1"
       }
     }
   ],
@@ -150,28 +108,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Nd.discovery.story.2",
-      "subject": {
-        "entity": "element:Nd",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Mosander named the element didymium because it was an inseparable twin brother of lanthanum.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "He named the element didymium, as it was an inseparable twin brother of lanthanum.",
-      "evidence": "He named the element didymium, as it was an inseparable twin brother of lanthanum.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Nd.uses.0",
       "subject": {
         "entity": "element:Nd",
@@ -200,56 +136,12 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Didymium, which contains neodymium, is used to color glass for making welders' goggles.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Didymium, of which neodymium is a component, is used for coloring glass to make welders goggles.",
-      "evidence": "Didymium, of which neodymium is a component, is used for coloring glass to make welders goggles.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Nd.uses.2",
-      "subject": {
-        "entity": "element:Nd",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "Some neodymium salts are used to color enamels and glazes.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
       "upstream": "Jefferson Lab",
       "retrievedValue": "Some neodymium salts are used to color enamels and glazes.",
       "evidence": "Some neodymium salts are used to color enamels and glazes.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Nd.uses.3",
-      "subject": {
-        "entity": "element:Nd",
-        "field": "/uses/3"
-      },
-      "method": "agent",
-      "claimedValue": "Glass containing neodymium can be used as a laser material.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Glass containing neodymium can be used as a laser material to produce coherent light.",
-      "evidence": "Glass containing neodymium can be used as a laser material to produce coherent light.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

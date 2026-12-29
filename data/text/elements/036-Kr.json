@@ -3,20 +3,6 @@
   "discovery": {
     "story": [
       {
-        "value": "Krypton's name comes from the Greek word kryptos, meaning hidden.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Kr.discovery.story.0"
-        }
-      },
-      {
         "value": "Krypton was discovered in 1898 by Scottish chemist William Ramsay and English chemist Morris Travers while they were studying liquefied air.",
         "unit": null,
         "uncertain": false,
@@ -27,21 +13,7 @@
         },
         "verification": {
           "status": "pass",
-          "recordId": "Kr.discovery.story.1"
-        }
-      },
-      {
-        "value": "Ramsay and Travers found krypton in what was left after liquid air had nearly boiled away.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Kr.discovery.story.2"
+          "recordId": "Kr.discovery.story.0"
         }
       }
     ],
@@ -51,7 +23,7 @@
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -116,16 +88,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered in 1898 by Ramsay and Travers",
-      "evidence": "Discovered in 1898 by Ramsay and Travers",
+      "retrievedValue": "In 1898, chemists William Ramsay and Morris Travers evaporated liquid air, removing all its components. The residue that was left was the noble gas, krypton.",
+      "evidence": "In 1898, chemists William Ramsay and Morris Travers evaporated liquid air, removing all its components. The residue that was left was the noble gas, krypton.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Kr.discovery.story.0",
@@ -134,56 +106,12 @@
         "field": "/discovery/story/0"
       },
       "method": "agent",
-      "claimedValue": "Krypton's name comes from the Greek word kryptos, meaning hidden.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek word kryptos, hidden.",
-      "evidence": "From the Greek word kryptos, hidden.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Kr.discovery.story.1",
-      "subject": {
-        "entity": "element:Kr",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
       "claimedValue": "Krypton was discovered in 1898 by Scottish chemist William Ramsay and English chemist Morris Travers while they were studying liquefied air.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
       "upstream": "Jefferson Lab",
       "retrievedValue": "Krypton was discovered on May 30, 1898 by Sir William Ramsay, a Scottish chemist, and Morris M. Travers, an English chemist, while studying liquefied air.",
       "evidence": "Krypton was discovered on May 30, 1898 by Sir William Ramsay, a Scottish chemist, and Morris M. Travers, an English chemist, while studying liquefied air.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Kr.discovery.story.2",
-      "subject": {
-        "entity": "element:Kr",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Ramsay and Travers found krypton in what was left after liquid air had nearly boiled away.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered in 1898 by Ramsay and Travers in the residue left after liquid air had nearly boiled away.",
-      "evidence": "Discovered in 1898 by Ramsay and Travers in the residue left after liquid air had nearly boiled away.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {

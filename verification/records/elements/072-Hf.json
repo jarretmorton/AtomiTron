@@ -1127,16 +1127,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/72#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Hafnium is used in gas-filled and incandescent lamps",
-      "evidence": "Hafnium is used in gas-filled and incandescent lamps",
+      "retrievedValue": "Hafnium also gets used in gas-filled and incandescent lamps.",
+      "evidence": "Hafnium also gets used in gas-filled and incandescent lamps.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Hf.uses.2",

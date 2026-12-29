@@ -29,20 +29,6 @@
           "status": "pass",
           "recordId": "Tl.discovery.story.1"
         }
-      },
-      {
-        "value": "Thallium metal was isolated in 1862 by both Crookes and Lamy, at about the same time.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Tl.discovery.story.2"
-        }
       }
     ],
     "year": {
@@ -76,31 +62,17 @@
       }
     },
     {
-      "value": "Thallium sulfide, whose electrical conductivity changes when exposed to infrared light, is used in photocells.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Tl.uses.1"
-      }
-    },
-    {
       "value": "Thallium oxide has been used to make glasses with a high index of refraction.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
         "status": "pass",
-        "recordId": "Tl.uses.2"
+        "recordId": "Tl.uses.1"
       }
     },
     {
@@ -114,7 +86,7 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "Tl.uses.3"
+        "recordId": "Tl.uses.2"
       }
     }
   ],
@@ -186,28 +158,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Tl.discovery.story.2",
-      "subject": {
-        "entity": "element:Tl",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Thallium metal was isolated in 1862 by both Crookes and Lamy, at about the same time.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The metal was isolated both by Crookes and by Lamy in 1862 at about the same time.",
-      "evidence": "The metal was isolated both by Crookes and by Lamy in 1862 at about the same time.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Tl.uses.0",
       "subject": {
         "entity": "element:Tl",
@@ -236,48 +186,26 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Thallium sulfide, whose electrical conductivity changes when exposed to infrared light, is used in photocells.",
+      "claimedValue": "Thallium oxide has been used to make glasses with a high index of refraction.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The electrical conductivity of thallium sulfide changes with exposure to infrared light, and this compound is used in photocells.",
-      "evidence": "The electrical conductivity of thallium sulfide changes with exposure to infrared light, and this compound is used in photocells.",
+      "retrievedValue": "Thallium oxide is used to make a special glass with a high refractive index",
+      "evidence": "Thallium oxide is used to make a special glass with a high refractive index",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Tl.uses.2",
       "subject": {
         "entity": "element:Tl",
         "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "Thallium oxide has been used to make glasses with a high index of refraction.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Thallium oxide has been used to produce glasses with a high index of refraction",
-      "evidence": "Thallium oxide has been used to produce glasses with a high index of refraction",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Tl.uses.3",
-      "subject": {
-        "entity": "element:Tl",
-        "field": "/uses/3"
       },
       "method": "agent",
       "claimedValue": "Thallium, used together with sulfur or selenium and arsenic, forms glass that melts at a low temperature.",

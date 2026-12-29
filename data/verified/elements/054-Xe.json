@@ -836,20 +836,6 @@
             "status": "pass",
             "recordId": "Xe.uses.2"
           }
-        },
-        {
-          "value": "Xenon gas is used in making electron tubes.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Xe.uses.3"
-          }
         }
       ],
       "discovery": {
@@ -896,21 +882,7 @@
               "recordId": "Xe.discovery.story.2"
             }
           }
-        ],
-        "year": {
-          "value": 1898,
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=History",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Xe.discovery.year"
-          }
-        }
+        ]
       }
     }
   ]

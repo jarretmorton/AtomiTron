@@ -466,38 +466,10 @@
             "status": "pass",
             "recordId": "Br.uses.2"
           }
-        },
-        {
-          "value": "Bromine is used to make products including dyes, medicines and sanitizers.",
-          "unit": null,
-          "uncertain": false,
-          "source": {
-            "url": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
-          },
-          "verification": {
-            "status": "pass",
-            "recordId": "Br.uses.3"
-          }
         }
       ],
       "discovery": {
         "story": [
-          {
-            "value": "The name bromine comes from the Greek word bromos, meaning stench.",
-            "unit": null,
-            "uncertain": false,
-            "source": {
-              "url": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=History",
-              "retrieved": "2026-11-14",
-              "via": "Los Alamos National Laboratory"
-            },
-            "verification": {
-              "status": "pass",
-              "recordId": "Br.discovery.story.0"
-            }
-          },
           {
             "value": "The German chemist Carl Löwig first prepared bromine in 1825.",
             "unit": null,
@@ -509,7 +481,7 @@
             },
             "verification": {
               "status": "pass",
-              "recordId": "Br.discovery.story.1"
+              "recordId": "Br.discovery.story.0"
             }
           },
           {
@@ -523,7 +495,7 @@
             },
             "verification": {
               "status": "pass",
-              "recordId": "Br.discovery.story.2"
+              "recordId": "Br.discovery.story.1"
             }
           }
         ]
