@@ -1,5 +1,5 @@
-// Combine mode (spec 3.3). Pick substances; see whether they react, and why,
-// in five layers. Everything shown is a verified fact with its citation, a
+// Combine mode's full result (spec 3.3): whether the substances picked on the
+// table react, and why, in five layers. Everything shown is a verified fact with its citation, a
 // value derived from verified facts (the summary, the energy and its
 // working, the diagram), or an explanation with its own verification record.
 // A combination AtomiTron has no entry for says exactly that: it never
@@ -8,18 +8,16 @@
 import { icon } from '../ui/icons';
 import { CONCEPTS } from '../content/concepts';
 import { parseFormula } from '../data/chemistry';
-import { ELEMENTS, findBySymbol, loadElement } from '../data/elements';
+import { findBySymbol, loadElement } from '../data/elements';
 import { isRenderable } from '../data/facts';
 import {
   energyWorking,
-  entriesWith,
   findEntries,
   fromTokens,
   loadReactions,
   pickables,
   substanceFor,
   type EnergyTerm,
-  type Pickable,
   type ReactionData,
 } from '../data/reactions';
 import type { Compound, Fact, Phase, Range, Reaction } from '../data/schema';
@@ -27,10 +25,6 @@ import { bondDiagram, planBond, type AtomInfo } from '../ui/bond-diagram';
 import { citation, conceptNote, el, factRow } from '../ui/fact';
 import { num } from '../ui/format';
 import { beforeAfter, crystal3d, energyHill, energyScale, formulaNode, molecule3d, photosFor, pubchemDrawing } from '../ui/visuals';
-import { CLASSES } from './table';
-
-/** The current selection, kept while moving between the picker and a result. */
-let selection: string[] = [];
 
 const PHASE: Record<Phase, string> = { s: 's', l: 'l', g: 'g' };
 
@@ -41,7 +35,7 @@ function statement(f: Fact): HTMLElement | null {
   return li;
 }
 
-function statements(facts: Fact[] | undefined): HTMLElement | null {
+export function statements(facts: Fact[] | undefined): HTMLElement | null {
   const items = (facts ?? []).map(statement).filter((x): x is HTMLElement => x !== null);
   if (!items.length) return null;
   const ul = el('ul', 'statements');
@@ -51,135 +45,6 @@ function statements(facts: Fact[] | undefined): HTMLElement | null {
 
 function nameOf(c: Compound | undefined): string {
   return c && isRenderable(c.name) ? c.name.value : '?';
-}
-
-// ---- Picker -------------------------------------------------------------------------
-
-function pickerView(data: ReactionData): HTMLElement {
-  const page = el('section', 'combine-view');
-  const items = pickables(data);
-  const byToken = new Map(items.map((p) => [p.token, p]));
-  selection = selection.filter((t) => byToken.has(t));
-
-  page.append(
-    el('h1', undefined, 'Combine'),
-    el('p', 'lede', 'Pick two or more substances to see whether they react, and why. Pick one compound on its own to see whether it breaks down.'),
-  );
-  const tray = el('div', 'combine-tray');
-  tray.setAttribute('aria-live', 'polite');
-  const hints = el('div', 'combine-hints');
-  const go = el('a', 'primary-btn', 'See what happens');
-
-  const toggle = (token: string) => {
-    selection = selection.includes(token) ? selection.filter((t) => t !== token) : [...selection, token];
-    refresh();
-  };
-
-  const tiles = new Map<string, HTMLButtonElement>();
-  const refresh = () => {
-    tray.replaceChildren();
-    if (!selection.length) tray.append(el('span', 'tray-empty', 'Nothing picked yet.'));
-    for (const t of selection) {
-      const p = byToken.get(t)!;
-      const x = el('span', 'chip-x');
-      x.append(icon('close', 12));
-      const chip = el('button', 'chip selected');
-      chip.type = 'button';
-      chip.append(formulaNode(p.formula), el('span', 'chip-name', p.name), x);
-      chip.setAttribute('aria-label', `Remove ${p.name}`);
-      chip.addEventListener('click', () => toggle(t));
-      tray.append(chip);
-    }
-    for (const [t, b] of tiles) b.setAttribute('aria-pressed', String(selection.includes(t)));
-    go.href = `#/combine/${selection.map(encodeURIComponent).join('+')}`;
-    go.toggleAttribute('aria-disabled', selection.length === 0);
-    // Hints: what AtomiTron's list has with everything picked so far.
-    hints.replaceChildren();
-    const ids = selection.map((t) => byToken.get(t)!.id);
-    const more = ids.length ? entriesWith(ids, data) : [];
-    const partners = [...new Set(more.flatMap((r) => r.inputs.filter((i) => !ids.includes(i))))];
-    if (partners.length) {
-      hints.append(el('span', 'hint-label', 'In AtomiTron’s list with these: '));
-      for (const id of partners) {
-        const p = items.find((x) => x.id === id);
-        if (!p) continue;
-        const b = el('button', 'chip');
-        b.type = 'button';
-        b.append(formulaNode(p.formula), el('span', 'chip-name', p.name));
-        b.addEventListener('click', () => toggle(p.token));
-        hints.append(b);
-      }
-    }
-  };
-  go.addEventListener('click', (e) => {
-    if (!selection.length) e.preventDefault();
-  });
-
-  // Elements, laid out as in the periodic table. Only those in AtomiTron's
-  // list can be picked for now; the others stay in place, dimmed.
-  const frame = el('div', 'table-frame');
-  const grid = el('div', 'ptable picker');
-  const fIndex = new Map<number, number>();
-  for (const period of [6, 7]) {
-    ELEMENTS.filter((e) => e.group === null && e.period === period).forEach((e, i) => fIndex.set(e.z, i));
-  }
-  frame.tabIndex = 0;
-  frame.setAttribute('role', 'region');
-  frame.setAttribute('aria-label', 'Elements to pick, scrolls sideways');
-  for (const row of ELEMENTS) {
-    const p = byToken.get(row.symbol);
-    const cls = row.classification ? CLASSES[row.classification] : null;
-    const b = el('button', `tile ${cls?.key ?? 'unclassified'}${p ? '' : ' off'}`);
-    b.type = 'button';
-    b.style.gridColumn = String(row.group ?? 3 + fIndex.get(row.z)!);
-    b.style.gridRow = String(row.group === null ? row.period + 3 : row.period);
-    b.append(el('span', 'tile-z', String(row.z)), el('span', 'tile-symbol', row.symbol), el('span', 'tile-name', row.name));
-    if (p) {
-      b.setAttribute('aria-pressed', 'false');
-      b.setAttribute('aria-label', row.name);
-      b.addEventListener('click', () => toggle(row.symbol));
-      tiles.set(row.symbol, b);
-    } else {
-      b.disabled = true;
-      b.setAttribute('aria-label', `${row.name}, not in the reaction list yet`);
-    }
-    grid.append(b);
-  }
-  frame.append(grid);
-
-  const compounds = el('div', 'chip-list');
-  for (const p of items.filter((x) => !x.isElement)) {
-    const b = el('button', 'chip');
-    b.type = 'button';
-    b.append(formulaNode(p.formula), el('span', 'chip-name', p.name));
-    b.setAttribute('aria-pressed', 'false');
-    b.addEventListener('click', () => toggle(p.token));
-    tiles.set(p.token, b as HTMLButtonElement);
-    compounds.append(b);
-  }
-
-  const actions = el('div', 'combine-actions');
-  const clear = el('button', 'nav-btn', 'Clear');
-  clear.type = 'button';
-  clear.addEventListener('click', () => {
-    selection = [];
-    refresh();
-  });
-  actions.append(go, clear);
-
-  page.append(
-    el('h2', 'visually-hidden', 'Picked'),
-    tray,
-    actions,
-    hints,
-    el('h2', undefined, 'Elements'),
-    el('p', 'table-note', `Elements in AtomiTron’s checked reactions can be picked. More will be added.`),
-    frame,
-    el('h2', undefined, 'Compounds'),
-    compounds,
-  );
-  refresh();
-  return page;
 }
 
 // ---- Result ---------------------------------------------------------------------------
@@ -194,7 +59,7 @@ function layer(n: number, title: string, open: boolean, ...children: (Node | nul
   return d;
 }
 
-function hazardBox(r: Reaction): HTMLElement | null {
+export function hazardBox(r: Reaction): HTMLElement | null {
   const why = statements(r.hazard?.why);
   if (!why) return null;
   const box = el('aside', 'hazard-box');
@@ -205,7 +70,7 @@ function hazardBox(r: Reaction): HTMLElement | null {
   return box;
 }
 
-function equation(r: Reaction, data: ReactionData): HTMLElement {
+export function equation(r: Reaction, data: ReactionData): HTMLElement {
   const p = el('p', 'equation');
   const side = (list: Reaction['reactants']) => {
     (list ?? []).forEach((s, i) => {
@@ -400,13 +265,12 @@ function entryView(r: Reaction, data: ReactionData, scale: number): HTMLElement 
 function resultView(tokens: string[], data: ReactionData): HTMLElement {
   const page = el('section', 'combine-view');
   const nav = el('nav', 'element-nav');
-  const back = el('a', 'nav-btn', '← Change');
-  back.href = '#/combine';
+  const back = el('a', 'nav-btn', '← Table');
+  back.href = '#/table';
   nav.append(back);
   page.append(nav);
 
   const { ids, unknown } = fromTokens(tokens, data);
-  selection = tokens.filter((t) => !unknown.includes(t));
   const picked = el('p', 'picked');
   for (const id of ids) {
     const c = substanceFor(id, data);
@@ -446,16 +310,13 @@ function resultView(tokens: string[], data: ReactionData): HTMLElement {
   return page;
 }
 
-export function combineView(params: string[]): HTMLElement {
+export function combineView(picked: string): HTMLElement {
   const outlet = el('div');
   outlet.append(el('p', 'loading', 'Loading reactions…'));
   loadReactions()
     .then((data) => {
-      const tokens = (params[0] ?? '').split('+').filter(Boolean);
-      outlet.replaceChildren(tokens.length ? resultView(tokens, data) : pickerView(data));
+      outlet.replaceChildren(resultView(picked.split('+').filter(Boolean), data));
     })
     .catch(() => outlet.replaceChildren(el('p', 'error', 'Couldn’t load the reactions. Check the connection and try again.')));
   return outlet;
 }
-
-export type { Pickable };
