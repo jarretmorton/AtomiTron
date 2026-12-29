@@ -76,6 +76,16 @@ class Recheck(unittest.TestCase):
         self.assertEqual([r["id"] for r in text["records"]], ["X.uses.0", "X.uses.1", "X.uses.2"])
         self.assertEqual(text["records"][2]["subject"]["field"], "/uses/2")
 
+    def test_review_removes_and_renumbers(self):
+        T.write_json(self.run_dir / "dropped-on-review.json", [{"element": "X", "text": "Dropped.", "reason": "why"}])
+        (self.run_dir / "report.md").write_text("# Report\n")
+        T.drop_reviewed(self.run_dir)
+        text = T.load_json(self.file)
+        self.assertEqual([(f["value"], f["verification"]["recordId"]) for f in text["uses"]], [("Same.", "X.uses.0"), ("Kept.", "X.uses.1")])
+        self.assertIn("| X | Dropped. | why |", (self.run_dir / "report.md").read_text())
+        with self.assertRaises(SystemExit):  # a listed statement that isn't there
+            T.drop_reviewed(self.run_dir)
+
 
 if __name__ == "__main__":
     unittest.main()

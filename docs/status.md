@@ -31,11 +31,15 @@ against them. Every changed value is listed in
   removed (68 uses, 50 history, 5 discovery years), leaving 635. It cost
   about $4.29. Reasons are in
   [the re-check report](../verification/agent-runs/2026-12-29-api-recheck-52483612226/report.md).
-  Many removed statements aren't known to be wrong; the new passage just
-  doesn't say them. Moscovium and oganesson now have no history, and plutonium no
-  uses.
-  Writing new statements from the new passages would be another paid run and
-  hasn't been decided.
+- **Replacements written (2026-12-29):** Jarret chose to refill the gaps before
+  merging. A second run (about $5.61) drafted new statements from the new
+  passages: 114 passed 3 of 3, and a review dropped 12 of those for
+  contradicting another page, doubtful wording or making no sense alone.
+  102 were added, so there are 737 statements. Oganesson has no history.
+  Silver and tin have no "Ancient" year, because no passage uses that word.
+  See [the report](../verification/agent-runs/2026-12-29-api-refill-52487799655/report.md).
+  To repeat after another re-check: the `refill-removed` task, then
+  `text_facts drop-reviewed` for anything a review turns down.
 - `python -m pipeline.elements --only 33 --recheck density` updates single
   fields. After any change to element temperatures, run
   `python -m pipeline.compounds --states`.

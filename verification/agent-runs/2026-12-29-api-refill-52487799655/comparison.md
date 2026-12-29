@@ -135,3 +135,20 @@ Checked 2026-12-29T09:15:56Z. 3 independent verifiers; a statement is added only
 | `Ag.discoveryYear` | (rejected before verification) | the drafter's excerpt doesn't state 'Ancient' |
 | `Og.story.1` | (rejected before verification) | safety screen: 'bombarding' |
 | `Sn.discoveryYear` | (rejected before verification) | the drafter's excerpt doesn't state 'Ancient' |
+
+## Passed, then dropped on review
+
+| Element | Text | Why |
+|---|---|---|
+| Ar | Argon was the first of the noble gases to be discovered. | Helium's page says helium was found in 1868, before argon (1894), and it is a noble gas too. |
+| P | Phosphorus was the first element discovered after ancient times. | Arsenic's page says arsenic is believed to have been identified in 1250, before phosphorus (1669). |
+| Tc | Perrier and Segrè named technetium after the Greek word teknet, which means "artificial." | The passage spells the Greek word "teknet". The version it replaced said "technetos", so the spelling is doubtful. |
+| Mc | Moscovium was originally named ununpentium, based on the Latin root for its atomic number. | It calls the whole name Latin, but "pent" is Greek. |
+| Mc | The existence of moscovium was finally certified in 2016. | Its date doesn't clearly fit with nihonium's page, which puts credit for that discovery in 2015. |
+| Mt | It was recommended that the new element be named after Lise Meitner, an Austrian physicist who coined the term "nuclear fission." | Who coined "nuclear fission" is disputed: Otto Frisch is usually credited. |
+| Be | Beryllium alloys are used in cars, including in windshield frames and braking discs. | The earlier version of the same passage said these were space shuttle parts, so the new wording is doubtful. |
+| Pa | One isotope of protactinium can be combined with an isotope of thorium and used to date marine sediments. | Reads as contradicting the statement above it, that protactinium has no uses outside research. |
+| Np | Philip Abelson noticed that whatever was producing an unknown half-life did not have a chemistry like any other known element, but was similar to uranium. | Hard to follow without the rest of the passage. |
+| Og | Danish chemist Hans Peter Jørgen Julius Thomsen hypothesized that the group of gases now called noble gases would end with an element. | Hard to follow without the rest of the passage. |
+| Nd | The name "neodidymium" was then changed to "neodymium," which is what we call the element today. | Refers to an earlier name that the page doesn't explain. |
+| Ac | Giesel continued his research on actinium and produced the first pure sample of the element. | Refers to earlier work that the page doesn't mention. |

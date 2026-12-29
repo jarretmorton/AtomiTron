@@ -6,6 +6,7 @@
     python -m pipeline.text_facts apply-changed  RUN_DIR  # keep or remove those, by the 3 verdicts
     python -m pipeline.text_facts refill-claims RUN_DIR RECHECK_RUN  # drafts for the gaps -> claims.json
     python -m pipeline.text_facts apply-refill  RUN_DIR              # add those that pass
+    python -m pipeline.text_facts drop-reviewed RUN_DIR             # remove what a review turned down
 
 The agents (pipeline/prompts/) draft and judge. Code does everything that can
 be checked mechanically (verification/methodology.md, section 3):
@@ -329,6 +330,54 @@ def changed_claims(run: Path) -> None:
     print(f"{len(claims)} of {total} statements to re-check; {len(gone)} whose passage is gone")
 
 
+def rebuild(text: dict, kept: dict[str, list]) -> list[tuple[str, str, str]]:
+    """Put the kept (fact, record) pairs back into an element's text,
+    renumbered so ids stay in step with positions. Returns a year that had to
+    go because the schema needs a story to hold it."""
+    sym, lost = text["element"].split(":")[1], []
+    if not kept["story"]:
+        lost = [(f"{sym}.discoveryYear", f["value"], "no history statement left to hold it") for f, _ in kept["year"]]
+        kept["year"] = []
+    text["records"] = []
+    for kind, field in (("year", "/discovery/year"), ("story", "/discovery/story"), ("uses", "/uses")):
+        for i, (fact, record) in enumerate(kept[kind]):
+            pointer = field if kind == "year" else f"{field}/{i}"
+            record["id"] = fact["verification"]["recordId"] = f"{sym}{pointer.replace('/', '.')}"
+            record["subject"]["field"] = pointer
+            text["records"].append(record)
+    story, year = [f for f, _ in kept["story"]], [f for f, _ in kept["year"]]
+    text["discovery"] = {"story": story, **({"year": year[0]} if year else {})} if story else None
+    text["uses"] = [f for f, _ in kept["uses"]]
+    return lost
+
+
+def drop_reviewed(run: Path) -> None:
+    """Remove the statements a review of the run turned down, listed with
+    reasons in RUN_DIR/dropped-on-review.json, and add them to its report.
+    A review can only remove statements, never add or reword one."""
+    drops = {(d["element"], d["text"]): d["reason"] for d in load_json(run / "dropped-on-review.json")}
+    found = set()
+    for path in sorted(TEXT_DIR.glob("*.json")):
+        text = load_json(path)
+        sym, records = text["element"].split(":")[1], {r["id"]: r for r in text["records"]}
+        kept, before = {"story": [], "year": [], "uses": []}, len(found)
+        for cid, rid, fact in text_items(text):
+            if (sym, fact["value"]) in drops:
+                found.add((sym, fact["value"]))
+            else:
+                kept["year" if cid.endswith(".discoveryYear") else cid.split(".")[1]].append((fact, records[rid]))
+        if len(found) > before:
+            rebuild(text, kept)
+            write_json(path, text)
+    if missing := set(drops) - found:
+        sys.exit(f"Not found, so not removed: {sorted(missing)}")
+    lines = ["", "## Passed, then dropped on review", "", "| Element | Text | Why |", "|---|---|---|"]
+    lines += [f"| {e} | {t} | {why} |" for (e, t), why in drops.items()]
+    with (run / "report.md").open("a", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"{len(found)} dropped on review")
+
+
 def apply_changed(run: Path) -> None:
     """Give each re-checked statement its new excerpt, or remove it. Changes
     nothing if a verifier left a claim unanswered: that isn't a judgment."""
@@ -361,20 +410,7 @@ def apply_changed(run: Path) -> None:
                               notes=f"re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: {trail}")
             kind = "year" if cid.endswith(".discoveryYear") else cid.split(".")[1]
             kept[kind].append((fact, record))
-        sym = text["element"].split(":")[1]
-        if not kept["story"]:  # the schema needs a story to hold a year
-            removed += [(f"{sym}.discoveryYear", f["value"], "no history statement left to hold it") for f, _ in kept["year"]]
-            kept["year"] = []
-        text["records"] = []
-        for kind, field in (("year", "/discovery/year"), ("story", "/discovery/story"), ("uses", "/uses")):
-            for i, (fact, record) in enumerate(kept[kind]):  # renumber, so ids stay in step with positions
-                pointer = field if kind == "year" else f"{field}/{i}"
-                record["id"] = fact["verification"]["recordId"] = f"{sym}{pointer.replace('/', '.')}"
-                record["subject"]["field"] = pointer
-                text["records"].append(record)
-        story, year = [f for f, _ in kept["story"]], [f for f, _ in kept["year"]]
-        text["discovery"] = {"story": story, **({"year": year[0]} if year else {})} if story else None
-        text["uses"] = [f for f, _ in kept["uses"]]
+        removed += rebuild(text, kept)
         write_json(path, text)
     passed = sum(r["pass"] for r in results.values())
     lines = [f"# Re-check of reworded passages: {run.name}", "",
@@ -577,5 +613,7 @@ if __name__ == "__main__":
             refill_claims(run_dir, Path(sys.argv[3]).resolve())
         elif cmd == "apply-refill":
             apply_refill(run_dir)
+        elif cmd == "drop-reviewed":
+            drop_reviewed(run_dir)
         else:
             evaluate(run_dir)
