@@ -146,6 +146,8 @@ _TEMPLATES = [
     re.compile(rf"(?P<c>{_VAL})°C"),
     # Los Alamos: '2400K(2100°C,3800°F)' (zero-width spaces already removed)
     re.compile(rf"(?P<k>{_VAL})K\((?P<c>{_VAL})°C,(?P<f>{_VAL})°F\)"),
+    # Los Alamos since PubChem's late-2026 update: '1090 K (816.85 °C, 1502.33 °F)'
+    re.compile(rf"(?P<k>{_VAL}) K \((?P<c>{_VAL}) °C, (?P<f>{_VAL}) °F\)"),
 ]
 
 

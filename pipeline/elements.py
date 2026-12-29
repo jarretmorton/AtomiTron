@@ -3,6 +3,8 @@
     python -m pipeline.elements            # all 118, using the download cache
     python -m pipeline.elements --refresh  # fetch everything again
     python -m pipeline.elements --only 11  # one element, for debugging
+    python -m pipeline.elements --only 33 --recheck meltingPoint boilingPoint
+                                           # re-verify just these fields and save them
 
 Writes data/verified/elements/, verification/records/elements/ and a release
 report in verification/reports/. Text facts (history, uses) are added by a
@@ -807,11 +809,36 @@ def write_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
+# Fields no other fact is derived from, so they can be replaced on their own.
+RECHECKABLE = ("electronegativity", "meltingPoint", "boilingPoint", "density")
+
+
+def replace_fields(element: dict, records: dict, built: Built, fields: list[str]) -> None:
+    """Replace the named fields of a published element, and their records, with
+    freshly verified ones. A field that no longer passes is removed."""
+    pointers = {f"/{f}" for f in fields}
+    fresh = {r["subject"]["field"]: r for r in built.records if r["subject"]["field"] in pointers}
+    kept = []
+    for r in records["items"]:
+        r = fresh.pop(r["subject"]["field"], None) if r["subject"]["field"] in pointers else r
+        if r:
+            kept.append(r)
+    records["items"] = kept + list(fresh.values())
+    for f in fields:
+        element.pop(f, None)
+        if f in built.element:
+            element[f] = built.element[f]
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refresh", action="store_true", help="fetch from the sources again instead of using the cache")
     ap.add_argument("--only", type=int, help="process a single atomic number and print the result")
+    ap.add_argument("--recheck", nargs="+", choices=RECHECKABLE, metavar="FIELD",
+                    help="with --only: update just these fields in the published files (" + ", ".join(RECHECKABLE) + ")")
     args = ap.parse_args(argv)
+    if args.recheck and not args.only:
+        ap.error("--recheck needs --only")
 
     checked_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     nist_cache: dict[str, PhaseData | None] = {}
@@ -831,6 +858,12 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.only:
         z, sym, built = results[0]
+        if args.recheck and built.element:
+            name = f"{z:03d}-{sym}.json"
+            data, records = (json.loads((d / name).read_text("utf-8")) for d in (DATA_DIR, RECORDS_DIR))
+            replace_fields(data["items"][0], records, built, args.recheck)
+            write_json(DATA_DIR / name, data)
+            write_json(RECORDS_DIR / name, records)
         print(json.dumps({"drops": built.drops, "notes": built.notes, "element": built.element}, indent=2, ensure_ascii=False))
         return
 

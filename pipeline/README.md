@@ -10,6 +10,7 @@ no installs and no API key needed. It follows
 python -m pipeline.elements            # all 118, using the download cache
 python -m pipeline.elements --refresh  # fetch everything from the sources again
 python -m pipeline.elements --only 11  # one element, printed, for debugging
+python -m pipeline.elements --only 33 --recheck meltingPoint  # re-verify and save just the named fields
 python -m unittest discover -s pipeline/tests -t .
 ```
 

@@ -76,6 +76,11 @@ class Temperatures(unittest.TestCase):
         self.assertEqual(P.temperature("-259.16°C").celsius.low.value, -259.16)
         self.assertTrue(P.temperature("~817°C").celsius.approx)
 
+    def test_los_alamos_since_december_2026(self):
+        t = P.temperature("1090 K (816.85 °C, 1502.33 °F)")
+        self.assertEqual(t.celsius.low.value, 816.85)
+        self.assertTrue(P.temperature_self_consistent(t))
+
     def test_predicted_and_ranges(self):
         t = P.temperature("350±30K\u200b(80±30°C,\u200b170±50°F)(extrapolated)")
         self.assertEqual((t.celsius.low.value, t.celsius.high.value, t.marker), (50, 110, "extrapolated"))

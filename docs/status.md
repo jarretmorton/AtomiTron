@@ -1,14 +1,45 @@
 # AtomiTron status
 
-*Updated 2026-11-15. Phases 1 and 2 are complete and live: all 118 elements
-with verified facts, 3D atoms, and history and uses checked through the
-Claude API. Checkpoint 1 is done and its fixes are live. Phase 3
-(reactions) has started: the plan is decided, and the schema and build
-checks are drafted for review.*
+*Updated 2026-12-29. Phases 1 to 3 are built, merged and live: all 118
+elements, and Combine mode with 57 compounds and 49 reactions. Phase 4
+(journal and challenges) hasn't started. PubChem has changed its element data
+since November, and the pipeline needs updating for it (see below).*
+
+## PubChem changed its element data (found 2026-12-29)
+
+PubChem's element pages now carry a newer Los Alamos table and a newer
+half-life table (NUBASE 2026). The app still shows the facts verified in
+November. What a fresh run of `python -m pipeline.elements` finds today:
+
+- **Don't publish a full run yet.** The pipeline can't read the new half-life
+  format ("807.12 ms (0.15)"), so 34 elements would go missing. The new
+  predicted values ("283 ± 11 K, predicted") aren't read either, and
+  configurations are now written out in full instead of as `[Ar] ...`.
+- **Eight live values would now be left out,** because Los Alamos no longer
+  agrees with Jefferson Lab to within 1 °C: the melting points of zirconium,
+  gadolinium, ytterbium and neptunium, and the boiling points of potassium,
+  osmium, actinium and plutonium.
+- **Two more have changed at the source:** the boiling points of francium
+  (680 to 676.85 °C) and curium (3100 to 3109.85 °C). The predicted ranges
+  for copernicium, livermorium, tennessine and oganesson are also rewritten.
+- **The labels are gone.** Los Alamos no longer marks "diamond",
+  "sublimation" or "white phosphorus", so the qualifier rule decided on
+  2026-11-15 has nothing to label for carbon and phosphorus. Phosphorus's
+  figures (44.15 and 280.5 °C) would now pass unlabelled, although the older
+  data gave them for white phosphorus only. Astatine's density is "about 7"
+  from Jefferson Lab and 8.91 from Los Alamos.
+- **Not checked:** whether the history and uses passages changed.
+
+**Arsenic is fixed.** Both contributors now give a melting point (817 °C)
+above the boiling point (614 °C), so the consistency check drops both. The
+melting point was taken off with
+`python -m pipeline.elements --only 33 --recheck meltingPoint boilingPoint`,
+which updates only the named fields. See
+[the report](../verification/reports/arsenic-recheck-2026-12-29.md).
 
 ## Phase 3: reactions (started 2026-11-15)
 
-On branch `claude/phase-3-reactions`. The plan and its decisions are in
+Merged and live since 2026-11-16 (PRs #22, #23 and #25). The plan and its decisions are in
 [phase-3-plan.md](phase-3-plan.md).
 
 - **Decided:** the starter list of 50 (thermite out), hazardous classics in
@@ -18,10 +49,10 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
   energy shown with a "single measurement" label.
 - **Coverage check:** 33 of 35 compounds have a reviewed formation enthalpy
   in the NIST WebBook. Calcium carbonate and zinc sulfide have none.
-- **Schema (drafted, for review):** `compound.schema.json` and
+- **Schema:** `compound.schema.json` and
   `reaction.schema.json`, a `qualifier` field on facts, three new
   derivation rules, and `schemaVersion` 4.
-- **Build checks (drafted):** every equation must balance and use the
+- **Build checks:** every equation must balance and use the
   smallest whole-number coefficients, and a reaction's enthalpy must be
   computed from exactly its own species and coefficients.
 - **Methodology:** section 14 is a draft for review.
@@ -106,8 +137,7 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
     electronegativity tug-of-war. The preview page is removed.
   - `python -m pipeline.models` fetches the models and drawings (it needs
     Pillow, to crop the drawings).
-- **Arsenic's melting point** still needs its fix, to be confirmed when the
-  qualifier rule is built into the element pipeline.
+- **Arsenic's melting point** was removed on 2026-12-29 (see above).
 
 ## Where things stand
 
@@ -429,6 +459,7 @@ boiling points, and astatine's density.
 817 °C from Jefferson Lab alone. But arsenic doesn't melt at normal pressure:
 it turns straight to gas at about 614 °C, and 817 °C is its melting point
 under high pressure. Decided 2026-11-11: leave it, and handle it with #5.
+**Fixed 2026-12-29:** the value is no longer shown.
 
 **Lawrencium** ships with everything except its disputed configuration. Its
 atom shows the nucleus and a note instead of shells.
@@ -491,7 +522,11 @@ Still open from requirements section 9:
      uses text verified through the Claude API.
 3. ~~Checkpoint 1.~~ Done 2026-11-15: see the section above. Its four
    fixes are built.
-4. **To consider: combine Table and Combine into one page** (Jarret,
+4. **Update the element pipeline for PubChem's new data,** then re-verify all
+   118 elements (see the top of this file).
+5. **Phase 4:** the discovery journal, badges, challenges, export and import.
+   Checkpoint 2 follows it.
+6. **To consider: combine Table and Combine into one page** (Jarret,
    2026-12-26). The banner's four buttons leave no room for the version
    number on a narrow phone. Only an idea so far; nothing is designed.
 

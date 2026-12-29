@@ -249,28 +249,6 @@
       "notes": "single contributor"
     },
     {
-      "id": "As.meltingPoint",
-      "subject": {
-        "entity": "element:As",
-        "field": "/meltingPoint"
-      },
-      "method": "extract",
-      "claimedValue": 817.0,
-      "unit": "°C",
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/33#section=Melting-Point",
-      "upstream": "Jefferson Lab",
-      "retrievedValue": 817.0,
-      "evidence": "1090 K (817°C or 1503°F)",
-      "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
-      "consistency": {
-        "runs": 1,
-        "agreeing": 1
-      },
-      "verifier": "pipeline/elements.py",
-      "notes": "single contributor; must pass the consistency checks"
-    },
-    {
       "id": "As.density",
       "subject": {
         "entity": "element:As",
