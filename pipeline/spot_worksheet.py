@@ -30,6 +30,12 @@ KIND = {
     "uncertain": "Prediction",
     "single": "Measured (one source)",
     "other": "Measured",
+    "reaction-energy": "Worked out",
+    "formation-energy": "Measured",
+    "reaction-text": "Reaction",
+    "compound": "Compound",
+    "element-value": "Measured",
+    "element-text": "Sentence",
 }
 
 
@@ -49,7 +55,28 @@ def where(record_id: str, element: str) -> str:
     return "The numbers"
 
 
+def energy_check(it: dict) -> str:
+    """The inputs of a reaction energy, each with its source, for the reviewer to add up."""
+    e = html.escape
+
+    def side(sign: int) -> str:
+        return "; ".join(f'{abs(i["weight"])} × {e(i["what"])} <a href="{e(i["sourceUrl"])}">{e(i["value"])}</a>'
+                         for i in it["inputs"] if i["weight"] * sign > 0)
+
+    return (f"What’s made: {side(1)}. What you start with: {side(-1)}. Check each value on its source "
+            "(an element in its normal form is 0 by definition), then take the second total from the first.")
+
+
 def check_text(it: dict) -> str:
+    if it["category"] == "formation-energy":
+        return (f"Open the source and find ΔfH° in the {it['element'].rsplit('(', 1)[-1].rstrip(')')} part of the page. "
+                f"The value from {it['contributor']} should match.")
+    if it["category"] == "compound" and it["method"] == "extract":
+        return "Open the source and find the same statement on the page."
+    if it["method"] == "agent" and it["field"] == "Kind of bond":
+        return "Open the source. Does the passage say this is the kind of bond?"
+    if it["method"] == "agent" and it.get("appUrl"):
+        return "Open the source and read the passage. Does it say everything this sentence says?"
     if it["method"] == "agent":
         return ("Tap the source button next to this sentence. Read the PubChem section it opens. "
                 "Does the passage say everything this sentence says?")
@@ -62,6 +89,8 @@ def check_text(it: dict) -> str:
         }.get(it["rule"], "")
         return (f"This is worked out from: {'; '.join(parts)}. Check those on their own sources "
                 f"(in the app), then check the working. {rule}")
+    if it.get("appUrl") and it["shown"].endswith("%"):
+        return "Open the source and find this value. The source writes it as a fraction, so 25% is 0.25 there."
     return ("Tap the source button next to it and find the same value on the source page. "
             "The app may show fewer digits than the source, never more.")
 
@@ -69,16 +98,26 @@ def check_text(it: dict) -> str:
 def card(it: dict) -> str:
     e = html.escape
     flags = " · predicted" if it["uncertain"] else ""
+    symbol = f" ({e(it['symbol'])})" if it["symbol"] else ""
+    page = "Result page" if "#/combine/" in it.get("appUrl", "") else "Element page"
+    how = energy_check(it) if it["category"] == "reaction-energy" else e(check_text(it))
+    links = ""
+    if it.get("appUrl"):  # from checkpoint 2 on, the worksheet can be used on a screen too
+        links = f' <a href="{e(it["appUrl"])}">Open in AtomiTron</a>'
+        if it["category"] != "reaction-energy":
+            links += f' · <a href="{e(it["sourceUrl"])}">Open the source</a> ({e(it["contributor"] or "")})'
+        links = f'\n  <p class="links">{links.strip()}</p>'
+    place = it.get("where") or where(it["recordId"], it["element"])
     return f"""
 <section class="item">
   <div class="top">
     <span class="n">{it['n']}</span>
-    <span class="el"><b>{e(it['element'])}</b> ({e(it['symbol'])})</span>
+    <span class="el"><b>{e(it['element'])}</b>{symbol}</span>
     <span class="kind">{e(KIND.get(it['category'], it['category']))}{flags}</span>
   </div>
-  <p class="where">Element page → <b>{e(where(it['recordId'], it['element']))}</b> → {e(it['field'])}</p>
+  <p class="where">{page} → <b>{e(place)}</b> → {e(it['field'])}</p>
   <p class="shown">{e(it['shown'])}</p>
-  <p class="how">{e(check_text(it))}</p>
+  <p class="how">{how}</p>{links}
   <div class="answer">
     <span class="box"></span> Matches
     <span class="box"></span> Doesn't match
@@ -113,6 +152,8 @@ def main(name: str) -> None:
   .where {{ margin: 4px 0 2px; color: #535a62; }}
   .shown {{ margin: 2px 0; font-size: 12.5pt; font-weight: 600; }}
   .how {{ margin: 2px 0 6px; font-size: 10pt; }}
+  .links {{ margin: 2px 0 6px; font-size: 10pt; }}
+  a {{ color: #0068a3; }}
   .answer {{ display: flex; align-items: center; gap: 6px; font-size: 10.5pt; }}
   .box {{ display: inline-block; width: 13px; height: 13px; border: 1.5px solid #1a1d21; margin-left: 14px; }}
   .box:first-child {{ margin-left: 0; }}
@@ -125,7 +166,7 @@ def main(name: str) -> None:
 <div class="intro">
   <p>These {len(sample['items'])} facts were picked at random from AtomiTron. Your job is to check each one against its source, the way a scientist checks a reference.</p>
   <ol>
-    <li>Open AtomiTron on the iPad and go to the element. Find the fact in the section named on the card. It should match what's printed here.</li>
+    <li>Open AtomiTron on the iPad and go to the element{' or combination' if any('#/combine/' in it.get('appUrl', '') for it in sample['items']) else ''}. Find the fact in the section named on the card. It should match what's printed here.</li>
     <li>Tap the source button next to it. If the page opens at the top, scroll to the section with the same name.</li>
     <li>Tick one box. <b>Matches</b> if the source says the same thing. <b>Doesn't match</b> if it says something different. <b>Can't tell</b> if you can't find it or aren't sure: that's a perfectly good answer.</li>
     <li>Write anything you noticed in the notes.</li>
