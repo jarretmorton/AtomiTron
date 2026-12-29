@@ -274,13 +274,37 @@ function resultView(tokens: string[], data: ReactionData): HTMLElement {
   const picked = el('p', 'picked');
   for (const id of ids) {
     const c = substanceFor(id, data);
-    const chip = el('span', 'chip selected');
-    chip.append(formulaNode(c && isRenderable(c.formula) ? c.formula.value : id), el('span', 'chip-name', nameOf(c)));
-    picked.append(chip);
+    const parts = [formulaNode(c && isRenderable(c.formula) ? c.formula.value : id), el('span', 'chip-name', nameOf(c))];
+    if (id.startsWith('element:')) {
+      const link = el('a', 'chip selected');
+      link.href = `#/element/${id.slice('element:'.length)}`;
+      link.append(...parts, el('span', undefined, '›'));
+      link.setAttribute('aria-label', `Open ${nameOf(c)}`);
+      picked.append(link);
+    } else {
+      const chip = el('span', 'chip selected'); // compounds have no page of their own
+      chip.append(...parts);
+      picked.append(chip);
+    }
   }
   page.append(el('h1', 'visually-hidden', 'Result'), picked);
 
   const found = unknown.length ? [] : findEntries(ids, data);
+  // What was made can go straight into the next combination.
+  const items = new Map(pickables(data).map((p) => [p.id, p]));
+  const made = found.flatMap((r) => (r.products ?? []).map((x) => data.compounds.get(x.substance)?.element ?? x.substance));
+  const next = [...new Set(made)].flatMap((id) => (ids.includes(id) ? [] : (items.get(id) ?? [])));
+  if (next.length) {
+    const row = el('span', 'keep-going');
+    row.append(el('span', 'hint-label', 'Keep going with'));
+    for (const p of next) {
+      const a = el('a', 'chip');
+      a.href = `#/table/${encodeURIComponent(p.token)}`;
+      a.append(formulaNode(p.formula), el('span', 'chip-name', p.name));
+      row.append(a);
+    }
+    picked.append(row);
+  }
   if (!found.length) {
     const card = el('article', 'card entry');
     card.append(
@@ -306,21 +330,6 @@ function resultView(tokens: string[], data: ReactionData): HTMLElement {
   if (found.length > 1) page.append(el('p', 'note', `AtomiTron has ${found.length} entries for this combination: what forms depends on the conditions.`));
   const scale = energyScale(data.reactions);
   for (const r of found) page.append(entryView(r, data, scale));
-  // What was made can go straight into the next combination.
-  const items = new Map(pickables(data).map((p) => [p.id, p]));
-  const made = found.flatMap((r) => (r.products ?? []).map((s) => data.compounds.get(s.substance)?.element ?? s.substance));
-  const next = [...new Set(made)].flatMap((id) => (ids.includes(id) ? [] : (items.get(id) ?? [])));
-  if (next.length) {
-    const row = el('p', 'picked keep-going');
-    row.append(el('span', 'hint-label', 'Keep going with'));
-    for (const p of next) {
-      const a = el('a', 'chip');
-      a.href = `#/table/${encodeURIComponent(p.token)}`;
-      a.append(formulaNode(p.formula), el('span', 'chip-name', p.name));
-      row.append(a);
-    }
-    page.append(row);
-  }
   document.title = `${found.map((r) => r.title).join(' · ')} — AtomiTron`;
   return page;
 }
