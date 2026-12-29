@@ -1440,6 +1440,26 @@ span.chip {
   font-weight: 700;
 }
 
+.goal-go {
+  margin: 4px 0;
+}
+
+/* The challenge being tried, above the table. */
+.challenge-strip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border: 2px solid var(--highlight);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.challenge-strip > .nav-btn {
+  flex: none;
+}
+
 /* An empty ring until it's done, then a filled one with a check mark. */
 .goal-mark {
   display: grid;

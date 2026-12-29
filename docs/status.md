@@ -16,6 +16,9 @@ challenges, badges, backup) was merged and went live on 2026-12-29. Phase 5
   purpose). Five ask for something to be found, such as a pair that doesn't
   react. No new facts were written. The spec's "table salt" reads "salt",
   because no verified statement calls sodium chloride table salt.
+  **Try it** opens the table with the challenge above it until it's done or
+  stopped (`app/src/ui/challenge.ts`), because Jarret found nothing on a card
+  that said what to do next.
 - **Badges** (`#/journal/badges`, `app/src/data/progress.ts`): 11, with fixed
   targets, so new reactions never take one back.
 - **What's stored:** only `atomitron.discoveries`, which now holds reaction ids

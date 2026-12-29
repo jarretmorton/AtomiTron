@@ -3,15 +3,14 @@
 // same verified facts, with the same citations, as on its result page. What's
 // still to find is counted, never named.
 
-import { BLANK, CHALLENGES, blanked, clueFact, isClue, type Challenge } from '../content/challenges';
-import { parseFormula } from '../data/chemistry';
-import { compoundsMade, makeable, readDiscoveries, type Discoveries } from '../data/discoveries';
-import { findBySymbol } from '../data/elements';
+import { CHALLENGES, isClue, type Challenge } from '../content/challenges';
+import { makeable, readDiscoveries, waysTo, type Discoveries } from '../data/discoveries';
 import { isRenderable } from '../data/facts';
 import { badges, challengeProgress, earned } from '../data/progress';
 import { loadReactions, resultHref, type ReactionData } from '../data/reactions';
 import type { Compound } from '../data/schema';
-import { citation, el } from '../ui/fact';
+import { challengeText, tryChallenge } from '../ui/challenge';
+import { el } from '../ui/fact';
 import { icon } from '../ui/icons';
 import { formulaNode } from '../ui/visuals';
 import { substanceCard } from './combine';
@@ -27,8 +26,6 @@ function dayText(day: string): string {
   const [y, m, d] = day.split('-').map(Number) as [number, number, number];
   return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
 }
-
-const waysTo = (id: string, data: ReactionData) => data.reactions.filter((r) => compoundsMade(r, data).some((c) => c.id === id));
 
 function resultLinks(id: string, seen: Discoveries, data: ReactionData): HTMLElement {
   // The ways already seen. A compound from before combinations were kept shows one way.
@@ -83,50 +80,21 @@ function compoundsTab(seen: Discoveries, data: ReactionData): HTMLElement[] {
 
 // ---- Challenges -----------------------------------------------------------------------
 
-/** What a compound is made of, from its verified formula. */
-function hint(c: Compound, data: ReactionData): HTMLElement | null {
-  const formula = isRenderable(c.formula) ? parseFormula(c.formula.value) : null;
-  const names = Object.keys(formula ?? {}).map((s) => findBySymbol(s)?.name.toLowerCase());
-  if (!names.length || names.includes(undefined)) return null;
-  const d = el('details', 'working');
-  const p = el('p', undefined, `It’s made of ${new Intl.ListFormat('en-US').format(names as string[])}. `);
-  p.append(citation(c.formula.source.url, c.formula.source.via));
-  d.append(el('summary', undefined, 'Hint'), p);
-  if (!waysTo(c.id, data).some((r) => r.inputs.every((i) => i.startsWith('element:')))) {
-    d.append(el('p', undefined, 'You’ll need a compound to start from. They’re under the table.'));
-  }
-  return d;
-}
-
 function challengeCard(c: Challenge, seen: Discoveries, data: ReactionData): HTMLElement | null {
   const { have, need } = challengeProgress(c, seen, data);
   const done = have >= need;
+  const text = challengeText(c, data, done);
+  if (!text) return null;
   const card = el('li', `goal${done ? ' done' : ''}`);
   const body = el('div', 'goal-body');
-  if (!isClue(c)) {
-    body.append(el('p', 'goal-ask', c.ask));
-    if (!done && need > 1) body.append(el('p', 'note', `${have} of ${need}`));
-  } else {
-    const compound = data.compounds.get(c.make);
-    const fact = compound && clueFact(compound, c.record);
-    // A clue whose statement is gone is left out, not reworded.
-    if (!compound || !fact || !isRenderable(fact) || !isRenderable(compound.name)) return null;
-    const statement = String(fact.value);
-    body.append(el('p', 'goal-ask', c.ask ?? 'Can you make this?'));
-    const p = el('p', 'statement');
-    const shown = done ? statement : blanked(statement, compound.name.value);
-    shown.split(BLANK).forEach((part, i) => {
-      if (i) {
-        const gap = el('span', 'blank');
-        gap.append(el('span', 'visually-hidden', 'blank'));
-        p.append(gap);
-      }
-      p.append(part);
-    });
-    p.append(' ', citation(fact.source.url, fact.source.via));
-    body.append(p);
-    if (done) body.append(resultLinks(c.make, seen, data));
-    else body.append(hint(compound, data) ?? '');
+  body.append(...text);
+  if (!done && need > 1) body.append(el('p', 'note', `${have} of ${need}`));
+  if (done && isClue(c)) body.append(resultLinks(c.make, seen, data));
+  if (!done) {
+    const go = el('a', 'nav-btn goal-go', 'Try it');
+    go.href = '#/table';
+    go.addEventListener('click', () => tryChallenge(c));
+    body.append(go);
   }
   const mark = el('span', 'goal-mark');
   if (done) mark.append(icon('check', 20), el('span', 'visually-hidden', 'Done'));
@@ -135,7 +103,7 @@ function challengeCard(c: Challenge, seen: Discoveries, data: ReactionData): HTM
 }
 
 function challengesTab(seen: Discoveries, data: ReactionData): HTMLElement[] {
-  const out: HTMLElement[] = [el('p', 'note', 'Try any of these, in any order. They’re for AtomiTron only, never for real life: many of these reactions are dangerous.')];
+  const out: HTMLElement[] = [el('p', 'note', 'Tap Try it to open the table with the challenge at the top. It ticks itself off once the right reaction has played to its end. These are for AtomiTron only, never for real life: many of these reactions are dangerous.')];
   const cards = CHALLENGES.map((c) => challengeCard(c, seen, data)).filter((x): x is HTMLElement => x !== null);
   for (const [title, done] of [['To do', false], ['Done', true]] as const) {
     const list = cards.filter((x) => x.classList.contains('done') === done);
