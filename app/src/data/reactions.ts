@@ -96,15 +96,6 @@ export function partnersOf(selection: readonly string[], data: ReactionData): En
   return [...new Set(entriesWith(selection, data).flatMap((r) => r.inputs.filter((i) => !selection.includes(i))))];
 }
 
-/**
- * The selection after picking one more thing: a picked one is put back, a
- * partner joins, and anything else starts over with itself.
- */
-export function pick(selection: readonly EntityId[], id: EntityId, data: ReactionData): EntityId[] {
-  if (selection.includes(id)) return selection.filter((x) => x !== id);
-  return partnersOf(selection, data).includes(id) ? [...selection, id] : [id];
-}
-
 // ---- The energy working ----------------------------------------------------------------
 
 export interface EnergyTerm {

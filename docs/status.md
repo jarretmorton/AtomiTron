@@ -114,15 +114,16 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
 Jarret chose press and hold from four mockups, and dropped the Combine tab.
 
 - **On the table:** a tap opens an element's page, as before. Press and hold
-  picks the element instead. What can be added is marked +, and taps then pick
-  until Clear. The compounds sit under the table.
-- **The bar under the page** shows what's picked, its partners (some are
-  scrolled out of view in portrait), and then a short result, with the hazard
-  first. "Keep going with" carries on with what was made.
-- **The full result** with its five layers is unchanged, at `#/combine/Na+Cl`.
-  `#/combine` alone, the old tab's address, shows the table.
-- **Without a long press:** an element page has a Combine button when a
-  checked reaction uses that element (`#/table/Na`).
+  picks the element instead, and what it can be combined with is marked +. A
+  tap on one of those opens the result page. The compounds sit under the
+  table.
+- **No split screen:** the first version showed the result in a bar under the
+  table. Jarret had it removed the same day.
+- **The result page** with its five layers is at `#/combine/Na+Cl`, and ends
+  with "Keep going with" for what was made. `#/combine` alone, the old tab's
+  address, shows the table.
+- **From an element page:** Combine opens the table with that element picked
+  (`#/table/Na`). It's there when a checked reaction uses the element.
 - **The banner** has three buttons, so its name, tagline and version keep
   their full size on phones 44px narrower than before.
 - **Still to see on the iPad:** that Safari's own link preview stays away on a

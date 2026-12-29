@@ -169,11 +169,24 @@
   font-size: var(--fs-md);
 }
 
-/* Said above the table, because nothing else shows that a press and hold works. */
+/* Said above the table, because nothing else shows that a press and hold works.
+   While something is picked, it says what to do next. */
 .table-hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--btn-md); /* the same with and without Clear, so the table stays put */
   margin: 0 0 4px;
   color: var(--muted);
   font-size: var(--fs-md);
+}
+
+.table-hint > span {
+  flex: 1;
+}
+
+.table-hint > .nav-btn {
+  flex: none;
 }
 
 .table-view h2 {
@@ -230,85 +243,6 @@
 
 .picking .tile.picked-one .tile-shape {
   color: var(--surface);
-}
-
-/* The bar under the page: what's picked, then the short result. The page gets shorter
-   to make room, so nothing hides behind it. */
-#dock {
-  display: contents;
-}
-
-.pick-bar {
-  flex: none;
-  max-height: 55%;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  border-top: 2px solid var(--ink);
-  background: var(--surface);
-}
-
-.pick-bar:focus {
-  outline: none;
-}
-
-.pick-bar-inner {
-  display: grid;
-  gap: 14px;
-  justify-items: start;
-  max-width: 960px;
-  margin-inline: auto;
-  padding: 12px var(--gutter-r) calc(16px + env(safe-area-inset-bottom)) var(--gutter);
-}
-
-.pick-bar-inner > * {
-  max-width: 100%;
-}
-
-.pick-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  justify-self: stretch;
-}
-
-.pick-note {
-  margin: 0;
-  color: var(--muted);
-}
-
-.pick-result {
-  justify-self: stretch;
-}
-
-.pick-result-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 16px;
-}
-
-.pick-result h2 {
-  margin: 0;
-  font-size: var(--fs-xl);
-  line-height: 1.3;
-}
-
-.pick-result .equation {
-  margin: 0;
-  font-size: var(--fs-lg);
-}
-
-/* Side by side where there's room, the hazard first either way. */
-.pick-result-body {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0 20px;
-}
-
-.pick-result-body > * {
-  flex: 1 1 320px;
 }
 
 /* ---- Element page ---------------------------------------------------------- */
@@ -821,6 +755,14 @@
   cursor: pointer;
 }
 
+a.chip {
+  text-decoration: none;
+}
+
+.keep-going {
+  margin: 16px 0 0;
+}
+
 /* A formula's small numbers don't make its chip taller than the others. */
 .chip sub {
   line-height: 0;
@@ -850,22 +792,6 @@
 
 span.chip {
   cursor: default;
-}
-
-.primary-btn {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--btn-lg);
-  padding: 0 18px;
-  border: 0;
-  border-radius: var(--radius);
-  background: var(--link);
-  color: var(--on-link);
-  font-family: inherit;
-  cursor: pointer;
-  font-size: var(--fs-md);
-  font-weight: 700;
-  text-decoration: none;
 }
 
 .hint-label {
