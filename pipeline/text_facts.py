@@ -2,6 +2,8 @@
 
     python -m pipeline.text_facts claims   RUN_DIR   # drafts.json -> claims.json
     python -m pipeline.text_facts evaluate RUN_DIR   # claims + 3 verdicts -> facts
+    python -m pipeline.text_facts changed-claims RUN_DIR  # statements whose passage was reworded
+    python -m pipeline.text_facts apply-changed  RUN_DIR  # keep or remove those, by the 3 verdicts
 
 The agents (pipeline/prompts/) draft and judge. Code does everything that can
 be checked mechanically (verification/methodology.md, section 3):
@@ -150,6 +152,33 @@ def concept_claims(run: Path) -> None:
 # ---- evaluate -----------------------------------------------------------------
 
 
+def judge(claims: dict[str, dict], src: dict[str, dict], verdicts: list[dict], years: dict) -> dict[str, dict]:
+    """A claim passes only when every verifier supports it with an excerpt
+    that is word for word in its passage. `years` holds the stated year of
+    each discovery-year claim, by claim id."""
+    results = {}
+    for cid, claim in claims.items():
+        passage = src[claim["passage"]]
+        agreeing, excerpts, reasons = 0, [], []
+        for n, v in enumerate(verdicts, 1):
+            got = v.get(cid)
+            if not got:
+                reasons.append(f"verifier {n}: no verdict")
+            elif got.get("verdict") != "supported":
+                reasons.append(f"verifier {n}: {got.get('reason', 'not supported')}")
+            elif not verbatim(got.get("excerpt"), passage):
+                reasons.append(f"verifier {n}: excerpt isn't word for word in the passage")
+            elif cid in years and not year_stated(years[cid], got["excerpt"]):
+                reasons.append(f"verifier {n}: excerpt doesn't state {years[cid]!r} (code check)")
+            else:
+                agreeing += 1
+                excerpts.append(normalize(got["excerpt"]))
+        results[cid] = {"claim": claim, "passage": passage, "agreeing": agreeing,
+                        "excerpt": excerpts[0] if excerpts else None, "reasons": reasons,
+                        "pass": agreeing == RUNS}
+    return results
+
+
 def evaluate(run: Path) -> None:
     src = sources()
     claims = {c["id"]: c for c in load_json(run / "claims.json")}
@@ -161,27 +190,8 @@ def evaluate(run: Path) -> None:
     meta = run / "run.json"
     verifier = load_json(meta).get("verifier", VERIFIER) if meta.exists() else VERIFIER
 
-    results = {}
-    for cid, claim in claims.items():
-        passage = src[claim["passage"]]
-        year = drafts.get(cid.split(".")[0], {}).get("discoveryYear") if cid.endswith(".discoveryYear") else None
-        agreeing, excerpts, reasons = 0, [], []
-        for n, v in enumerate(verdicts, 1):
-            got = v.get(cid)
-            if not got:
-                reasons.append(f"verifier {n}: no verdict")
-            elif got.get("verdict") != "supported":
-                reasons.append(f"verifier {n}: {got.get('reason', 'not supported')}")
-            elif not verbatim(got.get("excerpt"), passage):
-                reasons.append(f"verifier {n}: excerpt isn't word for word in the passage")
-            elif year and not year_stated(year["value"], got["excerpt"]):
-                reasons.append(f"verifier {n}: excerpt doesn't state {year['value']!r} (code check)")
-            else:
-                agreeing += 1
-                excerpts.append(normalize(got["excerpt"]))
-        results[cid] = {"claim": claim, "passage": passage, "agreeing": agreeing,
-                        "excerpt": excerpts[0] if excerpts else None, "reasons": reasons,
-                        "pass": agreeing == RUNS}
+    years = {f"{sym}.discoveryYear": d["discoveryYear"]["value"] for sym, d in drafts.items() if d.get("discoveryYear")}
+    results = judge(claims, src, verdicts, years)
 
     def record(rid, entity, field, value, r) -> dict:
         p = r["passage"]
@@ -269,6 +279,108 @@ def evaluate(run: Path) -> None:
     print(f"{passed} of {len(results)} claims passed; report: {(run / 'report.md').relative_to(ROOT).as_posix()}")
 
 
+# ---- re-check published statements whose passage changed ------------------------
+
+
+def text_items(text: dict) -> list[tuple[str, str, dict]]:
+    """(claim id, record id, fact) for each published statement, in order.
+    Claim ids follow the drafting runs', because the verifier prompt's year
+    rule goes by them."""
+    sym = text["element"].split(":")[1]
+    d = text.get("discovery") or {}
+    facts = [(f"{sym}.story.{i}", f) for i, f in enumerate(d.get("story", []))]
+    facts += [(f"{sym}.discoveryYear", d["year"])] if d.get("year") else []
+    facts += [(f"{sym}.uses.{i}", f) for i, f in enumerate(text.get("uses", []))]
+    return [(cid, f["verification"]["recordId"], f) for cid, f in facts]
+
+
+def changed_claims(run: Path) -> None:
+    """Claims for the published statements whose recorded excerpt is no longer
+    in the passage they cite, because the source reworded it."""
+    src = sources()
+    names = {p["element"]: p["elementName"] for p in src.values() if "element" in p}
+    claims, gone, total = [], [], 0
+    for path in sorted(TEXT_DIR.glob("*.json")):
+        text = load_json(path)
+        sym, records = text["element"].split(":")[1], {r["id"]: r for r in text["records"]}
+        for cid, rid, fact in text_items(text):
+            total += 1
+            heading = fact["source"]["url"].split("#section=")[1]
+            pid = f"{sym}/{heading}/{fact['source']['via']}"
+            if pid not in src:
+                gone.append((cid, f"PubChem no longer has the passage {pid}"))
+            elif not verbatim(records[rid]["evidence"], src[pid]):
+                said = fact["value"]
+                if cid.endswith(".discoveryYear"):
+                    said = (f"{names[sym]} has been known since ancient times." if said == "Ancient"
+                            else f"{names[sym]} was discovered or first isolated in {said}.")
+                claims.append({"id": cid, "text": said, "passage": pid})
+    run.mkdir(parents=True, exist_ok=True)
+    write_json(run / "claims.json", claims)
+    write_json(run / "rejected-before-verification.json", [{"id": c, "reason": r} for c, r in gone])
+    print(f"{len(claims)} of {total} statements to re-check; {len(gone)} whose passage is gone")
+
+
+def apply_changed(run: Path) -> None:
+    """Give each re-checked statement its new excerpt, or remove it. Changes
+    nothing if a verifier left a claim unanswered: that isn't a judgment."""
+    src = sources()
+    claims = {c["id"]: c for c in load_json(run / "claims.json")}
+    verdicts = [load_json(run / f"verdicts-{i}.json")["claims"] for i in range(1, RUNS + 1)]
+    unanswered = sorted({c for c in claims for v in verdicts if c not in v})
+    if unanswered:
+        sys.exit(f"Nothing changed: no verdict for {', '.join(unanswered)}")
+    gone = {x["id"]: x["reason"] for x in load_json(run / "rejected-before-verification.json")}
+    texts = [(p, load_json(p)) for p in sorted(TEXT_DIR.glob("*.json"))]
+    years = {cid: f["value"] for _, t in texts for cid, _, f in text_items(t) if cid.endswith(".discoveryYear")}
+    results = judge(claims, src, verdicts, years)
+    checked_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    verifier = load_json(run / "run.json")["verifier"]
+    trail = run.relative_to(ROOT).as_posix() if run.is_relative_to(ROOT) else run.name
+    removed = []
+    for path, text in texts:
+        records = {r["id"]: r for r in text["records"]}
+        kept = {"story": [], "year": [], "uses": []}
+        for cid, rid, fact in text_items(text):
+            r, record = results.get(cid), records[rid]
+            if cid in gone or (r and not r["pass"]):
+                removed.append((cid, fact["value"], gone.get(cid) or f"{r['agreeing']}/{RUNS}: {'; '.join(r['reasons'])}"))
+                continue
+            if r:
+                fact["source"]["retrieved"] = r["passage"]["retrieved"]
+                record.update(retrievedValue=r["excerpt"], evidence=r["excerpt"], checkedAt=checked_at, verifier=verifier,
+                              consistency={"runs": RUNS, "agreeing": r["agreeing"]},
+                              notes=f"re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: {trail}")
+            kind = "year" if cid.endswith(".discoveryYear") else cid.split(".")[1]
+            kept[kind].append((fact, record))
+        sym = text["element"].split(":")[1]
+        if not kept["story"]:  # the schema needs a story to hold a year
+            removed += [(f"{sym}.discoveryYear", f["value"], "no history statement left to hold it") for f, _ in kept["year"]]
+            kept["year"] = []
+        text["records"] = []
+        for kind, field in (("year", "/discovery/year"), ("story", "/discovery/story"), ("uses", "/uses")):
+            for i, (fact, record) in enumerate(kept[kind]):  # renumber, so ids stay in step with positions
+                pointer = field if kind == "year" else f"{field}/{i}"
+                record["id"] = fact["verification"]["recordId"] = f"{sym}{pointer.replace('/', '.')}"
+                record["subject"]["field"] = pointer
+                text["records"].append(record)
+        story, year = [f for f, _ in kept["story"]], [f for f, _ in kept["year"]]
+        text["discovery"] = {"story": story, **({"year": year[0]} if year else {})} if story else None
+        text["uses"] = [f for f, _ in kept["uses"]]
+        write_json(path, text)
+    passed = sum(r["pass"] for r in results.values())
+    lines = [f"# Re-check of reworded passages: {run.name}", "",
+             f"Checked {checked_at}. {RUNS} independent verifiers; a statement stays only with {RUNS} of {RUNS}, each with a "
+             "word-for-word excerpt from the passage as it reads now.", "",
+             f"- Re-checked: **{len(results)}**, still supported: **{passed}**", f"- Removed: **{len(removed)}**", "",
+             "## Removed", "", "| Statement | Text | Why |", "|---|---|---|"]
+    lines += [f"| `{c}` | {t} | {str(w).replace('|', '/')} |" for c, t, w in removed] or ["| none | | |"]
+    lines += ["", "## Still supported", ""]
+    lines += [f"- `{c}`: {r['claim']['text']}" for c, r in results.items() if r["pass"]]
+    (run / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    print(f"{passed} of {len(results)} still supported; {len(removed)} removed")
+
+
 # ---- apply and compare --------------------------------------------------------
 
 
@@ -350,5 +462,9 @@ if __name__ == "__main__":
             build_claims(run_dir, with_concepts="--with-concepts" in sys.argv[3:])
         elif cmd == "concept-claims":
             concept_claims(run_dir)
+        elif cmd == "changed-claims":
+            changed_claims(run_dir)
+        elif cmd == "apply-changed":
+            apply_changed(run_dir)
         else:
             evaluate(run_dir)

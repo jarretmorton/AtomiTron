@@ -1,0 +1,62 @@
+"""Re-checking published statements whose source passage was reworded."""
+
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from pipeline import text_facts as T
+
+URL = "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses"
+
+
+def statement(i, text, evidence):
+    rid = f"X.uses.{i}"
+    return ({"value": text, "source": {"url": URL, "retrieved": "old", "via": "Lab"}, "verification": {"status": "pass", "recordId": rid}},
+            {"id": rid, "subject": {"entity": "element:X", "field": f"/uses/{i}"}, "claimedValue": text, "evidence": evidence})
+
+
+class Recheck(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dir = Path(tmp.name)
+        self.run_dir = self.dir / "run"
+        pairs = [statement(0, "Same.", "the same words"), statement(1, "Dropped.", "old words"), statement(2, "Kept.", "older words")]
+        self.file = self.dir / "text" / "001-X.json"
+        T.write_json(self.file, {"element": "element:X", "discovery": None, "uses": [f for f, _ in pairs], "records": [r for _, r in pairs]})
+        T.write_json(self.dir / "src" / "sources.json", [{"id": "X/Uses/Lab", "element": "X", "elementName": "Xium", "url": URL,
+                                                         "contributor": "Lab", "retrieved": "new", "text": "the same words and new words"}])
+        for name, value in (("TEXT_DIR", self.dir / "text"), ("SOURCES_DIR", self.dir / "src")):
+            p = mock.patch.object(T, name, value)
+            p.start()
+            self.addCleanup(p.stop)
+        T.changed_claims(self.run_dir)
+        T.write_json(self.run_dir / "run.json", {"verifier": "v"})
+
+    def verdicts(self, answers):
+        for n in range(1, 4):
+            T.write_json(self.run_dir / f"verdicts-{n}.json", {"claims": answers})
+
+    def test_only_reworded_passages_are_rechecked(self):
+        self.assertEqual([c["id"] for c in T.load_json(self.run_dir / "claims.json")], ["X.uses.1", "X.uses.2"])
+
+    def test_keeps_removes_and_renumbers(self):
+        self.verdicts({"X.uses.1": {"verdict": "not_supported", "reason": "gone"}, "X.uses.2": {"verdict": "supported", "excerpt": "new words"}})
+        T.apply_changed(self.run_dir)
+        text = T.load_json(self.file)
+        self.assertEqual([f["value"] for f in text["uses"]], ["Same.", "Kept."])
+        self.assertEqual([r["id"] for r in text["records"]], ["X.uses.0", "X.uses.1"])
+        self.assertEqual([r["evidence"] for r in text["records"]], ["the same words", "new words"])
+        self.assertEqual([f["source"]["retrieved"] for f in text["uses"]], ["old", "new"])
+
+    def test_an_unanswered_claim_changes_nothing(self):
+        before = self.file.read_text("utf-8")
+        self.verdicts({"X.uses.1": {"verdict": "supported", "excerpt": "new words"}})
+        with self.assertRaises(SystemExit):
+            T.apply_changed(self.run_dir)
+        self.assertEqual(self.file.read_text("utf-8"), before)
+
+
+if __name__ == "__main__":
+    unittest.main()
