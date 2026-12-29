@@ -90,12 +90,12 @@
       }
     },
     {
-      "value": "Tantalum oxide is used to make special glass for camera lenses.",
+      "value": "Tantalum is used in electronic components for cell phones, computers, cars and cameras.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/73#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -244,20 +244,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Tantalum oxide is used to make special glass for camera lenses.",
+      "claimedValue": "Tantalum is used in electronic components for cell phones, computers, cars and cameras.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/73#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Tantalum oxide is used to make special glass with high index of refraction for camera lenses.",
-      "evidence": "Tantalum oxide is used to make special glass with high index of refraction for camera lenses.",
+      "retrievedValue": "It's also used in electronic components for cell phones, computers, cars, and cameras.",
+      "evidence": "It's also used in electronic components for cell phones, computers, cars, and cameras.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

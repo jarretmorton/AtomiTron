@@ -48,20 +48,6 @@
   },
   "uses": [
     {
-      "value": "Rhodium is used in jewelry.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Rh.uses.0"
-      }
-    },
-    {
       "value": "Rhodium is used to make electrical contacts.",
       "unit": null,
       "uncertain": false,
@@ -72,7 +58,7 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "Rh.uses.1"
+        "recordId": "Rh.uses.0"
       }
     },
     {
@@ -86,16 +72,30 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "Rh.uses.2"
+        "recordId": "Rh.uses.1"
       }
     },
     {
-      "value": "Rhodium is mixed into platinum and palladium as an alloying agent to make them harder.",
+      "value": "Rhodium is used as jewelry.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "Rh.uses.2"
+      }
+    },
+    {
+      "value": "The glass industry uses rhodium as a coating that can protect glass and make it more reflective.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -178,28 +178,6 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "Rhodium is used in jewelry.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Rhodium is also used for jewelry, for decoration, and as a catalyst.",
-      "evidence": "Rhodium is also used for jewelry, for decoration, and as a catalyst.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Rh.uses.1",
-      "subject": {
-        "entity": "element:Rh",
-        "field": "/uses/1"
-      },
-      "method": "agent",
       "claimedValue": "Rhodium is used to make electrical contacts.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
@@ -216,10 +194,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Rh.uses.2",
+      "id": "Rh.uses.1",
       "subject": {
         "entity": "element:Rh",
-        "field": "/uses/2"
+        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Rhodium is used in catalytic converters.",
@@ -238,26 +216,48 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "Rh.uses.2",
+      "subject": {
+        "entity": "element:Rh",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Rhodium is used as jewelry.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Rhodium is used to make electrical contacts, as jewelry and in catalytic converters",
+      "evidence": "Rhodium is used to make electrical contacts, as jewelry and in catalytic converters",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "Rh.uses.3",
       "subject": {
         "entity": "element:Rh",
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Rhodium is mixed into platinum and palladium as an alloying agent to make them harder.",
+      "claimedValue": "The glass industry uses rhodium as a coating that can protect glass and make it more reflective.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/45#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Rhodium's primary use is as an alloying agent to harden platinum and palladium.",
-      "evidence": "Rhodium's primary use is as an alloying agent to harden platinum and palladium.",
+      "retrievedValue": "the glass industry, which uses rhodium as a coating that can protect glass and make it more reflective",
+      "evidence": "the glass industry, which uses rhodium as a coating that can protect glass and make it more reflective",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

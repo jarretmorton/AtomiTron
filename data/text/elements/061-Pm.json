@@ -3,13 +3,13 @@
   "discovery": {
     "story": [
       {
-        "value": "Promethium is named after Prometheus, a figure from Greek mythology who stole fire from heaven.",
+        "value": "The Czech chemist Bohuslav Brauner predicted in 1902 that promethium existed.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=History",
           "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
+          "via": "Jefferson Lab"
         },
         "verification": {
           "status": "pass",
@@ -17,7 +17,7 @@
         }
       },
       {
-        "value": "The Czech chemist Bohuslav Brauner predicted in 1902 that promethium existed.",
+        "value": "Jacob A. Marinsky, Lawrence E. Glendenin and Charles D. Coryell obtained proof that promethium exists in 1944.",
         "unit": null,
         "uncertain": false,
         "source": {
@@ -31,13 +31,13 @@
         }
       },
       {
-        "value": "Jacob A. Marinsky, Lawrence E. Glendenin and Charles D. Coryell obtained proof that promethium exists in 1944.",
+        "value": "Promethium is named after Prometheus, who in Greek mythology stole fire from the gods.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Jefferson Lab"
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
         },
         "verification": {
           "status": "pass",
@@ -76,12 +76,12 @@
       }
     },
     {
-      "value": "Light made with promethium and a phosphor can be used for signs or signals that need to work dependably.",
+      "value": "An isotope of promethium is often used to make paint glow.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -90,13 +90,13 @@
       }
     },
     {
-      "value": "Promethium has applications as a source of beta radiation in gauges that measure thickness.",
+      "value": "Promethium could be used as a portable X-ray source.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -110,28 +110,6 @@
       "subject": {
         "entity": "element:Pm",
         "field": "/discovery/story/0"
-      },
-      "method": "agent",
-      "claimedValue": "Promethium is named after Prometheus, a figure from Greek mythology who stole fire from heaven.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Named after the Greek Prometheus, who, according to mythology, stole fire from heaven.",
-      "evidence": "Named after the Greek Prometheus, who, according to mythology, stole fire from heaven.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Pm.discovery.story.1",
-      "subject": {
-        "entity": "element:Pm",
-        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "The Czech chemist Bohuslav Brauner predicted in 1902 that promethium existed.",
@@ -150,10 +128,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Pm.discovery.story.2",
+      "id": "Pm.discovery.story.1",
       "subject": {
         "entity": "element:Pm",
-        "field": "/discovery/story/2"
+        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Jacob A. Marinsky, Lawrence E. Glendenin and Charles D. Coryell obtained proof that promethium exists in 1944.",
@@ -216,26 +194,48 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "Pm.discovery.story.2",
+      "subject": {
+        "entity": "element:Pm",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Promethium is named after Prometheus, who in Greek mythology stole fire from the gods.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "The researchers named the element promethium, after Prometheus, who in Greek mythology stole fire from the gods!",
+      "evidence": "The researchers named the element promethium, after Prometheus, who in Greek mythology stole fire from the gods!",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "Pm.uses.2",
       "subject": {
         "entity": "element:Pm",
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Light made with promethium and a phosphor can be used for signs or signals that need to work dependably.",
+      "claimedValue": "An isotope of promethium is often used to make paint glow.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Light produced in this manner can be used for signs or signals that require dependable operation",
-      "evidence": "Light produced in this manner can be used for signs or signals that require dependable operation",
+      "retrievedValue": "Promethium-147 is the most widely consumed isotope of the element. It's often used to make paint glow.",
+      "evidence": "Promethium-147 is the most widely consumed isotope of the element. It's often used to make paint glow.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Pm.uses.3",
@@ -244,20 +244,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Promethium has applications as a source of beta radiation in gauges that measure thickness.",
+      "claimedValue": "Promethium could be used as a portable X-ray source.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The element has applications as a beta source for thickness gages",
-      "evidence": "The element has applications as a beta source for thickness gages",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Promethium could also be used as a portable X-ray source",
+      "evidence": "Promethium could also be used as a portable X-ray source",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

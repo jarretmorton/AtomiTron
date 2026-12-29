@@ -16,7 +16,7 @@
       "retrievedValue": 33,
       "evidence": "RecordNumber 33",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "As",
       "evidence": "As",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Arsenic",
       "evidence": "Arsenic",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 4,
       "evidence": "4",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 15,
       "evidence": "15 - Pnictogen",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -130,7 +130,7 @@
       "retrievedValue": 74.921595,
       "evidence": "74.921 595(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -150,7 +150,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/33#section=Atomic-Weight",
           "upstream": "Los Alamos National Laboratory",
-          "value": "74.92"
+          "value": "74.92159"
         }
       ]
     },
@@ -166,9 +166,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/33#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Ar] 3d10 4s2 4p3",
-      "evidence": "[Ar]4s23d104p3",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p3",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +197,7 @@
       "retrievedValue": 2.18,
       "evidence": "2.18 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -219,7 +219,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -240,35 +240,13 @@
       "retrievedValue": "Semi-metal",
       "evidence": "Semi-metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
       "notes": "single contributor"
-    },
-    {
-      "id": "As.meltingPoint",
-      "subject": {
-        "entity": "element:As",
-        "field": "/meltingPoint"
-      },
-      "method": "extract",
-      "claimedValue": 817.0,
-      "unit": "°C",
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/33#section=Melting-Point",
-      "upstream": "Jefferson Lab",
-      "retrievedValue": 817.0,
-      "evidence": "1090 K (817°C or 1503°F)",
-      "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
-      "consistency": {
-        "runs": 1,
-        "agreeing": 1
-      },
-      "verifier": "pipeline/elements.py",
-      "notes": "single contributor; must pass the consistency checks"
     },
     {
       "id": "As.density",
@@ -284,7 +262,7 @@
       "retrievedValue": 5.776,
       "evidence": "5.776 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -306,7 +284,7 @@
       "retrievedValue": 75,
       "evidence": "75As",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -327,7 +305,7 @@
       "retrievedValue": 74.921595,
       "evidence": "74.921 595(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -355,7 +333,7 @@
       "retrievedValue": 1.0,
       "evidence": "1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -384,7 +362,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -403,7 +381,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 33,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -423,7 +401,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 33,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -443,7 +421,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 42,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -473,7 +451,7 @@
         5
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -500,7 +478,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.07%3A_Electron_Configurations_and_the_Periodic_Table",
       "retrievedValue": 5,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -625,20 +603,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Arsenic is used in bronzing.",
+      "claimedValue": "Arsenic is an important component of the chemicals used to treat wood.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/33#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Arsenic is used in bronzing, pyrotechny, and for hardening and improving the sphericity of shot.",
-      "evidence": "Arsenic is used in bronzing, pyrotechny, and for hardening and improving the sphericity of shot.",
+      "retrievedValue": "Arsenic continues to be an important component of the chemicals used to treat wood.",
+      "evidence": "Arsenic continues to be an important component of the chemicals used to treat wood.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

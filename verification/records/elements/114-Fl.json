@@ -16,7 +16,7 @@
       "retrievedValue": 114,
       "evidence": "RecordNumber 114",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Fl",
       "evidence": "Fl",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Flerovium",
       "evidence": "Flerovium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 7,
       "evidence": "7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 14,
       "evidence": "14",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -128,15 +128,15 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Rn] 5f14 6d10 7s2 7p2",
-      "evidence": "[Rn] 7s27p2 5f14 6d10(predicted)",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p2",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "predicted: marked by the source"
+      "notes": "predicted: calculated for Z >= 104"
     },
     {
       "id": "Fl.state",
@@ -152,7 +152,7 @@
       "retrievedValue": "Expected to be a Solid",
       "evidence": "Expected to be a Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -173,7 +173,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -182,26 +182,54 @@
       "notes": "predicted: never made in visible amounts (Z >= 100)"
     },
     {
+      "id": "Fl.meltingPoint",
+      "subject": {
+        "entity": "element:Fl",
+        "field": "/meltingPoint"
+      },
+      "method": "extract",
+      "claimedValue": {
+        "min": -39.15,
+        "max": 60.85
+      },
+      "unit": "°C",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=Melting-Point",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": {
+        "min": -39.15,
+        "max": 60.85
+      },
+      "evidence": "284 ± 50 K, predicted",
+      "result": "pass",
+      "checkedAt": "2026-12-29T08:29:35Z",
+      "consistency": {
+        "runs": 1,
+        "agreeing": 1
+      },
+      "verifier": "pipeline/elements.py",
+      "notes": "predicted or extrapolated; stated as a range by the source"
+    },
+    {
       "id": "Fl.longestLivedIsotopeMassNumber",
       "subject": {
         "entity": "element:Fl",
         "field": "/longestLivedIsotopeMassNumber"
       },
       "method": "extract",
-      "claimedValue": 290,
+      "claimedValue": 291,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 290,
-      "evidence": "290Fl",
+      "retrievedValue": 291,
+      "evidence": "291Fl",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "longest measured half-life among 7 ground-state isotopes"
+      "notes": "longest measured half-life among 8 ground-state isotopes; near tie with Fl-289 (2.4 s), whose uncertainty overlaps"
     },
     {
       "id": "Fl.isotopes.0.massNumber",
@@ -210,14 +238,14 @@
         "field": "/isotopes/0/massNumber"
       },
       "method": "extract",
-      "claimedValue": 290,
+      "claimedValue": 291,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 290,
-      "evidence": "290Fl",
+      "retrievedValue": 291,
+      "evidence": "291Fl",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -231,14 +259,14 @@
         "field": "/isotopes/0/halfLife"
       },
       "method": "extract",
-      "claimedValue": 80.0,
+      "claimedValue": 4.8,
       "unit": "s",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 80.0,
-      "evidence": "80 s ± 60",
+      "retrievedValue": 4.8,
+      "evidence": "4.8 s (2.6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -257,7 +285,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 114,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -277,7 +305,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 114,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -292,12 +320,12 @@
         "field": "/atom/neutrons"
       },
       "method": "derive",
-      "claimedValue": 176,
+      "claimedValue": 177,
       "unit": null,
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
-      "retrievedValue": 176,
+      "retrievedValue": 177,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -333,7 +361,7 @@
         4
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -370,42 +398,20 @@
         "field": "/discovery/story/1"
       },
       "method": "agent",
-      "claimedValue": "Flerovium is named after the Russian physicist Georgy Flyorov.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The element is named after Russian physicist Georgy Flyorov",
-      "evidence": "The element is named after Russian physicist Georgy Flyorov",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Fl.discovery.story.2",
-      "subject": {
-        "entity": "element:Fl",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
       "claimedValue": "The name flerovium was adopted by IUPAC in 2012.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The name Flerovium was adopted by IUPAC on May 31, 2012.",
-      "evidence": "The name Flerovium was adopted by IUPAC on May 31, 2012.",
+      "retrievedValue": "But in 2012, the International Union of Pure and Applied Chemistry (IUPAC) accepted the name flerovium",
+      "evidence": "But in 2012, the International Union of Pure and Applied Chemistry (IUPAC) accepted the name flerovium",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Fl.uses.0",
@@ -428,6 +434,28 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Fl.discovery.story.2",
+      "subject": {
+        "entity": "element:Fl",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "When it was newly discovered, flerovium was called ununquadium, based on the Latin roots for its atomic number.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/114#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "The newly discovered element was called ununquadium, based on the Latin roots for its atomic number.",
+      "evidence": "The newly discovered element was called ununquadium, based on the Latin roots for its atomic number.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

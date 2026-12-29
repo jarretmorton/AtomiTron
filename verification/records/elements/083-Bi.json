@@ -16,7 +16,7 @@
       "retrievedValue": 83,
       "evidence": "RecordNumber 83",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Bi",
       "evidence": "Bi",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Bismuth",
       "evidence": "Bismuth",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 6,
       "evidence": "6",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 15,
       "evidence": "15 - Pnictogen",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -130,7 +130,7 @@
       "retrievedValue": 208.9804,
       "evidence": "208.980 40(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -150,7 +150,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Atomic-Weight",
           "upstream": "Los Alamos National Laboratory",
-          "value": "209.0"
+          "value": "208.98041"
         }
       ]
     },
@@ -166,9 +166,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Xe] 4f14 5d10 6s2 6p3",
-      "evidence": "[Xe]6s24f145d106p3",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p3",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +197,7 @@
       "retrievedValue": 2.02,
       "evidence": "2.02 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -219,7 +219,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -240,7 +240,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -262,7 +262,7 @@
       "retrievedValue": 271.4,
       "evidence": "544.55 K (271.40°C or 520.52°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -275,7 +275,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Melting-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "271.5°C"
+          "value": "544.7 K (271.55 °C, 520.79 °F)"
         }
       ]
     },
@@ -293,7 +293,7 @@
       "retrievedValue": 1564.0,
       "evidence": "1837 K (1564°C or 2847°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -306,7 +306,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "1564°C"
+          "value": "1837 K (1563.85 °C, 2846.93 °F)"
         }
       ]
     },
@@ -324,7 +324,7 @@
       "retrievedValue": 9.807,
       "evidence": "9.807 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -346,7 +346,7 @@
       "retrievedValue": 209,
       "evidence": "209Bi",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -367,7 +367,7 @@
       "retrievedValue": 208.9804,
       "evidence": "208.980 40(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -395,7 +395,7 @@
       "retrievedValue": 1.0,
       "evidence": "1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -422,9 +422,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
       "retrievedValue": 20.1,
-      "evidence": "20.1 Ey ± 0.8",
+      "evidence": "20.1 Ey (0.8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -443,7 +443,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 83,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -463,7 +463,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 83,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -483,7 +483,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 126,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -517,7 +517,7 @@
         5
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -544,7 +544,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.07%3A_Electron_Configurations_and_the_Periodic_Table",
       "retrievedValue": 5,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -565,50 +565,6 @@
       "upstream": "IUPAC CIAAW",
       "retrievedValue": "The name derives from the German weisse masse for \"white mass\" from the colour of its oxides.",
       "evidence": "The name derives from the German weisse masse for \"white mass\" from the colour of its oxides.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Bi.discovery.story.1",
-      "subject": {
-        "entity": "element:Bi",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
-      "claimedValue": "In early times, bismuth was confused with tin and lead.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "In early times bismuth was confused with tin and lead.",
-      "evidence": "In early times bismuth was confused with tin and lead.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Bi.discovery.story.2",
-      "subject": {
-        "entity": "element:Bi",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "In 1753, Claude Geoffroy the Younger showed that bismuth was distinct from lead.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Claude Geoffroy the Younger showed it to be distinct from lead in 1753.",
-      "evidence": "Claude Geoffroy the Younger showed it to be distinct from lead in 1753.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {
@@ -685,26 +641,70 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "Bi.discovery.story.1",
+      "subject": {
+        "entity": "element:Bi",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
+      "upstream": "IUPAC CIAAW",
+      "retrievedValue": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
+      "evidence": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Bi.discovery.story.2",
+      "subject": {
+        "entity": "element:Bi",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Miners used to call bismuth tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Miners used to call it tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
+      "evidence": "Miners used to call it tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "Bi.uses.3",
       "subject": {
         "entity": "element:Bi",
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Bismuth subnitrate and subcarbonate are used in medicine.",
+      "claimedValue": "Bismuth carbonate is used to treat diarrhea and gastric ulcers.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Bismuth subnitrate and subcarbonate are used in medicine.",
-      "evidence": "Bismuth subnitrate and subcarbonate are used in medicine.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Bismuth carbonate (Bi2(CO3)3) is used to treat diarrhea and gastric ulcers.",
+      "evidence": "Bismuth carbonate (Bi2(CO3)3) is used to treat diarrhea and gastric ulcers.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

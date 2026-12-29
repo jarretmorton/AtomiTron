@@ -76,13 +76,13 @@
       }
     },
     {
-      "value": "Zirconium oxide, also called zircon, is used as a gem material.",
+      "value": "Zirconium dioxide can withstand very high temperatures and is used to line the walls of high temperature furnaces.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
         "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -90,7 +90,7 @@
       }
     },
     {
-      "value": "Zirconium dioxide can withstand very high temperatures and is used to line the walls of high temperature furnaces.",
+      "value": "Zirconium is widely used in nuclear reactors.",
       "unit": null,
       "uncertain": false,
       "source": {
@@ -104,13 +104,13 @@
       }
     },
     {
-      "value": "Zirconium is widely used in nuclear reactors.",
+      "value": "Zirconium compounds are used in things such as ceramics, jet engines, lamp filaments and space shuttle parts.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Jefferson Lab"
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
       },
       "verification": {
         "status": "pass",
@@ -236,28 +236,6 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Zirconium oxide, also called zircon, is used as a gem material.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Zirconium oxide (zircon) has a high index of refraction and is used as a gem material.",
-      "evidence": "Zirconium oxide (zircon) has a high index of refraction and is used as a gem material.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Zr.uses.2",
-      "subject": {
-        "entity": "element:Zr",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "Zirconium dioxide can withstand very high temperatures and is used to line the walls of high temperature furnaces.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
@@ -274,10 +252,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Zr.uses.3",
+      "id": "Zr.uses.2",
       "subject": {
         "entity": "element:Zr",
-        "field": "/uses/3"
+        "field": "/uses/2"
       },
       "method": "agent",
       "claimedValue": "Zirconium is widely used in nuclear reactors.",
@@ -294,6 +272,28 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Zr.uses.3",
+      "subject": {
+        "entity": "element:Zr",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Zirconium compounds are used in things such as ceramics, jet engines, lamp filaments and space shuttle parts.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "zirconium compounds are also used in ceramics, jet engines, lamp filaments, and even space shuttle parts!",
+      "evidence": "zirconium compounds are also used in ceramics, jet engines, lamp filaments, and even space shuttle parts!",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

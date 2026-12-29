@@ -8,7 +8,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/13#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -90,12 +90,12 @@
       }
     },
     {
-      "value": "Aluminum alloys are important in the construction of modern aircraft and rockets.",
+      "value": "Many laptop computers, smartphones and smartwatches have aluminum exteriors.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/13#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -116,16 +116,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/13#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin word alumen, alum.",
-      "evidence": "From the Latin word alumen, alum.",
+      "retrievedValue": "The name aluminum comes from the Latin word alumen, which refers to alum, a type of aluminum sulfate.",
+      "evidence": "The name aluminum comes from the Latin word alumen, which refers to alum, a type of aluminum sulfate.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Al.discovery.story.1",
@@ -244,20 +244,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Aluminum alloys are important in the construction of modern aircraft and rockets.",
+      "claimedValue": "Many laptop computers, smartphones and smartwatches have aluminum exteriors.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/13#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "These alloys are of vital importance in the construction of modern aircraft and rockets.",
-      "evidence": "These alloys are of vital importance in the construction of modern aircraft and rockets.",
+      "retrievedValue": "Many laptop computers, smartphones, and smartwatches have aluminum exteriors",
+      "evidence": "Many laptop computers, smartphones, and smartwatches have aluminum exteriors",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

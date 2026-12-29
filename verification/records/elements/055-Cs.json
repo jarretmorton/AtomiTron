@@ -16,7 +16,7 @@
       "retrievedValue": 55,
       "evidence": "RecordNumber 55",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Cs",
       "evidence": "Cs",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Cesium",
       "evidence": "Cesium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -87,7 +87,7 @@
       "retrievedValue": 6,
       "evidence": "6",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -109,7 +109,7 @@
       "retrievedValue": 1,
       "evidence": "1 - Alkali Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -131,7 +131,7 @@
       "retrievedValue": 132.90545196,
       "evidence": "132.905 451 96(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -147,13 +147,9 @@
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Atomic-Weight",
           "upstream": "Jefferson Lab",
           "value": "132.90545196"
-        },
-        {
-          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Atomic-Weight",
-          "upstream": "Los Alamos National Laboratory",
-          "value": "132.9"
         }
-      ]
+      ],
+      "notes": "older values not matching CIAAW: Los Alamos National Laboratory 132.90546"
     },
     {
       "id": "Cs.electronConfiguration",
@@ -167,9 +163,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Xe] 6s1",
-      "evidence": "[Xe]6s1",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -198,7 +194,7 @@
       "retrievedValue": 0.79,
       "evidence": "0.79 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -220,7 +216,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -241,7 +237,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -263,7 +259,7 @@
       "retrievedValue": 28.44,
       "evidence": "301.59 K (28.44°C or 83.19°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -276,7 +272,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Melting-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "28.5°C"
+          "value": "301.7 K (28.55 °C, 83.39 °F)"
         }
       ]
     },
@@ -294,7 +290,7 @@
       "retrievedValue": 671.0,
       "evidence": "944 K (671°C or 1240°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -307,7 +303,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "671°C"
+          "value": "944 K (670.85 °C, 1239.53 °F)"
         }
       ]
     },
@@ -325,7 +321,7 @@
       "retrievedValue": 1.93,
       "evidence": "1.93 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -347,7 +343,7 @@
       "retrievedValue": 133,
       "evidence": "133Cs",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -368,7 +364,7 @@
       "retrievedValue": 132.90545196,
       "evidence": "132.905 451 96(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -396,7 +392,7 @@
       "retrievedValue": 1.0,
       "evidence": "1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -425,7 +421,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -444,7 +440,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 55,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -464,7 +460,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 55,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -484,7 +480,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 78,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -518,7 +514,7 @@
         1
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -545,7 +541,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.07%3A_Electron_Configurations_and_the_Periodic_Table",
       "retrievedValue": 1,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -554,54 +550,10 @@
       "notes": "valence-main-group from Cs.electronConfiguration, Cs.group"
     },
     {
-      "id": "Cs.discovery.year",
-      "subject": {
-        "entity": "element:Cs",
-        "field": "/discovery/year"
-      },
-      "method": "agent",
-      "claimedValue": 1860,
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Cesium was discovered spectroscopically in 1860 by Bunsen and Kirchhoff in mineral water from Durkheim.",
-      "evidence": "Cesium was discovered spectroscopically in 1860 by Bunsen and Kirchhoff in mineral water from Durkheim.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Cs.discovery.story.0",
       "subject": {
         "entity": "element:Cs",
         "field": "/discovery/story/0"
-      },
-      "method": "agent",
-      "claimedValue": "The name cesium comes from the Latin word caesius, which means sky blue.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin word caesius, sky blue.",
-      "evidence": "From the Latin word caesius, sky blue.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Cs.discovery.story.1",
-      "subject": {
-        "entity": "element:Cs",
-        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Cesium was discovered in 1860 by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff.",
@@ -620,10 +572,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Cs.discovery.story.2",
+      "id": "Cs.discovery.story.1",
       "subject": {
         "entity": "element:Cs",
-        "field": "/discovery/story/2"
+        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Cesium was first isolated in 1882 by the German chemist Carl Setterberg.",
@@ -674,16 +626,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It is also used in photoelectric cells",
-      "evidence": "It is also used in photoelectric cells",
+      "retrievedValue": "Cesium metal is used in photoelectric cells",
+      "evidence": "Cesium metal is used in photoelectric cells",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Cs.uses.2",
@@ -706,6 +658,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Cs.discovery.story.2",
+      "subject": {
+        "entity": "element:Cs",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Cesium was the first element to be discovered by spectroscopy.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Cesium was the first element to be discovered by spectroscopy.",
+      "evidence": "Cesium was the first element to be discovered by spectroscopy.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Cs.discovery.year",
+      "subject": {
+        "entity": "element:Cs",
+        "field": "/discovery/year"
+      },
+      "method": "agent",
+      "claimedValue": 1860,
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
+      "upstream": "IUPAC CIAAW",
+      "retrievedValue": "Caesium was discovered by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff in 1860.",
+      "evidence": "Caesium was discovered by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff in 1860.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

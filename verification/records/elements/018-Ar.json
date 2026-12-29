@@ -16,7 +16,7 @@
       "retrievedValue": 18,
       "evidence": "RecordNumber 18",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Ar",
       "evidence": "Ar",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Argon",
       "evidence": "Argon",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 3,
       "evidence": "3",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 18,
       "evidence": "18 - Noble Gas",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -136,7 +136,7 @@
       },
       "evidence": "[39.792, 39.963]",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -156,7 +156,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Atomic-Weight",
           "upstream": "Los Alamos National Laboratory",
-          "value": "39.95"
+          "value": "39.9481"
         }
       ],
       "notes": "an interval because it varies in nature"
@@ -173,9 +173,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Ne] 3s2 3p6",
-      "evidence": "[Ne]3s23p6",
+      "evidence": "1s2 2s2 2p6 3s2 3p6",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -204,7 +204,7 @@
       "retrievedValue": "Gas",
       "evidence": "Gas",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -225,7 +225,7 @@
       "retrievedValue": "Non-metal",
       "evidence": "Non-metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -247,7 +247,7 @@
       "retrievedValue": -189.35,
       "evidence": "83.80 K (-189.35°C or -308.83°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -260,7 +260,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Melting-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "-189.34°C"
+          "value": "83.81 K (-189.34 °C, -308.812 °F)"
         }
       ]
     },
@@ -278,7 +278,7 @@
       "retrievedValue": -185.85,
       "evidence": "87.30 K (-185.85°C or -302.53°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -291,7 +291,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "-185.85°C"
+          "value": "87.302 K (-185.848 °C, -302.5264 °F)"
         }
       ]
     },
@@ -309,7 +309,7 @@
       "retrievedValue": 0.0017837,
       "evidence": "0.0017837 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -331,7 +331,7 @@
       "retrievedValue": 36,
       "evidence": "36Ar",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -352,7 +352,7 @@
       "retrievedValue": 35.9675451,
       "evidence": "35.967 5451(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -386,7 +386,7 @@
       },
       "evidence": "[0.0000, 0.0207]",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -402,27 +402,6 @@
       "notes": "fraction of atoms in nature"
     },
     {
-      "id": "Ar.isotopes.0.halfLife",
-      "subject": {
-        "entity": "element:Ar",
-        "field": "/isotopes/0/halfLife"
-      },
-      "method": "extract",
-      "claimedValue": "Stable",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Atomic-Mass-Half-Life-and-Decay",
-      "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": "Stable",
-      "evidence": "Stable",
-      "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
-      "consistency": {
-        "runs": 1,
-        "agreeing": 1
-      },
-      "verifier": "pipeline/elements.py"
-    },
-    {
       "id": "Ar.isotopes.1.massNumber",
       "subject": {
         "entity": "element:Ar",
@@ -436,7 +415,7 @@
       "retrievedValue": 38,
       "evidence": "38Ar",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -457,7 +436,7 @@
       "retrievedValue": 37.962732,
       "evidence": "37.962 732(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -491,7 +470,7 @@
       },
       "evidence": "[0.000, 0.043]",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -520,7 +499,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -541,7 +520,7 @@
       "retrievedValue": 40,
       "evidence": "40Ar",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -562,7 +541,7 @@
       "retrievedValue": 39.96238312,
       "evidence": "39.962 383 12(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -596,7 +575,7 @@
       },
       "evidence": "[0.936, 1.000]",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -625,7 +604,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -644,7 +623,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 18,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -664,7 +643,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 18,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -684,7 +663,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 22,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -712,7 +691,7 @@
         8
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -739,7 +718,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.07%3A_Electron_Configurations_and_the_Periodic_Table",
       "retrievedValue": 8,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -814,28 +793,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Ar.discovery.story.2",
-      "subject": {
-        "entity": "element:Ar",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "In 1785, Cavendish suspected that argon was present in air.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Its presence in air was suspected by Cavendish in 1785",
-      "evidence": "Its presence in air was suspected by Cavendish in 1785",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Ar.uses.0",
       "subject": {
         "entity": "element:Ar",
@@ -864,20 +821,20 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Argon is used as an inert gas shield for arc welding and cutting.",
+      "claimedValue": "Welders use argon to protect their weld area.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Argon is also used as an inert gas shield for arc welding and cutting",
-      "evidence": "Argon is also used as an inert gas shield for arc welding and cutting",
+      "retrievedValue": "Welders also use argon to protect their weld area",
+      "evidence": "Welders also use argon to protect their weld area",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Ar.uses.2",
@@ -886,20 +843,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Argon is used as a protective atmosphere for growing silicon and germanium crystals.",
+      "claimedValue": "Healthcare professionals use argon lasers to treat retina issues in eyes.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "and as a protective atmosphere for growing silicon and germanium crystals.",
-      "evidence": "and as a protective atmosphere for growing silicon and germanium crystals.",
+      "retrievedValue": "healthcare professionals use argon lasers to treat retina issues in eyes.",
+      "evidence": "healthcare professionals use argon lasers to treat retina issues in eyes.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Ar.uses.3",
@@ -908,20 +865,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Argon is used to fill tubes such as photo tubes and glow tubes.",
+      "claimedValue": "Argon is used to form inert atmospheres for processes including growing semiconductor crystals.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "and in filling photo tubes, glow tubes, etc.",
-      "evidence": "and in filling photo tubes, glow tubes, etc.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Argon is also used to form inert atmospheres for arc welding, growing semiconductor crystals and processes that require shielding from other atmospheric gases.",
+      "evidence": "Argon is also used to form inert atmospheres for arc welding, growing semiconductor crystals and processes that require shielding from other atmospheric gases.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

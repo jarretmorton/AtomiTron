@@ -17,12 +17,12 @@
         }
       },
       {
-        "value": "Americium was named after the continent of North America.",
+        "value": "Americium was named by analogy with its twin element, europium, and because it was first produced in the United States.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -31,12 +31,12 @@
         }
       },
       {
-        "value": "Glenn Seaborg announced the discovery of americium and curium on a U.S. children's radio show called The Quiz Kids.",
+        "value": "The discovery of americium was kept secret and was not released to the public until November 1945.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -90,12 +90,12 @@
       }
     },
     {
-      "value": "Americium has been used to measure the thickness of glass to help make flat glass.",
+      "value": "As a portable source of gamma rays, americium has medical and industrial uses, such as spectroscopy, radiography and the creation of flat glass.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -150,50 +150,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Am.discovery.story.1",
-      "subject": {
-        "entity": "element:Am",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
-      "claimedValue": "Americium was named after the continent of North America.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "was named after the continent of North America by analogy to its lighter lanthanide homologue, europium",
-      "evidence": "was named after the continent of North America by analogy to its lighter lanthanide homologue, europium",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Am.discovery.story.2",
-      "subject": {
-        "entity": "element:Am",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Glenn Seaborg announced the discovery of americium and curium on a U.S. children's radio show called The Quiz Kids.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Seaborg announced the discovery of elements 95, americium 96, and curium on the U.S. children's radio show",
-      "evidence": "Seaborg announced the discovery of elements 95, americium 96, and curium on the U.S. children's radio show",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Am.uses.0",
       "subject": {
         "entity": "element:Am",
@@ -238,26 +194,70 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "Am.discovery.story.1",
+      "subject": {
+        "entity": "element:Am",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "Americium was named by analogy with its twin element, europium, and because it was first produced in the United States.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Matching its twin, it was named americium by analogy and because it was first produced in the United States.",
+      "evidence": "Matching its twin, it was named americium by analogy and because it was first produced in the United States.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Am.discovery.story.2",
+      "subject": {
+        "entity": "element:Am",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "The discovery of americium was kept secret and was not released to the public until November 1945.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Its discovery was kept secret and wasn't released to the public until November 1945.",
+      "evidence": "Its discovery was kept secret and wasn't released to the public until November 1945.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "Am.uses.2",
       "subject": {
         "entity": "element:Am",
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Americium has been used to measure the thickness of glass to help make flat glass.",
+      "claimedValue": "As a portable source of gamma rays, americium has medical and industrial uses, such as spectroscopy, radiography and the creation of flat glass.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "americium has been employed to gauge glass thickness to help create flat glass.",
-      "evidence": "americium has been employed to gauge glass thickness to help create flat glass.",
+      "retrievedValue": "a portable source of gamma rays for medical and industrial uses, such as spectroscopy, radiography, and the creation of flat glass",
+      "evidence": "a portable source of gamma rays for medical and industrial uses, such as spectroscopy, radiography, and the creation of flat glass",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

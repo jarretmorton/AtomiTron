@@ -29,20 +29,6 @@
           "status": "pass",
           "recordId": "Ar.discovery.story.1"
         }
-      },
-      {
-        "value": "In 1785, Cavendish suspected that argon was present in air.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Ar.discovery.story.2"
-        }
       }
     ],
     "year": {
@@ -76,12 +62,12 @@
       }
     },
     {
-      "value": "Argon is used as an inert gas shield for arc welding and cutting.",
+      "value": "Welders use argon to protect their weld area.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -90,12 +76,12 @@
       }
     },
     {
-      "value": "Argon is used as a protective atmosphere for growing silicon and germanium crystals.",
+      "value": "Healthcare professionals use argon lasers to treat retina issues in eyes.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -104,13 +90,13 @@
       }
     },
     {
-      "value": "Argon is used to fill tubes such as photo tubes and glow tubes.",
+      "value": "Argon is used to form inert atmospheres for processes including growing semiconductor crystals.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -186,28 +172,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Ar.discovery.story.2",
-      "subject": {
-        "entity": "element:Ar",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "In 1785, Cavendish suspected that argon was present in air.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Its presence in air was suspected by Cavendish in 1785",
-      "evidence": "Its presence in air was suspected by Cavendish in 1785",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Ar.uses.0",
       "subject": {
         "entity": "element:Ar",
@@ -236,20 +200,20 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Argon is used as an inert gas shield for arc welding and cutting.",
+      "claimedValue": "Welders use argon to protect their weld area.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Argon is also used as an inert gas shield for arc welding and cutting",
-      "evidence": "Argon is also used as an inert gas shield for arc welding and cutting",
+      "retrievedValue": "Welders also use argon to protect their weld area",
+      "evidence": "Welders also use argon to protect their weld area",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Ar.uses.2",
@@ -258,20 +222,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Argon is used as a protective atmosphere for growing silicon and germanium crystals.",
+      "claimedValue": "Healthcare professionals use argon lasers to treat retina issues in eyes.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "and as a protective atmosphere for growing silicon and germanium crystals.",
-      "evidence": "and as a protective atmosphere for growing silicon and germanium crystals.",
+      "retrievedValue": "healthcare professionals use argon lasers to treat retina issues in eyes.",
+      "evidence": "healthcare professionals use argon lasers to treat retina issues in eyes.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Ar.uses.3",
@@ -280,20 +244,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Argon is used to fill tubes such as photo tubes and glow tubes.",
+      "claimedValue": "Argon is used to form inert atmospheres for processes including growing semiconductor crystals.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "and in filling photo tubes, glow tubes, etc.",
-      "evidence": "and in filling photo tubes, glow tubes, etc.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Argon is also used to form inert atmospheres for arc welding, growing semiconductor crystals and processes that require shielding from other atmospheric gases.",
+      "evidence": "Argon is also used to form inert atmospheres for arc welding, growing semiconductor crystals and processes that require shielding from other atmospheric gases.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

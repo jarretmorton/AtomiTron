@@ -104,13 +104,13 @@
       }
     },
     {
-      "value": "Selenium is used in xerography for copying documents.",
+      "value": "Selenium is used in rectifiers, which are devices that convert alternating current electricity into direct current electricity.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/34#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -280,20 +280,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Selenium is used in xerography for copying documents.",
+      "claimedValue": "Selenium is used in rectifiers, which are devices that convert alternating current electricity into direct current electricity.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/34#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Selenium is used in Xerography for reproducing and copying documents, letters, etc.",
-      "evidence": "Selenium is used in Xerography for reproducing and copying documents, letters, etc.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "is used in some types of solid-state electronics as well as in rectifiers, devices which convert alternating current electricity into direct current electricity.",
+      "evidence": "is used in some types of solid-state electronics as well as in rectifiers, devices which convert alternating current electricity into direct current electricity.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

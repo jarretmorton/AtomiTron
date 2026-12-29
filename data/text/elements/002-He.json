@@ -8,7 +8,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -31,13 +31,13 @@
         }
       },
       {
-        "value": "Lockyer and Frankland suggested the name helium for the new element.",
+        "value": "Helium was discovered on the sun before it was found on the earth.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
+          "retrieved": "2026-12-29",
+          "via": "Jefferson Lab"
         },
         "verification": {
           "status": "pass",
@@ -76,13 +76,13 @@
       }
     },
     {
-      "value": "Liquid helium is used in magnetic resonance imaging, known as MRI, in medicine.",
+      "value": "Helium is combined with oxygen to make a nitrogen-free atmosphere for deep sea divers.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
         "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -90,7 +90,7 @@
       }
     },
     {
-      "value": "Helium is combined with oxygen to make a nitrogen-free atmosphere for deep sea divers.",
+      "value": "Liquid helium is used to study superconductivity and to make superconductive magnets.",
       "unit": null,
       "uncertain": false,
       "source": {
@@ -104,13 +104,13 @@
       }
     },
     {
-      "value": "Liquid helium is used to study superconductivity and to make superconductive magnets.",
+      "value": "Magnetic resonance imaging (MRI) machines, used in medicine, cannot work without helium.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Jefferson Lab"
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
       },
       "verification": {
         "status": "pass",
@@ -152,16 +152,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek word helios, the sun.",
-      "evidence": "From the Greek word helios, the sun.",
+      "retrievedValue": "Lockyer named the element helium after the Greek word for the sun, helios.",
+      "evidence": "Lockyer named the element helium after the Greek word for the sun, helios.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "He.discovery.story.1",
@@ -176,28 +176,6 @@
       "upstream": "Jefferson Lab",
       "retrievedValue": "Pierre-Jules-César Janssen, a French astronomer, noticed a yellow line in the sun's spectrum while studying a total solar eclipse in 1868.",
       "evidence": "Pierre-Jules-César Janssen, a French astronomer, noticed a yellow line in the sun's spectrum while studying a total solar eclipse in 1868.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "He.discovery.story.2",
-      "subject": {
-        "entity": "element:He",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Lockyer and Frankland suggested the name helium for the new element.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Lockyer and Frankland suggested the name helium for the new element.",
-      "evidence": "Lockyer and Frankland suggested the name helium for the new element.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {
@@ -236,28 +214,6 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Liquid helium is used in magnetic resonance imaging, known as MRI, in medicine.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Liquid helium's use in magnetic resonance imaging (MRI) continues to increase as the medical profession accepts and develops new uses for the equipment.",
-      "evidence": "Liquid helium's use in magnetic resonance imaging (MRI) continues to increase as the medical profession accepts and develops new uses for the equipment.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "He.uses.2",
-      "subject": {
-        "entity": "element:He",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "Helium is combined with oxygen to make a nitrogen-free atmosphere for deep sea divers.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
@@ -274,10 +230,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "He.uses.3",
+      "id": "He.uses.2",
       "subject": {
         "entity": "element:He",
-        "field": "/uses/3"
+        "field": "/uses/2"
       },
       "method": "agent",
       "claimedValue": "Liquid helium is used to study superconductivity and to make superconductive magnets.",
@@ -294,6 +250,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "He.discovery.story.2",
+      "subject": {
+        "entity": "element:He",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Helium was discovered on the sun before it was found on the earth.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "was discovered on the sun before it was found on the earth.",
+      "evidence": "was discovered on the sun before it was found on the earth.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "He.uses.3",
+      "subject": {
+        "entity": "element:He",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Magnetic resonance imaging (MRI) machines, used in medicine, cannot work without helium.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Magnetic resonance imaging (MRI) machines can't work without helium and allow millions of patients each year to avoid unnecessary surgery.",
+      "evidence": "Magnetic resonance imaging (MRI) machines can't work without helium and allow millions of patients each year to avoid unnecessary surgery.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

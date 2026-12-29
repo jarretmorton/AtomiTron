@@ -3,13 +3,13 @@
   "discovery": {
     "story": [
       {
-        "value": "The name bromine comes from the Greek word bromos, meaning stench.",
+        "value": "The German chemist Carl Löwig first prepared bromine in 1825.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=History",
           "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
+          "via": "IUPAC CIAAW"
         },
         "verification": {
           "status": "pass",
@@ -17,7 +17,7 @@
         }
       },
       {
-        "value": "The German chemist Carl Löwig first prepared bromine in 1825.",
+        "value": "The French chemist Antoine-Jérôme Balard first publicly announced bromine in 1826, so the discovery is credited to him.",
         "unit": null,
         "uncertain": false,
         "source": {
@@ -31,13 +31,13 @@
         }
       },
       {
-        "value": "The French chemist Antoine-Jérôme Balard first publicly announced bromine in 1826, so the discovery is credited to him.",
+        "value": "Carl Löwig found bromine in a sample of mineral spring water from his hometown of Bad Kreuznach, Germany.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=History",
-          "retrieved": "2026-11-14",
-          "via": "IUPAC CIAAW"
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
         },
         "verification": {
           "status": "pass",
@@ -90,12 +90,12 @@
       }
     },
     {
-      "value": "Bromine is used to make products including dyes, medicines and sanitizers.",
+      "value": "Bromine is used today in products including dyes and sanitizers.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -110,28 +110,6 @@
       "subject": {
         "entity": "element:Br",
         "field": "/discovery/story/0"
-      },
-      "method": "agent",
-      "claimedValue": "The name bromine comes from the Greek word bromos, meaning stench.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek word bromos, stench.",
-      "evidence": "From the Greek word bromos, stench.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Br.discovery.story.1",
-      "subject": {
-        "entity": "element:Br",
-        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "The German chemist Carl Löwig first prepared bromine in 1825.",
@@ -150,10 +128,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Br.discovery.story.2",
+      "id": "Br.discovery.story.1",
       "subject": {
         "entity": "element:Br",
-        "field": "/discovery/story/2"
+        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "The French chemist Antoine-Jérôme Balard first publicly announced bromine in 1826, so the discovery is credited to him.",
@@ -238,26 +216,48 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "Br.discovery.story.2",
+      "subject": {
+        "entity": "element:Br",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Carl Löwig found bromine in a sample of mineral spring water from his hometown of Bad Kreuznach, Germany.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Löwig found the element in a sample of mineral spring water from his hometown of Bad Kreuznach, Germany.",
+      "evidence": "Löwig found the element in a sample of mineral spring water from his hometown of Bad Kreuznach, Germany.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "Br.uses.3",
       "subject": {
         "entity": "element:Br",
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Bromine is used to make products including dyes, medicines and sanitizers.",
+      "claimedValue": "Bromine is used today in products including dyes and sanitizers.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Bromine is used in making fumigants, flameproofing agents, water purification compounds, dyes, medicines, sanitizers",
-      "evidence": "Bromine is used in making fumigants, flameproofing agents, water purification compounds, dyes, medicines, sanitizers",
+      "retrievedValue": "Bromine is also used today in water purification compounds, dyes, sanitizers, and photographic film",
+      "evidence": "Bromine is also used today in water purification compounds, dyes, sanitizers, and photographic film",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

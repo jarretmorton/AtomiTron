@@ -17,13 +17,13 @@
         }
       },
       {
-        "value": "In early times, bismuth was confused with tin and lead.",
+        "value": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
+          "retrieved": "2026-12-29",
+          "via": "IUPAC CIAAW"
         },
         "verification": {
           "status": "pass",
@@ -31,12 +31,12 @@
         }
       },
       {
-        "value": "In 1753, Claude Geoffroy the Younger showed that bismuth was distinct from lead.",
+        "value": "Miners used to call bismuth tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -90,13 +90,13 @@
       }
     },
     {
-      "value": "Bismuth subnitrate and subcarbonate are used in medicine.",
+      "value": "Bismuth carbonate is used to treat diarrhea and gastric ulcers.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -118,50 +118,6 @@
       "upstream": "IUPAC CIAAW",
       "retrievedValue": "The name derives from the German weisse masse for \"white mass\" from the colour of its oxides.",
       "evidence": "The name derives from the German weisse masse for \"white mass\" from the colour of its oxides.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Bi.discovery.story.1",
-      "subject": {
-        "entity": "element:Bi",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
-      "claimedValue": "In early times, bismuth was confused with tin and lead.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "In early times bismuth was confused with tin and lead.",
-      "evidence": "In early times bismuth was confused with tin and lead.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Bi.discovery.story.2",
-      "subject": {
-        "entity": "element:Bi",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "In 1753, Claude Geoffroy the Younger showed that bismuth was distinct from lead.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Claude Geoffroy the Younger showed it to be distinct from lead in 1753.",
-      "evidence": "Claude Geoffroy the Younger showed it to be distinct from lead in 1753.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {
@@ -238,26 +194,70 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "Bi.discovery.story.1",
+      "subject": {
+        "entity": "element:Bi",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
+      "upstream": "IUPAC CIAAW",
+      "retrievedValue": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
+      "evidence": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Bi.discovery.story.2",
+      "subject": {
+        "entity": "element:Bi",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Miners used to call bismuth tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Miners used to call it tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
+      "evidence": "Miners used to call it tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "Bi.uses.3",
       "subject": {
         "entity": "element:Bi",
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Bismuth subnitrate and subcarbonate are used in medicine.",
+      "claimedValue": "Bismuth carbonate is used to treat diarrhea and gastric ulcers.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Bismuth subnitrate and subcarbonate are used in medicine.",
-      "evidence": "Bismuth subnitrate and subcarbonate are used in medicine.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Bismuth carbonate (Bi2(CO3)3) is used to treat diarrhea and gastric ulcers.",
+      "evidence": "Bismuth carbonate (Bi2(CO3)3) is used to treat diarrhea and gastric ulcers.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

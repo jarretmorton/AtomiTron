@@ -6,6 +6,7 @@ prompts as the Claude Code subagent prototype (pipeline/prompts/), and the
 same code checks around them (pipeline/text_facts.py).
 
     python -m pipeline.agents_api draft    RUN_DIR SYMBOL...  # -> drafts.json
+    python -m pipeline.agents_api refill   RUN_DIR RECHECK_RUN  # drafts only for what a re-check removed
     python -m pipeline.agents_api verify   RUN_DIR            # claims.json -> verdicts-1..3.json
     python -m pipeline.agents_api reverify RUN_DIR FROM_RUN   # re-check FROM_RUN's statements
 
@@ -23,6 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .text_facts import gaps, published_statements
 from .text_sources import OUT as SOURCES_DIR
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -309,7 +311,9 @@ def verify(run: Path) -> None:
     stop_if_stopped(caller)
 
 
-def draft(run: Path, symbols: list[str]) -> None:
+def draft(run: Path, symbols: list[str], room: dict[str, dict] | None = None) -> None:
+    """With `room` (text_facts.gaps), each element gets only as many new
+    statements as it lost, and the drafter sees what is staying."""
     started = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     src = sources_by_id()
     template = (PROMPTS / "draft_element_text.md").read_text("utf-8")
@@ -321,6 +325,10 @@ def draft(run: Path, symbols: list[str]) -> None:
                         output="your response") + "\n\n" + DELIVERY
         user = "SOURCES:\n" + json.dumps([{k: p[k] for k in ("id", "element", "elementName", "heading", "contributor", "text")}
                                            for p in passages], ensure_ascii=False)
+        if room:
+            system += "\n\n" + (PROMPTS / "refill_element_text.md").read_text("utf-8")
+            user += ("\n\nROOM:\n" + json.dumps(room[sym]) + "\n\nPUBLISHED:\n"
+                     + json.dumps(published_statements(sym), ensure_ascii=False))
         return caller.json_call(system, user, DRAFT_SCHEMA, f"draft-{sym}")
 
     drafts = {}
@@ -359,6 +367,9 @@ if __name__ == "__main__":
         from .text_sources import resolve_symbols
 
         draft(run_dir, resolve_symbols(sys.argv[3:]))
+    elif cmd == "refill":
+        room = gaps(Path(sys.argv[3]).resolve())
+        draft(run_dir, sorted(room), room)
     elif cmd == "reverify":
         reverify(run_dir, Path(sys.argv[3]).resolve())
     else:

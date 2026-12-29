@@ -1,14 +1,52 @@
 # AtomiTron status
 
-*Updated 2026-11-15. Phases 1 and 2 are complete and live: all 118 elements
-with verified facts, 3D atoms, and history and uses checked through the
-Claude API. Checkpoint 1 is done and its fixes are live. Phase 3
-(reactions) has started: the plan is decided, and the schema and build
-checks are drafted for review.*
+*Updated 2026-12-29. Phases 1 to 3 are built, merged and live: all 118
+elements, and Combine mode with 57 compounds and 49 reactions. Phase 4
+(journal and challenges) hasn't started. The element data was refreshed from
+PubChem on 2026-12-29 (see below).*
+
+## Element data refreshed (2026-12-29)
+
+PubChem updated its element pages after our November run: a new Los Alamos
+table and the 2026 NUBASE half-life table. All 118 elements were re-verified
+against them. Every changed value is listed in
+[the change report](../verification/reports/elements-2026-12-29-changes.md).
+
+- **Arsenic** no longer shows a melting point. Both contributors now put it
+  (817 °C) above the boiling point (614 °C), so the consistency check drops
+  both.
+- **Lawrencium** has its configuration and shells, marked as predicted: Los
+  Alamos now agrees with LibreTexts. It needs rethinking as a "Nobody knows
+  yet" topic.
+- **Phosphorus** stays without melting and boiling points. Los Alamos no
+  longer labels them "white phosphorus" but gives the same numbers, so they
+  are held back by name (`LOST_LABEL` in `pipeline/elements.py`).
+- **Contradicting predictions:** a predicted state is left out when the
+  predicted temperatures rule it out (oganesson, copernicium).
+- **Los Alamos densities aren't used.** Several gases are 1,000 times too
+  high (nitrogen 1.2506 "g/cm³").
+- **History and uses re-checked (2026-12-29):** 167 of the 758 statements
+  cited Los Alamos passages that had been reworded. Three independent Claude
+  API verifiers checked each one against the new text: 44 stayed and 123 were
+  removed (68 uses, 50 history, 5 discovery years), leaving 635. It cost
+  about $4.29. Reasons are in
+  [the re-check report](../verification/agent-runs/2026-12-29-api-recheck-52483612226/report.md).
+- **Replacements written (2026-12-29):** Jarret chose to refill the gaps before
+  merging. A second run (about $5.61) drafted new statements from the new
+  passages: 114 passed 3 of 3, and a review dropped 12 of those for
+  contradicting another page, doubtful wording or making no sense alone.
+  102 were added, so there are 737 statements. Oganesson has no history.
+  Silver and tin have no "Ancient" year, because no passage uses that word.
+  See [the report](../verification/agent-runs/2026-12-29-api-refill-52487799655/report.md).
+  To repeat after another re-check: the `refill-removed` task, then
+  `text_facts drop-reviewed` for anything a review turns down.
+- `python -m pipeline.elements --only 33 --recheck density` updates single
+  fields. After any change to element temperatures, run
+  `python -m pipeline.compounds --states`.
 
 ## Phase 3: reactions (started 2026-11-15)
 
-On branch `claude/phase-3-reactions`. The plan and its decisions are in
+Merged and live since 2026-11-16 (PRs #22, #23 and #25). The plan and its decisions are in
 [phase-3-plan.md](phase-3-plan.md).
 
 - **Decided:** the starter list of 50 (thermite out), hazardous classics in
@@ -18,10 +56,10 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
   energy shown with a "single measurement" label.
 - **Coverage check:** 33 of 35 compounds have a reviewed formation enthalpy
   in the NIST WebBook. Calcium carbonate and zinc sulfide have none.
-- **Schema (drafted, for review):** `compound.schema.json` and
+- **Schema:** `compound.schema.json` and
   `reaction.schema.json`, a `qualifier` field on facts, three new
   derivation rules, and `schemaVersion` 4.
-- **Build checks (drafted):** every equation must balance and use the
+- **Build checks:** every equation must balance and use the
   smallest whole-number coefficients, and a reaction's enthalpy must be
   computed from exactly its own species and coefficients.
 - **Methodology:** section 14 is a draft for review.
@@ -106,8 +144,7 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
     electronegativity tug-of-war. The preview page is removed.
   - `python -m pipeline.models` fetches the models and drawings (it needs
     Pillow, to crop the drawings).
-- **Arsenic's melting point** still needs its fix, to be confirmed when the
-  qualifier rule is built into the element pipeline.
+- **Arsenic's melting point** was removed on 2026-12-29 (see above).
 
 ## Combining from the table (2026-12-29)
 
@@ -450,6 +487,7 @@ boiling points, and astatine's density.
 817 °C from Jefferson Lab alone. But arsenic doesn't melt at normal pressure:
 it turns straight to gas at about 614 °C, and 817 °C is its melting point
 under high pressure. Decided 2026-11-11: leave it, and handle it with #5.
+**Fixed 2026-12-29:** the value is no longer shown.
 
 **Lawrencium** ships with everything except its disputed configuration. Its
 atom shows the nucleus and a note instead of shells.
@@ -512,7 +550,11 @@ Still open from requirements section 9:
      uses text verified through the Claude API.
 3. ~~Checkpoint 1.~~ Done 2026-11-15: see the section above. Its four
    fixes are built.
-4. ~~Combine Table and Combine into one page.~~ Built 2026-12-29: see
+4. ~~Re-check the 167 history and uses statements.~~ Done 2026-12-29 (see the
+   top of this file).
+5. **Phase 4:** the discovery journal, badges, challenges, export and import.
+   Checkpoint 2 follows it.
+6. ~~Combine Table and Combine into one page.~~ Built 2026-12-29: see
    "Combining from the table" above.
 
 ## Picking it back up

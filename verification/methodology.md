@@ -51,10 +51,12 @@ as "PubChem, from Jefferson Lab":
 **LibreTexts Chemistry reference table A1**
 ([Atomic Electron Configurations](https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Atomic_and_Molecular_Properties/A1%3A_Atomic_Electron_Configurations))
 is a second, independent contributor for electron configurations:
-- It agrees with Los Alamos on all 102 elements both cover, except
-  lawrencium, a real scientific dispute (section 5).
-- It is the only source for nitrogen, because PubChem's nitrogen page has no
-  electron configuration.
+- It agrees with Los Alamos on every element both cover *(retrieved
+  2026-12-29)*. Until December 2026 they disagreed on lawrencium, and
+  PubChem's nitrogen page had no configuration.
+- Los Alamos writes every subshell out. The app shortens the inner ones to
+  the noble-gas core (`[Ar] 3d10 4s2 4p3`), shows the source's own spelling
+  beside it, and the build checks the two mean the same.
 
 **Not used: PubChem's periodic-table summary**
 (`/rest/pug/periodictable/JSON`). It disagrees with PubChem's own element
@@ -236,9 +238,9 @@ everything that isn't disputed. Its atom shows the nucleus and the electron
 count, but not how the electrons are arranged in shells, and there's no
 valence count.
 
-This applies only to lawrencium. PubChem gives [Rn] 5f14 6d1 7s2, while
-LibreTexts gives "probably" [Rn] 5f14 7s2 7p1. This is a real open question,
-and a candidate for the app's "Nobody knows yet" markers.
+This applied only to lawrencium, until Los Alamos changed its value in
+December 2026 to match LibreTexts ([Rn] 5f14 7s2 7p1). LibreTexts still says
+"probably", so the app shows it as predicted.
 
 ## 6. Consistency checks
 
@@ -256,6 +258,9 @@ failure stops the fact from shipping.
   - Gas means the boiling point is below 25 °C.
 
   Krypton's sign-flipped boiling point fails this check.
+- A predicted state is left out when the predicted melting or boiling range
+  rules it out *(added 2026-12-29, for review)*. Oganesson is "Expected to be
+  a Gas" from one contributor, but predicted to boil above 160 °C by another.
 - Where a contributor states a temperature in more than one unit (Jefferson
   Lab gives K, °C and °F), the figures agree with each other after exact
   conversion, to within that contributor's rounding.
@@ -332,7 +337,9 @@ to boil. So two rules apply whatever the source says:
 
 - An uncertain value is **never shown as a single number** (spec 3.6).
   - When the source states a ± or a range, it's stored as a range. Oganesson's
-    extrapolated boiling point of 80 ± 30 °C becomes 50 to 110 °C.
+    predicted boiling point of 450 ± 10 K becomes 166.85 to 186.85 °C. A
+    prediction given only in kelvin is converted exactly, and the page shows
+    the source's own figure beside it.
   - A predicted *number* with no stated uncertainty is left out. We won't
     invent a range.
 - Predicted non-numbers, such as a predicted configuration or "Expected to be

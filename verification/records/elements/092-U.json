@@ -16,7 +16,7 @@
       "retrievedValue": 92,
       "evidence": "RecordNumber 92",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "U",
       "evidence": "U",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Uranium",
       "evidence": "Uranium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 7,
       "evidence": "7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 238.02891,
       "evidence": "238.028 91(3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -128,7 +128,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Atomic-Weight",
           "upstream": "Los Alamos National Laboratory",
-          "value": "238"
+          "value": "238.02892"
         }
       ]
     },
@@ -144,9 +144,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Rn] 5f3 6d1 7s2",
-      "evidence": "[Rn]7s25f36d1",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f3 6d1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -175,7 +175,7 @@
       "retrievedValue": 1.38,
       "evidence": "1.38 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +197,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -218,7 +218,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -240,7 +240,7 @@
       "retrievedValue": 4131.0,
       "evidence": "4404 K (4131°C or 7468°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -253,7 +253,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "4131°C"
+          "value": "4404 K (4130.85 °C, 7467.53 °F)"
         }
       ]
     },
@@ -271,7 +271,7 @@
       "retrievedValue": 18.95,
       "evidence": "18.95 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -293,7 +293,7 @@
       "retrievedValue": 234,
       "evidence": "234U",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -314,7 +314,7 @@
       "retrievedValue": 234.04095,
       "evidence": "234.040 950(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -342,7 +342,7 @@
       "retrievedValue": 5.4e-05,
       "evidence": "0.000 054(5)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -364,14 +364,14 @@
         "field": "/isotopes/0/halfLife"
       },
       "method": "extract",
-      "claimedValue": 245.5,
+      "claimedValue": 245.59,
       "unit": "ky",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 245.5,
-      "evidence": "245.5 ky ± 0.6",
+      "retrievedValue": 245.59,
+      "evidence": "245.59 ky (0.12)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -392,7 +392,7 @@
       "retrievedValue": 235,
       "evidence": "235U",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -413,7 +413,7 @@
       "retrievedValue": 235.043928,
       "evidence": "235.043 928(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -441,7 +441,7 @@
       "retrievedValue": 0.007204,
       "evidence": "0.007 204(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -468,9 +468,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
       "retrievedValue": 704.0,
-      "evidence": "704 My ± 1",
+      "evidence": "704 My (1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -491,7 +491,7 @@
       "retrievedValue": 238,
       "evidence": "238U",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -512,7 +512,7 @@
       "retrievedValue": 238.05079,
       "evidence": "238.050 79(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -540,7 +540,7 @@
       "retrievedValue": 0.992742,
       "evidence": "0.992 742(10)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -562,14 +562,14 @@
         "field": "/isotopes/2/halfLife"
       },
       "method": "extract",
-      "claimedValue": 4.463,
+      "claimedValue": 4.469,
       "unit": "Gy",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 4.463,
-      "evidence": "4.463 Gy ± 0.003",
+      "retrievedValue": 4.469,
+      "evidence": "4.469 Gy (0.005)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -588,7 +588,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 92,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -608,7 +608,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 92,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -628,7 +628,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 146,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -664,7 +664,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -818,12 +818,12 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Uranium metal is used as a target to produce high-energy X-rays.",
+      "claimedValue": "Uranium compounds have been used for centuries to color glass.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Uranium metal is used for X-ray targets for production of high-energy X-rays",
-      "evidence": "Uranium metal is used for X-ray targets for production of high-energy X-rays",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Uranium compounds have been used for centuries to color glass.",
+      "evidence": "Uranium compounds have been used for centuries to color glass.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {
@@ -840,20 +840,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Uranium compounds have been used for centuries to color glass.",
+      "claimedValue": "Uranium is used for diagnosis and medical research.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/92#section=Uses",
-      "upstream": "Jefferson Lab",
-      "retrievedValue": "Uranium compounds have been used for centuries to color glass.",
-      "evidence": "Uranium compounds have been used for centuries to color glass.",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "It is also used for diagnosis and medical research.",
+      "evidence": "It is also used for diagnosis and medical research.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

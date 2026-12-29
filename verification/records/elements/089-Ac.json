@@ -16,7 +16,7 @@
       "retrievedValue": 89,
       "evidence": "RecordNumber 89",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Ac",
       "evidence": "Ac",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Actinium",
       "evidence": "Actinium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 7,
       "evidence": "7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -106,9 +106,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Rn] 6d1 7s2",
-      "evidence": "[Rn]7s26d1",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 6d1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -137,7 +137,7 @@
       "retrievedValue": 1.1,
       "evidence": "1.1 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -159,7 +159,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -180,44 +180,13 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
       "notes": "single contributor"
-    },
-    {
-      "id": "Ac.boilingPoint",
-      "subject": {
-        "entity": "element:Ac",
-        "field": "/boilingPoint"
-      },
-      "method": "extract",
-      "claimedValue": 3198.0,
-      "unit": "°C",
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=Boiling-Point",
-      "upstream": "Jefferson Lab",
-      "retrievedValue": 3198.0,
-      "evidence": "3471 K (3198°C or 5788°F)",
-      "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
-      "consistency": {
-        "runs": 1,
-        "agreeing": 1
-      },
-      "verifier": "pipeline/elements.py",
-      "tolerance": {
-        "absolute": 1.0
-      },
-      "corroboration": [
-        {
-          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=Boiling-Point",
-          "upstream": "Los Alamos National Laboratory",
-          "value": "3198°C"
-        }
-      ]
     },
     {
       "id": "Ac.density",
@@ -233,7 +202,7 @@
       "retrievedValue": 10.07,
       "evidence": "10.07 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -255,13 +224,13 @@
       "retrievedValue": 227,
       "evidence": "227Ac",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "longest measured half-life among 32 ground-state isotopes"
+      "notes": "longest measured half-life among 34 ground-state isotopes"
     },
     {
       "id": "Ac.isotopes.0.massNumber",
@@ -277,7 +246,7 @@
       "retrievedValue": 227,
       "evidence": "227Ac",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -291,14 +260,14 @@
         "field": "/isotopes/0/atomicMass"
       },
       "method": "extract",
-      "claimedValue": 227.027750594,
+      "claimedValue": 227.027750353,
       "unit": "u",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 227.027750594,
-      "evidence": "227.027750594 ± 0.000002068",
+      "retrievedValue": 227.027750353,
+      "evidence": "227.027750353 (0.000000948)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -317,9 +286,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
       "retrievedValue": 21.772,
-      "evidence": "21.772 y ± 0.003",
+      "evidence": "21.772 y (0.003)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -338,7 +307,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 89,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -358,7 +327,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 89,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -378,7 +347,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 138,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -414,7 +383,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -440,66 +409,22 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered by Andre Debierne in 1899 and independently by F. Giesel in 1902.",
-      "evidence": "Discovered by Andre Debierne in 1899 and independently by F. Giesel in 1902.",
+      "retrievedValue": "First discovered in 1899 by French chemist Andre-Louis Debierne",
+      "evidence": "First discovered in 1899 by French chemist Andre-Louis Debierne",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Ac.discovery.story.0",
       "subject": {
         "entity": "element:Ac",
         "field": "/discovery/story/0"
-      },
-      "method": "agent",
-      "claimedValue": "Actinium was discovered by Andre Debierne in 1899, and independently by F. Giesel in 1902.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered by Andre Debierne in 1899 and independently by F. Giesel in 1902.",
-      "evidence": "Discovered by Andre Debierne in 1899 and independently by F. Giesel in 1902.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Ac.discovery.story.1",
-      "subject": {
-        "entity": "element:Ac",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
-      "claimedValue": "The name actinium comes from the Greek words aktis and aktinos, meaning beam or ray.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek aktis, aktinos, meaning beam or ray.",
-      "evidence": "From the Greek aktis, aktinos, meaning beam or ray.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Ac.discovery.story.2",
-      "subject": {
-        "entity": "element:Ac",
-        "field": "/discovery/story/2"
       },
       "method": "agent",
       "claimedValue": "Debierne discovered actinium while he was experimenting with new methods of separating rare earth oxides.",
@@ -516,6 +441,28 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Ac.discovery.story.1",
+      "subject": {
+        "entity": "element:Ac",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "Actinium was named after the Greek word aktinos, meaning ray or beam, because of its bluish glow.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/89#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "actinium was named after the Greek word aktinos, meaning ray or beam, because of its bluish glow.",
+      "evidence": "actinium was named after the Greek word aktinos, meaning ray or beam, because of its bluish glow.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Ac.uses.0",

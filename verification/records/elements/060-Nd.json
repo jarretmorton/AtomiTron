@@ -16,7 +16,7 @@
       "retrievedValue": 60,
       "evidence": "RecordNumber 60",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Nd",
       "evidence": "Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Neodymium",
       "evidence": "Neodymium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 6,
       "evidence": "6",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 144.242,
       "evidence": "144.242(3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -128,7 +128,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Atomic-Weight",
           "upstream": "Los Alamos National Laboratory",
-          "value": "144.2"
+          "value": "144.2423"
         }
       ]
     },
@@ -144,9 +144,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Xe] 4f4 6s2",
-      "evidence": "[Xe]6s24f4",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f4",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -175,7 +175,7 @@
       "retrievedValue": 1.14,
       "evidence": "1.14 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +197,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -218,13 +218,44 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
       "notes": "single contributor"
+    },
+    {
+      "id": "Nd.meltingPoint",
+      "subject": {
+        "entity": "element:Nd",
+        "field": "/meltingPoint"
+      },
+      "method": "extract",
+      "claimedValue": 1021.0,
+      "unit": "°C",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Melting-Point",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": 1021.0,
+      "evidence": "1294 K (1021°C or 1870°F)",
+      "result": "pass",
+      "checkedAt": "2026-12-29T08:29:35Z",
+      "consistency": {
+        "runs": 1,
+        "agreeing": 1
+      },
+      "verifier": "pipeline/elements.py",
+      "tolerance": {
+        "absolute": 1.0
+      },
+      "corroboration": [
+        {
+          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Melting-Point",
+          "upstream": "Los Alamos National Laboratory",
+          "value": "1295 K (1021.85 °C, 1871.33 °F)"
+        }
+      ]
     },
     {
       "id": "Nd.boilingPoint",
@@ -240,7 +271,7 @@
       "retrievedValue": 3074.0,
       "evidence": "3347 K (3074°C or 5565°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -253,7 +284,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "3074°C"
+          "value": "3347 K (3073.85 °C, 5564.93 °F)"
         }
       ]
     },
@@ -271,7 +302,7 @@
       "retrievedValue": 7.01,
       "evidence": "7.01 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -293,7 +324,7 @@
       "retrievedValue": 142,
       "evidence": "142Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -314,7 +345,7 @@
       "retrievedValue": 141.90773,
       "evidence": "141.907 73(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -342,7 +373,7 @@
       "retrievedValue": 0.27152,
       "evidence": "0.271 52(40)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -371,7 +402,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -392,7 +423,7 @@
       "retrievedValue": 143,
       "evidence": "143Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -413,7 +444,7 @@
       "retrievedValue": 142.90982,
       "evidence": "142.909 82(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -441,7 +472,7 @@
       "retrievedValue": 0.12174,
       "evidence": "0.121 74(26)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -470,7 +501,7 @@
       "retrievedValue": 144,
       "evidence": "144Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -491,7 +522,7 @@
       "retrievedValue": 143.91009,
       "evidence": "143.910 09(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -519,7 +550,7 @@
       "retrievedValue": 0.23798,
       "evidence": "0.237 98(19)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -546,9 +577,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
       "retrievedValue": 2.29,
-      "evidence": "2.29 Py ± 0.16",
+      "evidence": "2.29 Py (0.16)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -569,7 +600,7 @@
       "retrievedValue": 145,
       "evidence": "145Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -590,7 +621,7 @@
       "retrievedValue": 144.91258,
       "evidence": "144.912 58(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -618,7 +649,7 @@
       "retrievedValue": 0.08293,
       "evidence": "0.082 93(12)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -647,7 +678,7 @@
       "retrievedValue": 146,
       "evidence": "146Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -668,7 +699,7 @@
       "retrievedValue": 145.91312,
       "evidence": "145.913 12(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -696,7 +727,7 @@
       "retrievedValue": 0.17189,
       "evidence": "0.171 89(32)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -725,7 +756,7 @@
       "retrievedValue": 148,
       "evidence": "148Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -746,7 +777,7 @@
       "retrievedValue": 147.9169,
       "evidence": "147.916 90(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -774,7 +805,7 @@
       "retrievedValue": 0.05756,
       "evidence": "0.057 56(21)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -803,7 +834,7 @@
       "retrievedValue": 150,
       "evidence": "150Nd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -824,7 +855,7 @@
       "retrievedValue": 149.920902,
       "evidence": "149.920 902(9)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -852,7 +883,7 @@
       "retrievedValue": 0.05638,
       "evidence": "0.056 38(28)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -874,14 +905,14 @@
         "field": "/isotopes/6/halfLife"
       },
       "method": "extract",
-      "claimedValue": 9.3,
+      "claimedValue": 9.4,
       "unit": "Ey",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 9.3,
-      "evidence": "9.3 Ey ± 0.7",
+      "retrievedValue": 9.4,
+      "evidence": "9.4 Ey (0.7)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -900,7 +931,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 60,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -920,7 +951,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 60,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -940,7 +971,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 82,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -974,7 +1005,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -1034,28 +1065,6 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Nd.discovery.story.2",
-      "subject": {
-        "entity": "element:Nd",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Mosander named the element didymium because it was an inseparable twin brother of lanthanum.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "He named the element didymium, as it was an inseparable twin brother of lanthanum.",
-      "evidence": "He named the element didymium, as it was an inseparable twin brother of lanthanum.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Nd.uses.0",
       "subject": {
         "entity": "element:Nd",
@@ -1084,28 +1093,6 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Didymium, which contains neodymium, is used to color glass for making welders' goggles.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Didymium, of which neodymium is a component, is used for coloring glass to make welders goggles.",
-      "evidence": "Didymium, of which neodymium is a component, is used for coloring glass to make welders goggles.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Nd.uses.2",
-      "subject": {
-        "entity": "element:Nd",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "Some neodymium salts are used to color enamels and glazes.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
@@ -1122,26 +1109,48 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "Nd.uses.2",
+      "subject": {
+        "entity": "element:Nd",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Neodymium magnets are used in things such as wind turbines, computer hard drives and cell phones.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Neodymium magnets are used in electric or hybrid cars or electric generators and wind turbines, in computer hard drives, cell phones, and more.",
+      "evidence": "Neodymium magnets are used in electric or hybrid cars or electric generators and wind turbines, in computer hard drives, cell phones, and more.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "Nd.uses.3",
       "subject": {
         "entity": "element:Nd",
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Glass containing neodymium can be used as a laser material.",
+      "claimedValue": "Neodymium can be added to glass to create violet, red or gray colors.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Glass containing neodymium can be used as a laser material to produce coherent light.",
-      "evidence": "Glass containing neodymium can be used as a laser material to produce coherent light.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "It can also be added to glass to create violet, red or gray colors.",
+      "evidence": "It can also be added to glass to create violet, red or gray colors.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

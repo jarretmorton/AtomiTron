@@ -51,8 +51,8 @@
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=History",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -76,13 +76,13 @@
       }
     },
     {
-      "value": "Sulfur is used in making phosphatic fertilizers.",
+      "value": "Sulfuric acid is used to make fertilizers and lead-acid batteries, and in many industrial processes.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -90,13 +90,13 @@
       }
     },
     {
-      "value": "Sulfur is used in the vulcanization of natural rubber.",
+      "value": "Sulfur is used to vulcanize natural rubbers.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -104,13 +104,13 @@
       }
     },
     {
-      "value": "Sulfur is used to make papers, including sulfite paper.",
+      "value": "Sulfur dioxide is used as a bleaching agent, solvent, disinfectant and refrigerant.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -119,28 +119,6 @@
     }
   ],
   "records": [
-    {
-      "id": "S.discovery.year",
-      "subject": {
-        "entity": "element:S",
-        "field": "/discovery/year"
-      },
-      "method": "agent",
-      "claimedValue": "Ancient",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Known to the ancients; referred to in Genesis as brimstone.",
-      "evidence": "Known to the ancients; referred to in Genesis as brimstone.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
     {
       "id": "S.discovery.story.0",
       "subject": {
@@ -230,26 +208,48 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
+      "id": "S.discovery.year",
+      "subject": {
+        "entity": "element:S",
+        "field": "/discovery/year"
+      },
+      "method": "agent",
+      "claimedValue": "Ancient",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=History",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Sulfur, the tenth most abundant element in the universe, has been known since ancient times.",
+      "evidence": "Sulfur, the tenth most abundant element in the universe, has been known since ancient times.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
       "id": "S.uses.1",
       "subject": {
         "entity": "element:S",
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Sulfur is used in making phosphatic fertilizers.",
+      "claimedValue": "Sulfuric acid is used to make fertilizers and lead-acid batteries, and in many industrial processes.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It is also used extensively in making phosphatic fertilizers.",
-      "evidence": "It is also used extensively in making phosphatic fertilizers.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Large amounts of sulfuric acid, nearly 40 million tons, are used each year to make fertilizers, lead-acid batteries, and in many industrial processes.",
+      "evidence": "Large amounts of sulfuric acid, nearly 40 million tons, are used each year to make fertilizers, lead-acid batteries, and in many industrial processes.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "S.uses.2",
@@ -258,20 +258,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Sulfur is used in the vulcanization of natural rubber.",
+      "claimedValue": "Sulfur is used to vulcanize natural rubbers.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Sulfur is a component of black gunpowder, and is used in the vulcanization of natural rubber",
-      "evidence": "Sulfur is a component of black gunpowder, and is used in the vulcanization of natural rubber",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Smaller amounts of sulfur are used to vulcanize natural rubbers",
+      "evidence": "Smaller amounts of sulfur are used to vulcanize natural rubbers",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "S.uses.3",
@@ -280,20 +280,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Sulfur is used to make papers, including sulfite paper.",
+      "claimedValue": "Sulfur dioxide is used as a bleaching agent, solvent, disinfectant and refrigerant.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/16#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It is used to make sulfite paper and other papers",
-      "evidence": "It is used to make sulfite paper and other papers",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Sulfur dioxide (SO2), formed by burning sulfur in air, is used as a bleaching agent, solvent, disinfectant and as a refrigerant.",
+      "evidence": "Sulfur dioxide (SO2), formed by burning sulfur in air, is used as a bleaching agent, solvent, disinfectant and as a refrigerant.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

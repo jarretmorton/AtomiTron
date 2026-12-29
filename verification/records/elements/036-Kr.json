@@ -16,7 +16,7 @@
       "retrievedValue": 36,
       "evidence": "RecordNumber 36",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Kr",
       "evidence": "Kr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Krypton",
       "evidence": "Krypton",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 4,
       "evidence": "4",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 18,
       "evidence": "18 - Noble Gas",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -130,7 +130,7 @@
       "retrievedValue": 83.798,
       "evidence": "83.798(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -146,9 +146,13 @@
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Atomic-Weight",
           "upstream": "Jefferson Lab",
           "value": "83.798"
+        },
+        {
+          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Atomic-Weight",
+          "upstream": "Los Alamos National Laboratory",
+          "value": "83.7982"
         }
-      ],
-      "notes": "older values not matching CIAAW: Los Alamos National Laboratory 83.79"
+      ]
     },
     {
       "id": "Kr.electronConfiguration",
@@ -162,9 +166,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Ar] 3d10 4s2 4p6",
-      "evidence": "[Ar]4s23d104p6",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -193,7 +197,7 @@
       "retrievedValue": 3.0,
       "evidence": "3 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -215,7 +219,7 @@
       "retrievedValue": "Gas",
       "evidence": "Gas",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -236,7 +240,7 @@
       "retrievedValue": "Non-metal",
       "evidence": "Non-metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -258,7 +262,7 @@
       "retrievedValue": -157.36,
       "evidence": "115.79 K (-157.36°C or -251.25°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -271,7 +275,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Melting-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "-157.37°C"
+          "value": "115.78 K (-157.37 °C, -251.266 °F)"
         }
       ]
     },
@@ -289,7 +293,7 @@
       "retrievedValue": -153.22,
       "evidence": "119.93 K (-153.22°C or -243.80°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -300,12 +304,11 @@
       },
       "corroboration": [
         {
-          "sourceUrl": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7439909&Units=SI&Mask=4#Thermo-Phase",
-          "upstream": "NIST Chemistry WebBook",
-          "value": "-153.37 °C"
+          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Boiling-Point",
+          "upstream": "Los Alamos National Laboratory",
+          "value": "119.93 K (-153.22 °C, -243.796 °F)"
         }
-      ],
-      "notes": "contributors disagreed (Jefferson Lab 119.93 K (-153.22°C or -243.80°F); Los Alamos National Laboratory 153.415°C); NIST WebBook matches Jefferson Lab, so Los Alamos National Laboratory's value was rejected"
+      ]
     },
     {
       "id": "Kr.density",
@@ -321,7 +324,7 @@
       "retrievedValue": 0.003733,
       "evidence": "0.003733 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -343,7 +346,7 @@
       "retrievedValue": 78,
       "evidence": "78Kr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -364,7 +367,7 @@
       "retrievedValue": 77.920366,
       "evidence": "77.920 366(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -392,7 +395,7 @@
       "retrievedValue": 0.00355,
       "evidence": "0.003 55(3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -408,6 +411,27 @@
       "notes": "fraction of atoms in nature"
     },
     {
+      "id": "Kr.isotopes.0.halfLife",
+      "subject": {
+        "entity": "element:Kr",
+        "field": "/isotopes/0/halfLife"
+      },
+      "method": "extract",
+      "claimedValue": 22.0,
+      "unit": "Zy",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Atomic-Mass-Half-Life-and-Decay",
+      "upstream": "IAEA Atomic Mass Data Center",
+      "retrievedValue": 22.0,
+      "evidence": "22 Zy (11)",
+      "result": "pass",
+      "checkedAt": "2026-12-29T08:29:35Z",
+      "consistency": {
+        "runs": 1,
+        "agreeing": 1
+      },
+      "verifier": "pipeline/elements.py"
+    },
+    {
       "id": "Kr.isotopes.1.massNumber",
       "subject": {
         "entity": "element:Kr",
@@ -421,7 +445,7 @@
       "retrievedValue": 80,
       "evidence": "80Kr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -442,7 +466,7 @@
       "retrievedValue": 79.916378,
       "evidence": "79.916 378(5)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -470,7 +494,7 @@
       "retrievedValue": 0.02286,
       "evidence": "0.022 86(10)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -499,7 +523,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -520,7 +544,7 @@
       "retrievedValue": 82,
       "evidence": "82Kr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -541,7 +565,7 @@
       "retrievedValue": 81.91348115,
       "evidence": "81.913 481 15(4)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -551,7 +575,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Atomic-Mass-Half-Life-and-Decay",
           "upstream": "IAEA Atomic Mass Data Center",
-          "value": "81.91348115368 ± 0.00000000591"
+          "value": "81.91348115251 (0.00000000596)"
         }
       ],
       "notes": "contributors disagreed (IUPAC CIAAW 81.913 481 15(4); NIST 81.91348273(94)); the IAEA mass table matches IUPAC CIAAW"
@@ -570,7 +594,7 @@
       "retrievedValue": 0.11593,
       "evidence": "0.115 93(31)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -599,7 +623,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -620,7 +644,7 @@
       "retrievedValue": 83,
       "evidence": "83Kr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -641,7 +665,7 @@
       "retrievedValue": 82.91412652,
       "evidence": "82.914 126 52(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -651,7 +675,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=Atomic-Mass-Half-Life-and-Decay",
           "upstream": "IAEA Atomic Mass Data Center",
-          "value": "82.914126516 ± 0.000000009"
+          "value": "82.914126515 (0.000000009)"
         }
       ],
       "notes": "contributors disagreed (IUPAC CIAAW 82.914 126 52(6); NIST 82.91412716(32)); the IAEA mass table matches IUPAC CIAAW"
@@ -670,7 +694,7 @@
       "retrievedValue": 0.115,
       "evidence": "0.115 00(19)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -699,7 +723,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -720,7 +744,7 @@
       "retrievedValue": 84,
       "evidence": "84Kr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -741,7 +765,7 @@
       "retrievedValue": 83.91149773,
       "evidence": "83.911 497 73(3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -769,7 +793,7 @@
       "retrievedValue": 0.56987,
       "evidence": "0.569 87(15)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -798,7 +822,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -819,7 +843,7 @@
       "retrievedValue": 86,
       "evidence": "86Kr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -840,7 +864,7 @@
       "retrievedValue": 85.91061063,
       "evidence": "85.910 610 63(3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -868,7 +892,7 @@
       "retrievedValue": 0.17279,
       "evidence": "0.172 79(41)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -897,7 +921,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -916,7 +940,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 36,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -936,7 +960,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 36,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -956,7 +980,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 48,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -986,7 +1010,7 @@
         8
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -1013,7 +1037,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.07%3A_Electron_Configurations_and_the_Periodic_Table",
       "retrievedValue": 8,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -1032,16 +1056,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered in 1898 by Ramsay and Travers",
-      "evidence": "Discovered in 1898 by Ramsay and Travers",
+      "retrievedValue": "In 1898, chemists William Ramsay and Morris Travers evaporated liquid air, removing all its components. The residue that was left was the noble gas, krypton.",
+      "evidence": "In 1898, chemists William Ramsay and Morris Travers evaporated liquid air, removing all its components. The residue that was left was the noble gas, krypton.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Kr.discovery.story.0",
@@ -1050,56 +1074,12 @@
         "field": "/discovery/story/0"
       },
       "method": "agent",
-      "claimedValue": "Krypton's name comes from the Greek word kryptos, meaning hidden.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Greek word kryptos, hidden.",
-      "evidence": "From the Greek word kryptos, hidden.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Kr.discovery.story.1",
-      "subject": {
-        "entity": "element:Kr",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
       "claimedValue": "Krypton was discovered in 1898 by Scottish chemist William Ramsay and English chemist Morris Travers while they were studying liquefied air.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
       "upstream": "Jefferson Lab",
       "retrievedValue": "Krypton was discovered on May 30, 1898 by Sir William Ramsay, a Scottish chemist, and Morris M. Travers, an English chemist, while studying liquefied air.",
       "evidence": "Krypton was discovered on May 30, 1898 by Sir William Ramsay, a Scottish chemist, and Morris M. Travers, an English chemist, while studying liquefied air.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Kr.discovery.story.2",
-      "subject": {
-        "entity": "element:Kr",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Ramsay and Travers found krypton in what was left after liquid air had nearly boiled away.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Discovered in 1898 by Ramsay and Travers in the residue left after liquid air had nearly boiled away.",
-      "evidence": "Discovered in 1898 by Ramsay and Travers in the residue left after liquid air had nearly boiled away.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {
@@ -1174,6 +1154,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Kr.discovery.story.1",
+      "subject": {
+        "entity": "element:Kr",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "The name krypton comes from the Greek word kryptos, meaning \"concealed\" or \"hidden\".",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
+      "upstream": "IUPAC CIAAW",
+      "retrievedValue": "The name derives from the Greek kryptos for \"concealed\" or \"hidden\".",
+      "evidence": "The name derives from the Greek kryptos for \"concealed\" or \"hidden\".",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Kr.discovery.story.2",
+      "subject": {
+        "entity": "element:Kr",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Krypton was found as small amounts of liquid that remained behind after the more volatile components of liquid air had boiled away.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Small amounts of liquid krypton remained behind after the more volatile components of liquid air had boiled away.",
+      "evidence": "Small amounts of liquid krypton remained behind after the more volatile components of liquid air had boiled away.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

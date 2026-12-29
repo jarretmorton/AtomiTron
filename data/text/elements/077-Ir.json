@@ -76,13 +76,13 @@
       }
     },
     {
-      "value": "Iridium is used for electrical contacts.",
+      "value": "The standard meter bar was made from an alloy of platinum and iridium.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/77#section=Uses",
         "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -90,12 +90,12 @@
       }
     },
     {
-      "value": "The standard meter bar was made from an alloy of platinum and iridium.",
+      "value": "Iridium is alloyed with osmium to make the tips of fountain pens and compass bearings.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/77#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Jefferson Lab"
       },
       "verification": {
@@ -222,12 +222,12 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Iridium is used for electrical contacts.",
+      "claimedValue": "The standard meter bar was made from an alloy of platinum and iridium.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/77#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It is also used for electrical contacts.",
-      "evidence": "It is also used for electrical contacts.",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "the standard meter bar was created from an alloy of 90% platinum and 10% iridium.",
+      "evidence": "the standard meter bar was created from an alloy of 90% platinum and 10% iridium.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {
@@ -244,20 +244,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "The standard meter bar was made from an alloy of platinum and iridium.",
+      "claimedValue": "Iridium is alloyed with osmium to make the tips of fountain pens and compass bearings.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/77#section=Uses",
       "upstream": "Jefferson Lab",
-      "retrievedValue": "the standard meter bar was created from an alloy of 90% platinum and 10% iridium.",
-      "evidence": "the standard meter bar was created from an alloy of 90% platinum and 10% iridium.",
+      "retrievedValue": "Iridium is also alloyed with osmium to make the tips of fountain pens and compass bearings.",
+      "evidence": "Iridium is also alloyed with osmium to make the tips of fountain pens and compass bearings.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

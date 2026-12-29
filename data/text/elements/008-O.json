@@ -48,34 +48,6 @@
   },
   "uses": [
     {
-      "value": "Plants and animals rely on oxygen for respiration.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
-        "retrieved": "2026-11-13",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "O.uses.0"
-      }
-    },
-    {
-      "value": "Hospitals frequently prescribe oxygen for patients with breathing illnesses.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
-        "retrieved": "2026-11-13",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "O.uses.1"
-      }
-    },
-    {
       "value": "Oxygen is used in making steel, where it burns away impurities in molten iron.",
       "unit": null,
       "uncertain": false,
@@ -86,7 +58,7 @@
       },
       "verification": {
         "status": "pass",
-        "recordId": "O.uses.2"
+        "recordId": "O.uses.0"
       }
     },
     {
@@ -97,6 +69,34 @@
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
         "retrieved": "2026-11-13",
         "via": "Jefferson Lab"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "O.uses.1"
+      }
+    },
+    {
+      "value": "Oxygen is used to treat respiratory ailments.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "O.uses.2"
+      }
+    },
+    {
+      "value": "Oxygen is used for life support systems in aircraft, spacecraft, space suits, submarines and scuba diving.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
       },
       "verification": {
         "status": "pass",
@@ -178,50 +178,6 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "Plants and animals rely on oxygen for respiration.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Plants and animals rely on oxygen for respiration.",
-      "evidence": "Plants and animals rely on oxygen for respiration.",
-      "result": "pass",
-      "checkedAt": "2026-11-13T07:26:35Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 6aa49ef",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
-    },
-    {
-      "id": "O.uses.1",
-      "subject": {
-        "entity": "element:O",
-        "field": "/uses/1"
-      },
-      "method": "agent",
-      "claimedValue": "Hospitals frequently prescribe oxygen for patients with breathing illnesses.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Hospitals frequently prescribe oxygen for patients with respiratory ailments.",
-      "evidence": "Hospitals frequently prescribe oxygen for patients with respiratory ailments.",
-      "result": "pass",
-      "checkedAt": "2026-11-13T07:26:35Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 6aa49ef",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
-    },
-    {
-      "id": "O.uses.2",
-      "subject": {
-        "entity": "element:O",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "Oxygen is used in making steel, where it burns away impurities in molten iron.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
@@ -238,10 +194,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
     },
     {
-      "id": "O.uses.3",
+      "id": "O.uses.1",
       "subject": {
         "entity": "element:O",
-        "field": "/uses/3"
+        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Oxygen can be combined with acetylene to produce a very hot flame used for welding.",
@@ -258,6 +214,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 6aa49ef",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
+    },
+    {
+      "id": "O.uses.2",
+      "subject": {
+        "entity": "element:O",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Oxygen is used to treat respiratory ailments.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "for treatment of respiratory ailments",
+      "evidence": "for treatment of respiratory ailments",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "O.uses.3",
+      "subject": {
+        "entity": "element:O",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Oxygen is used for life support systems in aircraft, spacecraft, space suits, submarines and scuba diving.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/8#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "for life support systems in aircraft, spacecraft and space suits, submarines, and scuba diving.",
+      "evidence": "for life support systems in aircraft, spacecraft and space suits, submarines, and scuba diving.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

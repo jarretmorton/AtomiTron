@@ -16,7 +16,7 @@
       "retrievedValue": 94,
       "evidence": "RecordNumber 94",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Pu",
       "evidence": "Pu",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Plutonium",
       "evidence": "Plutonium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 7,
       "evidence": "7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -106,9 +106,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Rn] 5f6 7s2",
-      "evidence": "[Rn]7s25f6",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f6",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -137,7 +137,7 @@
       "retrievedValue": 1.28,
       "evidence": "1.28 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -159,7 +159,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -180,7 +180,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -202,7 +202,7 @@
       "retrievedValue": 640.0,
       "evidence": "913 K (640°C or 1184°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -215,38 +215,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Melting-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "640°C"
-        }
-      ]
-    },
-    {
-      "id": "Pu.boilingPoint",
-      "subject": {
-        "entity": "element:Pu",
-        "field": "/boilingPoint"
-      },
-      "method": "extract",
-      "claimedValue": 3228.0,
-      "unit": "°C",
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Boiling-Point",
-      "upstream": "Jefferson Lab",
-      "retrievedValue": 3228.0,
-      "evidence": "3501 K (3228°C or 5842°F)",
-      "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
-      "consistency": {
-        "runs": 1,
-        "agreeing": 1
-      },
-      "verifier": "pipeline/elements.py",
-      "tolerance": {
-        "absolute": 1.0
-      },
-      "corroboration": [
-        {
-          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Boiling-Point",
-          "upstream": "Los Alamos National Laboratory",
-          "value": "3228°C"
+          "value": "912.5 K (639.35 °C, 1182.83 °F)"
         }
       ]
     },
@@ -264,7 +233,7 @@
       "retrievedValue": 19.84,
       "evidence": "19.84 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -286,13 +255,13 @@
       "retrievedValue": 244,
       "evidence": "244Pu",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "longest measured half-life among 20 ground-state isotopes"
+      "notes": "longest measured half-life among 21 ground-state isotopes"
     },
     {
       "id": "Pu.isotopes.0.massNumber",
@@ -308,7 +277,7 @@
       "retrievedValue": 244,
       "evidence": "244Pu",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -322,14 +291,14 @@
         "field": "/isotopes/0/atomicMass"
       },
       "method": "extract",
-      "claimedValue": 244.064204401,
+      "claimedValue": 244.064191959,
       "unit": "u",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 244.064204401,
-      "evidence": "244.064204401 ± 0.000002518",
+      "retrievedValue": 244.064191959,
+      "evidence": "244.064191959 (0.000000524)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -348,9 +317,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
       "retrievedValue": 81.3,
-      "evidence": "81.3 My ± 0.3",
+      "evidence": "81.3 My (0.3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -369,7 +338,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 94,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -389,7 +358,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 94,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -409,7 +378,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 150,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -445,7 +414,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -489,20 +458,20 @@
         "field": "/discovery/story/1"
       },
       "method": "agent",
-      "claimedValue": "Seaborg first considered the name plutium, but later thought it did not sound as good as plutonium.",
+      "claimedValue": "Plutonium was named after Pluto, which was still considered a planet at the time.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Seaborg originally considered the name \"plutium\", but later thought that it did not sound as good as \"plutonium.\"",
-      "evidence": "Seaborg originally considered the name \"plutium\", but later thought that it did not sound as good as \"plutonium.\"",
+      "retrievedValue": "He suggested that the new element be named for the next planet, Pluto, which was still considered a planet at the time",
+      "evidence": "He suggested that the new element be named for the next planet, Pluto, which was still considered a planet at the time",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Pu.uses.0",
@@ -511,20 +480,20 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "A form of plutonium has been used to power things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
+      "claimedValue": "A type of plutonium is used to provide electricity for space probes that travel too far from the sun to use solar power.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Pu-238 has also been used to power instruments left on the Moon by Apollo astronauts, weather satellites and interplanetary probes",
-      "evidence": "Pu-238 has also been used to power instruments left on the Moon by Apollo astronauts, weather satellites and interplanetary probes",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Plutonium-238 is used in radioisotope thermoelectric generators to provide electricity for space probes that venture too far from the sun to use solar power",
+      "evidence": "Plutonium-238 is used in radioisotope thermoelectric generators to provide electricity for space probes that venture too far from the sun to use solar power",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Pu.uses.1",
@@ -533,20 +502,20 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Plutonium can be used to make a fuel called MOX for nuclear power reactors.",
+      "claimedValue": "Plutonium is used as a power and heat source for things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "plutonium and uranium which can be used to form a mixed U/Pu oxide or \"MOX\" fuel for reuse in nuclear power reactors",
-      "evidence": "plutonium and uranium which can be used to form a mixed U/Pu oxide or \"MOX\" fuel for reuse in nuclear power reactors",
+      "retrievedValue": "It is also used as a power and heat source for instruments left on the Moon by Apollo astronauts, weather satellites",
+      "evidence": "It is also used as a power and heat source for instruments left on the Moon by Apollo astronauts, weather satellites",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Pu.uses.2",
@@ -555,20 +524,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "A form of plutonium was once used to power artificial heart pacemakers, but it has been replaced by lithium-based cells.",
+      "claimedValue": "Plutonium is a key material in the development of industrial nuclear reactors and nuclear power.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Plutonium-238 was at one time used successfully to power artificial heart pacemakers but has been replaced by lithium-based primary cells.",
-      "evidence": "Plutonium-238 was at one time used successfully to power artificial heart pacemakers but has been replaced by lithium-based primary cells.",
+      "retrievedValue": "is a key material in the development of industrial nuclear reactors and nuclear power",
+      "evidence": "is a key material in the development of industrial nuclear reactors and nuclear power",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

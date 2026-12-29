@@ -4,7 +4,7 @@ implementations are held to the same answers."""
 import unittest
 
 from pipeline.derive import (
-    DerivationError, derive, electron_count, normalize_configuration, parse_configuration, shell_counts,
+    DerivationError, abbreviate_configuration, derive, electron_count, normalize_configuration, parse_configuration, shell_counts,
     source_order_configuration,
 )
 
@@ -25,6 +25,17 @@ class Configurations(unittest.TestCase):
             occ = parse_configuration(text)
             self.assertEqual(electron_count(occ), electrons, text)
             self.assertEqual(shell_counts(occ), shells, text)
+
+    def test_abbreviate(self):
+        for text, short in (
+            ("1s2 2s2 2p6 3s2 3p6 4s1 3d5", "[Ar] 3d5 4s1"),
+            ("1s2 2s2 2p6", "[He] 2s2 2p6"),  # neon itself isn't its own core
+            ("1s1", "1s1"),
+            ("1s2", "1s2"),
+            ("[Kr]5s24d5", "[Kr] 4d5 5s2"),
+        ):
+            self.assertEqual(abbreviate_configuration(text), short)
+            self.assertEqual(parse_configuration(abbreviate_configuration(text)), parse_configuration(text))
 
     def test_rejects(self):
         for text in ("1s2 2d1", "[Ne] 3s3", "[Ne] 3s1 3s1", "[Ne] 2p1", "[Fe] 4s2", "", "garbage"):

@@ -16,7 +16,7 @@
       "retrievedValue": 40,
       "evidence": "RecordNumber 40",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Zr",
       "evidence": "Zr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Zirconium",
       "evidence": "Zirconium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 5,
       "evidence": "5",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 4,
       "evidence": "4",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -130,7 +130,7 @@
       "retrievedValue": 91.222,
       "evidence": "91.222(3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -150,7 +150,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Atomic-Weight",
           "upstream": "Los Alamos National Laboratory",
-          "value": "91.22"
+          "value": "91.2242"
         }
       ]
     },
@@ -166,9 +166,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Kr] 4d2 5s2",
-      "evidence": "[Kr]5s24d2",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d2",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +197,7 @@
       "retrievedValue": 1.33,
       "evidence": "1.33 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -219,7 +219,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -240,44 +240,13 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
       "notes": "single contributor"
-    },
-    {
-      "id": "Zr.meltingPoint",
-      "subject": {
-        "entity": "element:Zr",
-        "field": "/meltingPoint"
-      },
-      "method": "extract",
-      "claimedValue": 1855.0,
-      "unit": "°C",
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Melting-Point",
-      "upstream": "Jefferson Lab",
-      "retrievedValue": 1855.0,
-      "evidence": "2128 K (1855°C or 3371°F)",
-      "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
-      "consistency": {
-        "runs": 1,
-        "agreeing": 1
-      },
-      "verifier": "pipeline/elements.py",
-      "tolerance": {
-        "absolute": 1.0
-      },
-      "corroboration": [
-        {
-          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Melting-Point",
-          "upstream": "Los Alamos National Laboratory",
-          "value": "1855°C"
-        }
-      ]
     },
     {
       "id": "Zr.density",
@@ -293,7 +262,7 @@
       "retrievedValue": 6.52,
       "evidence": "6.52 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -315,7 +284,7 @@
       "retrievedValue": 90,
       "evidence": "90Zr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -336,7 +305,7 @@
       "retrievedValue": 89.9046988,
       "evidence": "89.904 6988(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -364,7 +333,7 @@
       "retrievedValue": 0.5147,
       "evidence": "0.5147(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -393,7 +362,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -414,7 +383,7 @@
       "retrievedValue": 91,
       "evidence": "91Zr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -435,7 +404,7 @@
       "retrievedValue": 90.9056402,
       "evidence": "90.905 6402(7)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -463,7 +432,7 @@
       "retrievedValue": 0.1123,
       "evidence": "0.1123(6)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -492,7 +461,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -513,7 +482,7 @@
       "retrievedValue": 92,
       "evidence": "92Zr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -534,7 +503,7 @@
       "retrievedValue": 91.9050353,
       "evidence": "91.905 0353(7)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -562,7 +531,7 @@
       "retrievedValue": 0.1716,
       "evidence": "0.1716(4)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -591,7 +560,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -612,7 +581,7 @@
       "retrievedValue": 94,
       "evidence": "94Zr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -633,7 +602,7 @@
       "retrievedValue": 93.906313,
       "evidence": "93.906 313(1)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -661,7 +630,7 @@
       "retrievedValue": 0.1736,
       "evidence": "0.1736(7)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -690,7 +659,7 @@
       "retrievedValue": 96,
       "evidence": "96Zr",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -711,7 +680,7 @@
       "retrievedValue": 95.9082776,
       "evidence": "95.908 2776(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -721,7 +690,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Atomic-Mass-Half-Life-and-Decay",
           "upstream": "IAEA Atomic Mass Data Center",
-          "value": "95.908277615 ± 0.000000122"
+          "value": "95.908277612 (0.000000121)"
         }
       ],
       "notes": "contributors disagreed (IUPAC CIAAW 95.908 2776(8); NIST 95.9082714(21)); the IAEA mass table matches IUPAC CIAAW"
@@ -740,7 +709,7 @@
       "retrievedValue": 0.0278,
       "evidence": "0.0278(4)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -762,14 +731,14 @@
         "field": "/isotopes/4/halfLife"
       },
       "method": "extract",
-      "claimedValue": 23.4,
+      "claimedValue": 23.0,
       "unit": "Ey",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 23.4,
-      "evidence": "23.4 Ey ± 1.7",
+      "retrievedValue": 23.0,
+      "evidence": "23.0 Ey (1.8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -788,7 +757,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 40,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -808,7 +777,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 40,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -828,7 +797,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 50,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -860,7 +829,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -992,28 +961,6 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Zirconium oxide, also called zircon, is used as a gem material.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Zirconium oxide (zircon) has a high index of refraction and is used as a gem material.",
-      "evidence": "Zirconium oxide (zircon) has a high index of refraction and is used as a gem material.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Zr.uses.2",
-      "subject": {
-        "entity": "element:Zr",
-        "field": "/uses/2"
-      },
-      "method": "agent",
       "claimedValue": "Zirconium dioxide can withstand very high temperatures and is used to line the walls of high temperature furnaces.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
@@ -1030,10 +977,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Zr.uses.3",
+      "id": "Zr.uses.2",
       "subject": {
         "entity": "element:Zr",
-        "field": "/uses/3"
+        "field": "/uses/2"
       },
       "method": "agent",
       "claimedValue": "Zirconium is widely used in nuclear reactors.",
@@ -1050,6 +997,28 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Zr.uses.3",
+      "subject": {
+        "entity": "element:Zr",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Zirconium compounds are used in things such as ceramics, jet engines, lamp filaments and space shuttle parts.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/40#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "zirconium compounds are also used in ceramics, jet engines, lamp filaments, and even space shuttle parts!",
+      "evidence": "zirconium compounds are also used in ceramics, jet engines, lamp filaments, and even space shuttle parts!",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

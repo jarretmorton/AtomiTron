@@ -48,13 +48,13 @@
   },
   "uses": [
     {
-      "value": "Hydrogen is used for filling balloons.",
+      "value": "Hydrogen is added to fats and oils, such as peanut oil, through a process called hydrogenation.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
         "retrieved": "2026-11-13",
-        "via": "Los Alamos National Laboratory"
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -62,7 +62,7 @@
       }
     },
     {
-      "value": "Hydrogen is added to fats and oils, such as peanut oil, through a process called hydrogenation.",
+      "value": "Liquid hydrogen is used in the study of superconductors.",
       "unit": null,
       "uncertain": false,
       "source": {
@@ -76,12 +76,12 @@
       }
     },
     {
-      "value": "The hydrogen fuel cell is a developing technology for obtaining electrical power from hydrogen gas.",
+      "value": "Hydrogen fuel cells are a new and developing technology that will generate electricity without harmful waste.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
-        "retrieved": "2026-11-13",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -90,13 +90,13 @@
       }
     },
     {
-      "value": "Liquid hydrogen is used in the study of superconductors.",
+      "value": "Hydrogen has several uses, including rocket fuel, welding and purifying metallic ores.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
-        "retrieved": "2026-11-13",
-        "via": "Jefferson Lab"
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
       },
       "verification": {
         "status": "pass",
@@ -178,28 +178,6 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "Hydrogen is used for filling balloons.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Other uses include rocket fuel, welding, producing hydrochloric acid, reducing metallic ores, and filling balloons.",
-      "evidence": "Other uses include rocket fuel, welding, producing hydrochloric acid, reducing metallic ores, and filling balloons.",
-      "result": "pass",
-      "checkedAt": "2026-11-13T07:26:35Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 6aa49ef",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
-    },
-    {
-      "id": "H.uses.1",
-      "subject": {
-        "entity": "element:H",
-        "field": "/uses/1"
-      },
-      "method": "agent",
       "claimedValue": "Hydrogen is added to fats and oils, such as peanut oil, through a process called hydrogenation.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
@@ -216,32 +194,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
     },
     {
-      "id": "H.uses.2",
+      "id": "H.uses.1",
       "subject": {
         "entity": "element:H",
-        "field": "/uses/2"
-      },
-      "method": "agent",
-      "claimedValue": "The hydrogen fuel cell is a developing technology for obtaining electrical power from hydrogen gas.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The hydrogen fuel cell is a developing technology that will allow great amounts of electrical power to be obtained using a source of hydrogen gas.",
-      "evidence": "The hydrogen fuel cell is a developing technology that will allow great amounts of electrical power to be obtained using a source of hydrogen gas.",
-      "result": "pass",
-      "checkedAt": "2026-11-13T07:26:35Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 6aa49ef",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
-    },
-    {
-      "id": "H.uses.3",
-      "subject": {
-        "entity": "element:H",
-        "field": "/uses/3"
+        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Liquid hydrogen is used in the study of superconductors.",
@@ -258,6 +214,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 6aa49ef",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-13-api-pilot"
+    },
+    {
+      "id": "H.uses.2",
+      "subject": {
+        "entity": "element:H",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Hydrogen fuel cells are a new and developing technology that will generate electricity without harmful waste.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Hydrogen fuel cells are a new and developing technology that will generate great amounts of electricity without harmful waste.",
+      "evidence": "Hydrogen fuel cells are a new and developing technology that will generate great amounts of electricity without harmful waste.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "H.uses.3",
+      "subject": {
+        "entity": "element:H",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Hydrogen has several uses, including rocket fuel, welding and purifying metallic ores.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/1#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Hydrogen is also used in rocket fuel, welding, making hydrochloric acid, and purifying metallic ores.",
+      "evidence": "Hydrogen is also used in rocket fuel, welding, making hydrochloric acid, and purifying metallic ores.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

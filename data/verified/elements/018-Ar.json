@@ -10,7 +10,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -24,7 +24,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Element-Symbol",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -38,7 +38,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Element-Name",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -52,7 +52,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Element-Period-Number",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -66,7 +66,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Element-Group-Number",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -83,7 +83,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Atomic-Weight",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "IUPAC CIAAW"
         },
         "verification": {
@@ -97,8 +97,9 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Electron-Configuration",
-          "retrieved": "2026-11-10",
-          "via": "Los Alamos National Laboratory"
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory",
+          "asWritten": "1s2 2s2 2p6 3s2 3p6"
         },
         "verification": {
           "status": "pass",
@@ -111,7 +112,7 @@
         "uncertain": false,
         "source": {
           "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.07%3A_Electron_Configurations_and_the_Periodic_Table",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "LibreTexts Chemistry"
         },
         "verification": {
@@ -132,7 +133,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Element-Classification",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -146,7 +147,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Physical-Description",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -160,7 +161,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Melting-Point",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -174,7 +175,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Boiling-Point",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -188,7 +189,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Density",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -204,7 +205,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -218,7 +219,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -235,26 +236,12 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
               "status": "pass",
               "recordId": "Ar.isotopes.0.abundance"
-            }
-          },
-          "halfLife": {
-            "value": "Stable",
-            "unit": null,
-            "uncertain": false,
-            "source": {
-              "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
-              "via": "IAEA Atomic Mass Data Center"
-            },
-            "verification": {
-              "status": "pass",
-              "recordId": "Ar.isotopes.0.halfLife"
             }
           }
         },
@@ -265,7 +252,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -279,7 +266,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -296,7 +283,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -310,7 +297,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -326,7 +313,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -340,7 +327,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -357,7 +344,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Isotope-Mass-and-Abundance",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IUPAC CIAAW"
             },
             "verification": {
@@ -371,7 +358,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -389,7 +376,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -409,7 +396,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -430,7 +417,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -454,7 +441,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Atomic_and_Molecular_Properties/A1%3A_Atomic_Electron_Configurations",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -485,12 +472,12 @@
           }
         },
         {
-          "value": "Argon is used as an inert gas shield for arc welding and cutting.",
+          "value": "Welders use argon to protect their weld area.",
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-            "retrieved": "2026-11-14",
+            "retrieved": "2026-12-29",
             "via": "Los Alamos National Laboratory"
           },
           "verification": {
@@ -499,12 +486,12 @@
           }
         },
         {
-          "value": "Argon is used as a protective atmosphere for growing silicon and germanium crystals.",
+          "value": "Healthcare professionals use argon lasers to treat retina issues in eyes.",
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-            "retrieved": "2026-11-14",
+            "retrieved": "2026-12-29",
             "via": "Los Alamos National Laboratory"
           },
           "verification": {
@@ -513,13 +500,13 @@
           }
         },
         {
-          "value": "Argon is used to fill tubes such as photo tubes and glow tubes.",
+          "value": "Argon is used to form inert atmospheres for processes including growing semiconductor crystals.",
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
+            "retrieved": "2026-12-29",
+            "via": "Jefferson Lab"
           },
           "verification": {
             "status": "pass",
@@ -555,20 +542,6 @@
             "verification": {
               "status": "pass",
               "recordId": "Ar.discovery.story.1"
-            }
-          },
-          {
-            "value": "In 1785, Cavendish suspected that argon was present in air.",
-            "unit": null,
-            "uncertain": false,
-            "source": {
-              "url": "https://pubchem.ncbi.nlm.nih.gov/element/18#section=History",
-              "retrieved": "2026-11-14",
-              "via": "Los Alamos National Laboratory"
-            },
-            "verification": {
-              "status": "pass",
-              "recordId": "Ar.discovery.story.2"
             }
           }
         ],

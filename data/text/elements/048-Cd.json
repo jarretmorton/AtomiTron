@@ -17,20 +17,6 @@
         }
       },
       {
-        "value": "The name comes from the Latin word cadmia and the Greek word kadmeia, the ancient name for calamine, which is zinc carbonate.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/48#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Cd.discovery.story.1"
-        }
-      },
-      {
         "value": "While studying calamine, Strohmeyer noticed that some samples glowed with a yellow color when heated, while other samples did not.",
         "unit": null,
         "uncertain": false,
@@ -38,6 +24,20 @@
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/48#section=History",
           "retrieved": "2026-11-14",
           "via": "Jefferson Lab"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Cd.discovery.story.1"
+        }
+      },
+      {
+        "value": "Stromeyer called the new element cadmium, after kadmeia, the Greek word for calamine.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/48#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
         },
         "verification": {
           "status": "pass",
@@ -102,20 +102,6 @@
         "status": "pass",
         "recordId": "Cd.uses.2"
       }
-    },
-    {
-      "value": "Cadmium compounds are used in the phosphors of black and white televisions and in blue and green phosphors for color TV tubes.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/48#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Cd.uses.3"
-      }
     }
   ],
   "records": [
@@ -168,28 +154,6 @@
       "subject": {
         "entity": "element:Cd",
         "field": "/discovery/story/1"
-      },
-      "method": "agent",
-      "claimedValue": "The name comes from the Latin word cadmia and the Greek word kadmeia, the ancient name for calamine, which is zinc carbonate.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/48#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin word cadmia, Greek kadmeia - the ancient name for calamine, zinc carbonate.",
-      "evidence": "From the Latin word cadmia, Greek kadmeia - the ancient name for calamine, zinc carbonate.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Cd.discovery.story.2",
-      "subject": {
-        "entity": "element:Cd",
-        "field": "/discovery/story/2"
       },
       "method": "agent",
       "claimedValue": "While studying calamine, Strohmeyer noticed that some samples glowed with a yellow color when heated, while other samples did not.",
@@ -274,26 +238,26 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Cd.uses.3",
+      "id": "Cd.discovery.story.2",
       "subject": {
         "entity": "element:Cd",
-        "field": "/uses/3"
+        "field": "/discovery/story/2"
       },
       "method": "agent",
-      "claimedValue": "Cadmium compounds are used in the phosphors of black and white televisions and in blue and green phosphors for color TV tubes.",
+      "claimedValue": "Stromeyer called the new element cadmium, after kadmeia, the Greek word for calamine.",
       "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/48#section=Uses",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/48#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Cadmium compounds are used in black and white television phosphors and in blue and green phosphors for color TV tubes.",
-      "evidence": "Cadmium compounds are used in black and white television phosphors and in blue and green phosphors for color TV tubes.",
+      "retrievedValue": "He called it cadmium, after the Greek word for calamine—kadmeia.",
+      "evidence": "He called it cadmium, after the Greek word for calamine—kadmeia.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

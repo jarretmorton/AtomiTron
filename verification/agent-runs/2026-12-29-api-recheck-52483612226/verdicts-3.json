@@ -1,0 +1,672 @@
+{
+  "claims": {
+    "H.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage lists many uses of hydrogen but never mentions filling balloons."
+    },
+    "H.uses.2": {
+      "verdict": "supported",
+      "excerpt": "Hydrogen fuel cells are a new and developing technology that will generate great amounts of electricity without harmful waste."
+    },
+    "He.story.0": {
+      "verdict": "supported",
+      "excerpt": "Lockyer named the element helium after the Greek word for the sun, helios."
+    },
+    "He.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says only Lockyer named the element and never mentions Frankland."
+    },
+    "He.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says MRI machines need helium but never says liquid helium, so 'liquid' is an added detail."
+    },
+    "Li.story.0": {
+      "verdict": "supported",
+      "excerpt": "Berzelius named the element lithium, from the Greek word lithos, meaning \"stone,\""
+    },
+    "Li.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions rechargeable lithium-ion batteries but never mentions lithium compounds being used in dry cells or storage batteries."
+    },
+    "Be.uses.1": {
+      "verdict": "supported",
+      "excerpt": "The alloy beryllium copper is used for springs, electrical contacts, spot-welding electrodes, and non-sparking tools."
+    },
+    "Be.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says beryllium alloys are used in windshield frames and braking discs of cars, not the space shuttle."
+    },
+    "Be.uses.3": {
+      "verdict": "supported",
+      "excerpt": "It is used in computer parts, gyroscopes and other aircraft components, space-telescope mirrors, and a variety of other instruments."
+    },
+    "B.uses.1": {
+      "verdict": "supported",
+      "excerpt": "boron compounds help create borosilicate glass, known for its heat resistance"
+    },
+    "N.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says only that Rutherford isolated nitrogen from air and suggested it was a new element; it never mentions carbon dioxide, and it credits the oxygen-removal and burning/life findings to Scheele, Cavendish and Priestley rather than Rutherford."
+    },
+    "O.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage covers commercial uses of oxygen and never mentions plants or animals relying on oxygen for respiration."
+    },
+    "O.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage only says oxygen is used 'for treatment of respiratory ailments' and says nothing about hospitals, prescribing, or how often it is used."
+    },
+    "Ne.story.1": {
+      "verdict": "supported",
+      "excerpt": "In 1898, during a six-week period, British chemists William Ramsay and Morris Travers discovered three noble gases"
+    },
+    "Ne.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "In 1898, during a six-week period, British chemists William Ramsay and Morris Travers discovered three noble gases"
+    },
+    "Ne.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions lightning arresters but never mentions TV tubes."
+    },
+    "Al.story.0": {
+      "verdict": "supported",
+      "excerpt": "The name aluminum comes from the Latin word alumen, which refers to alum, a type of aluminum sulfate."
+    },
+    "Al.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage lists aircraft and rocket frames as key examples of uses for aluminum, which is usually but not always alloyed, and never says alloys are important to the construction of 'modern' aircraft and rockets."
+    },
+    "P.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions the Greek word phosphoros or the planet Venus; it only says Brand named the substance phosphorus mirabilis, meaning \"miraculous light-bearer.\""
+    },
+    "P.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention phosphates being used to make special glasses or glass for sodium lamps."
+    },
+    "S.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "Sulfur, with its unappealing rotten-egg smell, has been known to humankind for thousands of years."
+    },
+    "S.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions fertilizers in general but never says 'phosphatic' fertilizers."
+    },
+    "S.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage describes vulcanizing rubber with sulfur but does not specify 'natural' rubber."
+    },
+    "S.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions paper but says nothing about sulfite paper."
+    },
+    "Ar.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says Cavendish found a third gas he could not identify, not that he suspected it was argon."
+    },
+    "Ar.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says welders use argon to protect their weld area but does not mention arc welding, cutting, or an inert gas shield."
+    },
+    "Ar.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention growing silicon or germanium crystals."
+    },
+    "Ar.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions incandescent light bulbs but not photo tubes or glow tubes."
+    },
+    "K.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says 95% of potassium production is for fertilizer but never mentions potash, so linking it to potash demand needs outside knowledge."
+    },
+    "Ca.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says the Romans used lime and called it calx (not that they made it), and it dates the element's discovery to Lavoisier in 1789, giving 1808 as the year Davy isolated calcium."
+    },
+    "Sc.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage says scandium is added to mercury vapor lamps to make sunlight-like light, but it doesn't mention scandium iodide or that this matters for indoor or night-time color TV."
+    },
+    "Ti.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says the name comes from the Titans of Greek mythology, who lived beneath the earth; it does not mention Latin or describe the Titans as the first sons of the Earth."
+    },
+    "V.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions corrosion-resistant vanadium steel used in tools, but it never mentions high-speed tool steels."
+    },
+    "Cr.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions leather tanning, stainless steel and shiny finishes, but says nothing about chromium coloring glass emerald green."
+    },
+    "Mn.story.1": {
+      "verdict": "supported",
+      "excerpt": "Johan Gahn purified manganese for the first time in 1774, proving that manganese was indeed its own element."
+    },
+    "Mn.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says only that alkaline batteries use manganese and does not mention manganese dioxide or dry cells."
+    },
+    "Fe.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions the Bible or the Old Testament."
+    },
+    "Ni.uses.3": {
+      "verdict": "supported",
+      "excerpt": "Nickel is extensively used for making stainless steel and other corrosion-resistant alloys."
+    },
+    "Ga.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says Gallia means Gaul, a region that once included France, not France itself, and it never mentions the Latin gallus or a link to the name Lecoq."
+    },
+    "Ge.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage says germanium is used in camera lenses and microscopes, but it never mentions wide-angle lenses or microscope objectives, so the claim adds detail the passage doesn't give."
+    },
+    "As.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions bronzing as a use of arsenic."
+    },
+    "Se.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage lists uses such as solar cells, glass, photography, livestock feed and drug production, but never mentions xerography or copying documents."
+    },
+    "Br.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says the name comes from the Latin for \"stench\" and never mentions a Greek word or \"bromos\"."
+    },
+    "Br.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage lists dyes and sanitizers among bromine's uses but not medicines; it only says bromide salts remain useful in antiepileptics, which is a narrower statement about a different substance."
+    },
+    "Kr.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions the origin of krypton's name or the Greek word kryptos."
+    },
+    "Kr.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says the evaporation removed 'all its components' and does not say the liquid air had 'nearly' boiled away, so the claim changes the detail."
+    },
+    "Kr.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "In 1898, chemists William Ramsay and Morris Travers evaporated liquid air, removing all its components. The residue that was left was the noble gas, krypton."
+    },
+    "Rb.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "In 1861, rubidium was discovered by two famed German scientists"
+    },
+    "Rb.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions photocells."
+    },
+    "Rb.uses.2": {
+      "verdict": "supported",
+      "excerpt": "Rubidium can also be used to make special types of glass"
+    },
+    "Sr.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage gives no 1790 date and does not mention strontianite or barium minerals; it only says Crawford recognized that an ore from the Strontian mines behaved differently."
+    },
+    "Sr.uses.3": {
+      "verdict": "supported",
+      "excerpt": "Strontium chloride is also used in toothpaste for sensitive teeth and in refining zinc."
+    },
+    "Y.uses.3": {
+      "verdict": "supported",
+      "excerpt": "Yttrium aluminum garnet is used to make artificial diamonds, and it's also used in lasers."
+    },
+    "Zr.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions zirconium oxide, zircon, or any use as a gem material."
+    },
+    "Nb.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says niobium is 'also used for jewelry' but does not say it is commonly used for it, and it calls steel production the primary use."
+    },
+    "Nb.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage says niobium is added to steel to make it easier to weld, but it never mentions arc-welding rods or stainless steel."
+    },
+    "Tc.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage gives the Greek word as \"teknet\", not \"technetos\", so the claim's word does not match the passage."
+    },
+    "Tc.story.2": {
+      "verdict": "supported",
+      "excerpt": "Because technetium was the first artificially produced element"
+    },
+    "Rh.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions jewelry; it lists catalytic converters, glass coating, chemical catalysts and menthol production."
+    },
+    "Rh.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention rhodium being alloyed with platinum or palladium, or being used to harden them."
+    },
+    "Pd.story.2": {
+      "verdict": "supported",
+      "excerpt": "Wollaston named the element after the recently discovered asteroid—Pallas"
+    },
+    "Ag.story.1": {
+      "verdict": "supported",
+      "excerpt": "Humans have been fascinated by silver since prehistoric times."
+    },
+    "Ag.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "Humans have been fascinated by silver since prehistoric times."
+    },
+    "Ag.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says sterling silver is used in jewelry but never mentions silverware."
+    },
+    "Cd.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage gives only the Greek word kadmeia for calamine; it does not mention the Latin word cadmia or say that calamine is zinc carbonate."
+    },
+    "Cd.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions rechargeable batteries and electroplating but says nothing about phosphors or television tubes."
+    },
+    "Sn.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "Around 3500 BCE, metalworkers in what is now Turkey discovered that adding tin to copper created a stronger metal—bronze."
+    },
+    "I.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "It was discovered in 1811 by Bernard Courtois, a French chemist"
+    },
+    "I.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage describes medical uses of iodine itself (antiseptic, radioactive imaging) but never mentions iodine compounds or calls them 'very useful' in medicine."
+    },
+    "Xe.discoveryYear": {
+      "verdict": "not_supported",
+      "reason": "The passage gives 1898 for the collection of neon, argon and krypton, and describes xenon being collected afterward without giving a year for that event."
+    },
+    "Xe.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention electron tubes among xenon's uses."
+    },
+    "Cs.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says caesius means bluish gray, not sky blue."
+    },
+    "Cs.discoveryYear": {
+      "verdict": "not_supported",
+      "reason": "The passage gives no discovery year of 1860 and says cesium was first isolated in 1882."
+    },
+    "Cs.uses.1": {
+      "verdict": "supported",
+      "excerpt": "Cesium metal is used in photoelectric cells"
+    },
+    "Ba.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions where the name barium comes from, the Greek word barys, or the meaning 'heavy'."
+    },
+    "Ba.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage gives 1772, not 1774, says Scheele determined baryte contained a new element, and never mentions baryta or lime."
+    },
+    "Ce.story.0": {
+      "verdict": "supported",
+      "excerpt": "Berzelius and Hisinger named the new element cerium, after Ceres, a recently discovered asteroid"
+    },
+    "Nd.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says Mosander named the supposed elements lanthanum and didymium but gives no reason for the name, so the twin-brother explanation is not stated."
+    },
+    "Nd.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The uses passage says neodymium mixed with praseodymium is used in glasses that protect welders' eyes, but it never mentions didymium or coloring glass."
+    },
+    "Nd.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage says neodymium is often used in lasers but does not say that glass containing neodymium serves as a laser material."
+    },
+    "Pm.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says Prometheus stole fire 'from the gods', not 'from heaven', so the claim changes a detail."
+    },
+    "Pm.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions glowing paint but says nothing about phosphors, signs, signals or dependability."
+    },
+    "Pm.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention beta radiation or thickness gauges."
+    },
+    "Sm.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says Hollywood uses samarium in lights for movie sets, but it never mentions carbon-arc lighting or other rare earth elements."
+    },
+    "Sm.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention samarium oxide, optical glass or absorbing infrared."
+    },
+    "Dy.story.0": {
+      "verdict": "supported",
+      "excerpt": "he chose to name the element dysprosium, which comes from the Greek word dysprositos, meaning hard to get."
+    },
+    "Dy.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions dysprosium's use in nuclear reactors for absorbing neutrons but says nothing about a dysprosium oxide and nickel cement or cooling reactor rods."
+    },
+    "Dy.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention dysprosium-cadmium chalcogenides or infrared radiation sources for studying chemical reactions."
+    },
+    "Ho.story.0": {
+      "verdict": "supported",
+      "excerpt": "Cleve named the new element holmium, after the Latin word for Stockholm, Holmia"
+    },
+    "Tm.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says thule is the Latin word for Scandinavia; it does not say it is the earliest name for Scandinavia."
+    },
+    "Tm.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention ferrites, ceramic magnetic materials or microwave equipment."
+    },
+    "Tm.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions thulium added to yttrium aluminum garnet for surgical lasers, not doping fiber lasers."
+    },
+    "Yb.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says only that ytterbium has been used as a radiation source in commercial X-ray machines; it does not mention an isotope, portable machines, or places where electricity is unavailable."
+    },
+    "Lu.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions use in oil refining but never mentions stable forms, catalysts, hydrogenation or polymerization."
+    },
+    "Lu.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says researchers have found 'few uses' and lists several, so 'almost no other commercial uses' overstates the scarcity and adds a 'commercial' detail the passage doesn't give."
+    },
+    "Hf.uses.1": {
+      "verdict": "supported",
+      "excerpt": "Hafnium also gets used in gas-filled and incandescent lamps."
+    },
+    "Ta.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions tantalum oxide, glass or camera lenses; it only says tantalum is used in electronic components for cameras."
+    },
+    "Re.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention filaments, mass spectrographs or ion gauges; it lists only turbine blades, fossil-fuel refining and experimental cancer treatments."
+    },
+    "Re.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention electrical contacts as a use of rhenium."
+    },
+    "Os.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says osmium alloys are used in high-wear applications such as fountain pen tips and electrical contacts, but never says they are made with other platinum group metals or that they are very hard."
+    },
+    "Ir.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions only coating optical lenses and reducing scratches on lenses, not electrical contacts."
+    },
+    "Pt.uses.2": {
+      "verdict": "supported",
+      "excerpt": "Platinum is an incredibly versatile metal used in everything from jewelry and dental crowns to cutting-edge technology."
+    },
+    "Au.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage says gold 'reflects heat well' but never mentions infrared, so calling it an infrared reflector adds a specific detail that needs outside knowledge."
+    },
+    "Tl.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says Lamy alone was the first to purify thallium in 1862, not that Crookes and Lamy both isolated it then."
+    },
+    "Tl.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention thallium sulfide, infrared light, electrical conductivity or photocells."
+    },
+    "Tl.uses.2": {
+      "verdict": "supported",
+      "excerpt": "Thallium oxide is used to make a special glass with a high refractive index"
+    },
+    "Pb.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage describes lead's long history of use but never mentions Exodus."
+    },
+    "Pb.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions lead crystal glass but says nothing about lead oxide or flint glass."
+    },
+    "Bi.story.1": {
+      "verdict": "supported",
+      "excerpt": "Still, bismuth would continue to be confused with both lead and tin until modern analytical methods became available."
+    },
+    "Bi.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage names him 'Claude François Geoffroy' and never calls him 'the Younger', so the claim adds a name detail the passage does not give."
+    },
+    "Bi.uses.3": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions only bismuth subsalicylate in medicine and says nothing about bismuth subnitrate or subcarbonate."
+    },
+    "Po.story.1": {
+      "verdict": "supported",
+      "excerpt": "They opted to name element 84 polonium after Marie Curie's homeland, Poland"
+    },
+    "Po.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says polonium-210 was used as a heat source in moon rovers and satellites to prevent freezing; it does not mention thermoelectric power or a lightweight heat source."
+    },
+    "At.story.0": {
+      "verdict": "supported",
+      "excerpt": "They chose the name astatine for their discovery, inspired by the Greek word astatos, meaning \"unstable.\""
+    },
+    "At.story.1": {
+      "verdict": "supported",
+      "excerpt": "In 1940, D.R. Corson, K.R. MacKenzie, and Emilio Segrè were able to create element 85 in a particle accelerator"
+    },
+    "At.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "In 1940, D.R. Corson, K.R. MacKenzie, and Emilio Segrè were able to create element 85 in a particle accelerator"
+    },
+    "Rn.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage never explains where the name radon comes from or mentions any link between the name and radium."
+    },
+    "Rn.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says hospitals once tried implanting radon tubes into tumors but that these methods have been replaced, and it never says any hospitals still produce radon."
+    },
+    "Fr.story.2": {
+      "verdict": "supported",
+      "excerpt": "its discovery proved extremely elusive until 1939. Marguerite Perey, of the Curie Institute in Paris (where she had been mentored by Marie Curie), identified francium"
+    },
+    "Ra.story.2": {
+      "verdict": "supported",
+      "excerpt": "In 1911, Marie Curie and French chemist André-Louis Debierne isolated pure radium metal"
+    },
+    "Ac.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says Giesel took up Debierne's work and was the first to isolate actinium; it does not say he discovered it independently in 1902."
+    },
+    "Ac.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage names only the Greek word aktinos as the origin and never mentions aktis."
+    },
+    "Ac.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "First discovered in 1899 by French chemist Andre-Louis Debierne"
+    },
+    "Th.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage lists mantles for gas and kerosene lamps as one of many former uses, but never calls it the main use and never mentions 'Welsbach' or 'portable' gaslights."
+    },
+    "Pa.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says protactinium is used only in basic research because it is scarce, and also mentions dating marine sediments, so the claim's broader framing of 'no practical uses' and the added 'currently' go beyond what the passage states."
+    },
+    "U.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says uranium is used for x-ray targets to produce high-energy x-rays, but it never says the uranium is in metal form, so 'uranium metal' adds a detail the passage does not state."
+    },
+    "Np.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says neptunium was named for Neptune and mentions Roman gods, but it never says Neptune was named after the Roman god of the sea."
+    },
+    "Np.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage describes Fermi's possible claim and other failed experiments, but it never mentions many false reports or calls Fermi's the most significant."
+    },
+    "Pu.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions the name plutium or Seaborg's opinion of how the names sounded."
+    },
+    "Pu.uses.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says plutonium powers these instruments but says nothing about a particular form of plutonium, so the claim adds a detail the passage lacks."
+    },
+    "Pu.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention MOX fuel; it only says plutonium is a key material for nuclear reactors and nuclear power."
+    },
+    "Pu.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions only 'some medical equipment' and says nothing about pacemakers or replacement by lithium-based cells."
+    },
+    "Am.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says americium was named by analogy with europium and because it was first produced in the United States, not after the continent of North America."
+    },
+    "Am.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage does not mention any announcement on a children's radio show or The Quiz Kids, and it does not mention curium."
+    },
+    "Am.uses.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says americium is a gamma-ray source used in the creation of flat glass, but it does not say it measures glass thickness."
+    },
+    "Cm.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage never says curium was the third transuranium element; it only mentions it was made by bombarding the newly discovered element plutonium."
+    },
+    "Bk.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "The first known discovery of berkelium happened in 1949 at the University of California, Berkeley."
+    },
+    "Es.story.1": {
+      "verdict": "supported",
+      "excerpt": "It was named Einsteinium in honor of Albert Einstein."
+    },
+    "Fm.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage does not say Fermi was Italian or a Nobel Laureate."
+    },
+    "Fm.story.2": {
+      "verdict": "supported",
+      "excerpt": "They named the element Fermium in honor of the recently deceased Enrico Fermi, who developed the first artificial self-sustained nuclear reactor."
+    },
+    "Fm.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says fermium has no applications beyond basic scientific research but does not say this research expands knowledge of the rest of the periodic table."
+    },
+    "Md.story.1": {
+      "verdict": "supported",
+      "excerpt": "the new element would be named after Dmitri Mendeleev, the father of the periodic table"
+    },
+    "Md.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says seventeen atoms of mendelevium-256 were produced, but it never says the element was made one atom at a time."
+    },
+    "Md.uses.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says only that mendelevium is used for basic scientific research; it does not mention a particular form or studies of its chemistry in aqueous solution."
+    },
+    "No.story.0": {
+      "verdict": "supported",
+      "excerpt": "The element was originally named for Alfred Nobel, a Swedish chemist, engineer, inventor, businessman, and philanthropist."
+    },
+    "No.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage mentions only a 1958 Berkeley claim, with no April date or team names, and says the US experiments were clouded by misinterpretations while the IUPAC credited the Russian team with the discovery."
+    },
+    "Lr.story.1": {
+      "verdict": "supported",
+      "excerpt": "It is named after Ernest Lawrence, the inventor of the cyclotron particle accelerator."
+    },
+    "Db.story.2": {
+      "verdict": "supported",
+      "excerpt": "the element should be named dubnium after Dubna, Russia, where JINR is located."
+    },
+    "Sg.story.1": {
+      "verdict": "supported",
+      "excerpt": "The team named the element after Glenn Seaborg, an American chemist"
+    },
+    "Hs.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says hassium's name was inspired by Hesse, the state where GSI is located, but it never mentions a Latin word \"Hassias\" or the spelling \"Hess.\""
+    },
+    "Mt.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says the bombardment caused fusion that produced meitnerium-266, but it never says the experiment showed or demonstrated that fusion could be used to make new heavy nuclei."
+    },
+    "Ds.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "In 1994, scientists at the GSI Heimholtz Centre for Heavy Ion Research bombarded a lead-208 target with nickel-62 nuclei, creating four atoms"
+    },
+    "Rg.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "In 1994, a team of 13 physicists at the GSI Helmholtz Centre for Heavy Ion Research in Darmstadt, Germany, succeeded in making"
+    },
+    "Nh.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says Nihon is one of two Japanese words for Japan, but it never says the name means 'the Land of Rising Sun'."
+    },
+    "Nh.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says a team from the Japanese research institute Riken named the element, but it never mentions the Nishina Center for Accelerator-Based Science."
+    },
+    "Fl.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage says the element is named after the Flerov Laboratory of Nuclear Reactions, with its founder Georgy Flerov given only as an alternative 'according to some', so naming only the physicist presents part of the answer as the whole."
+    },
+    "Fl.story.2": {
+      "verdict": "supported",
+      "excerpt": "But in 2012, the International Union of Pure and Applied Chemistry (IUPAC) accepted the name flerovium in honor of JINR's founder."
+    },
+    "Mc.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says it was named for the ancient land of Moscovia (present-day Russia), not the Moscow region of Russia."
+    },
+    "Mc.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage names only JINR and Lawrence Livermore National Laboratory and does not mention Oak Ridge National Laboratory or Vanderbilt University."
+    },
+    "Mc.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says moscovium's existence was certified in 2016 but gives no year for the naming and never mentions the symbol Mc."
+    },
+    "Lv.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says JINR, GSI and LLNL researchers were all working on the element and that LLNL scientists created it; it never says Russian scientists first reported it or mentions Dubna."
+    },
+    "Lv.story.1": {
+      "verdict": "supported",
+      "excerpt": "Livermorium was first called ununhexium (Uuh), based on the Latin roots for its atomic number."
+    },
+    "Lv.story.2": {
+      "verdict": "not_supported",
+      "reason": "The passage says the name was chosen in 2012 but does not say IUPAC adopted it."
+    },
+    "Lv.discoveryYear": {
+      "verdict": "supported",
+      "excerpt": "it wasn't until 2000 that scientists actually created the element"
+    },
+    "Og.story.0": {
+      "verdict": "not_supported",
+      "reason": "The passage says JINR in Russia and Lawrence Livermore discovered oganesson in 2015, but it never says who proposed the name and does not mention Dubna."
+    },
+    "Og.story.1": {
+      "verdict": "not_supported",
+      "reason": "The passage never mentions the name honoring Yuri Oganessian or his contributions to transactinoid research."
+    }
+  }
+}

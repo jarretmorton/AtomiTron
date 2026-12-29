@@ -85,8 +85,10 @@ def concept_claims() -> tuple[list[dict], list[dict]]:
 
 
 def resolve_symbols(argv: list[str]) -> list[str]:
-    """Symbols as given, or "remaining": every verified element that has no
+    """Symbols as given, "all", or "remaining": every verified element that has no
     history and uses text yet (no data/text/elements file)."""
+    if argv == ["all"]:
+        return [p.stem.split("-", 1)[1] for p in sorted((ROOT / "data" / "verified" / "elements").glob("*.json"))]
     if argv != ["remaining"]:
         return argv or ["H", "C", "N", "O", "Na", "Mg", "Cl", "Fe", "Cu", "Au"]
     done = {p.stem.split("-", 1)[1] for p in (ROOT / "data" / "text" / "elements").glob("*.json")}

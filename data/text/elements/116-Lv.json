@@ -3,12 +3,12 @@
   "discovery": {
     "story": [
       {
-        "value": "Livermorium was first reported in 2000 by Russian scientists from the Joint Institute for Nuclear Research in Dubna.",
+        "value": "Livermorium's former name was ununhexium.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -17,12 +17,12 @@
         }
       },
       {
-        "value": "Livermorium's former name was ununhexium.",
+        "value": "The name livermorium was chosen in 2012 to honor the Lawrence Livermore National Laboratory scientists for their dedicated work on superheavy metals.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -31,12 +31,12 @@
         }
       },
       {
-        "value": "The name livermorium was adopted by IUPAC in 2012.",
+        "value": "Livermorium was officially recognized as an element in 2011.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -51,7 +51,7 @@
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -88,16 +88,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It was first reported by Russian scientists from Dubna (Joint Institute for Nuclear Research) in 2000.",
-      "evidence": "It was first reported by Russian scientists from Dubna (Joint Institute for Nuclear Research) in 2000.",
+      "retrievedValue": "it wasn't until 2000 that scientists actually created the element",
+      "evidence": "it wasn't until 2000 that scientists actually created the element",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Lv.discovery.story.0",
@@ -106,64 +106,20 @@
         "field": "/discovery/story/0"
       },
       "method": "agent",
-      "claimedValue": "Livermorium was first reported in 2000 by Russian scientists from the Joint Institute for Nuclear Research in Dubna.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It was first reported by Russian scientists from Dubna (Joint Institute for Nuclear Research) in 2000.",
-      "evidence": "It was first reported by Russian scientists from Dubna (Joint Institute for Nuclear Research) in 2000.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Lv.discovery.story.1",
-      "subject": {
-        "entity": "element:Lv",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
       "claimedValue": "Livermorium's former name was ununhexium.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Its former name was ununhexium",
-      "evidence": "Its former name was ununhexium",
+      "retrievedValue": "Livermorium was first called ununhexium (Uuh), based on the Latin roots for its atomic number.",
+      "evidence": "Livermorium was first called ununhexium (Uuh), based on the Latin roots for its atomic number.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Lv.discovery.story.2",
-      "subject": {
-        "entity": "element:Lv",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "The name livermorium was adopted by IUPAC in 2012.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "the name Livermorium name was adopted by IUPAC on May 31, 2012.",
-      "evidence": "the name Livermorium name was adopted by IUPAC on May 31, 2012.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Lv.uses.0",
@@ -186,6 +142,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Lv.discovery.story.1",
+      "subject": {
+        "entity": "element:Lv",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "The name livermorium was chosen in 2012 to honor the Lawrence Livermore National Laboratory scientists for their dedicated work on superheavy metals.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "The name Livermorium was chosen in 2012, to honor the Lawrence Livermore National Laboratory scientists for their dedicated work on superheavy metals.",
+      "evidence": "The name Livermorium was chosen in 2012, to honor the Lawrence Livermore National Laboratory scientists for their dedicated work on superheavy metals.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Lv.discovery.story.2",
+      "subject": {
+        "entity": "element:Lv",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Livermorium was officially recognized as an element in 2011.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/116#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "not until 2011 that the element was officially recognized!",
+      "evidence": "not until 2011 that the element was officially recognized!",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

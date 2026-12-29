@@ -89,6 +89,21 @@ def normalize_configuration(text: str) -> str | None:
     return " ".join(parts)
 
 
+def abbreviate_configuration(text: str) -> str | None:
+    """'1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p3' -> '[Ar] 3d10 4s2 4p3': the largest
+    noble-gas core below the element itself, then the rest shell by shell.
+    Text that already has a core keeps it."""
+    normalized, occ = normalize_configuration(text), parse_configuration(text)
+    if normalized is None or occ is None or normalized.startswith("["):
+        return normalized
+    for name in reversed(CORES):
+        core = parse_configuration(CORES[name]) or {}
+        if electron_count(core) < electron_count(occ) and all(occ.get(k) == v for k, v in core.items()):
+            rest = [p for p in normalized.split() if p[:2] not in core]
+            return " ".join([f"[{name}]", *rest])
+    return normalized
+
+
 def source_order_configuration(text: str) -> str | None:
     """'[Kr]5s24d2' -> '[Kr] 5s2 4d2': the same subshells in the order the
     source lists them, spaced out, without markers such as '(predicted)'.

@@ -17,12 +17,12 @@
         }
       },
       {
-        "value": "Fermium is named after the Italian physicist and Nobel Laureate Enrico Fermi.",
+        "value": "The Berkeley team named the element in honor of Enrico Fermi, the developer of the first artificial self-sustained nuclear reactor.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -31,12 +31,12 @@
         }
       },
       {
-        "value": "The Berkeley team named the element in honor of Enrico Fermi, the developer of the first artificial self-sustained nuclear reactor.",
+        "value": "The Berkeley team's discovery was recognized as coming first, and they got to name the new element.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -73,20 +73,6 @@
       "verification": {
         "status": "pass",
         "recordId": "Fm.uses.0"
-      }
-    },
-    {
-      "value": "Fermium is currently used only in basic scientific research that expands knowledge of the rest of the periodic table.",
-      "unit": null,
-      "uncertain": false,
-      "source": {
-        "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
-      },
-      "verification": {
-        "status": "pass",
-        "recordId": "Fm.uses.1"
       }
     }
   ],
@@ -142,42 +128,20 @@
         "field": "/discovery/story/1"
       },
       "method": "agent",
-      "claimedValue": "Fermium is named after the Italian physicist and Nobel Laureate Enrico Fermi.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "is named after the Italian physicist and Nobel Laureate Enrico Fermi",
-      "evidence": "is named after the Italian physicist and Nobel Laureate Enrico Fermi",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Fm.discovery.story.2",
-      "subject": {
-        "entity": "element:Fm",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
       "claimedValue": "The Berkeley team named the element in honor of Enrico Fermi, the developer of the first artificial self-sustained nuclear reactor.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "the prerogative to name the new element in honor of the recently deceased Enrico Fermi, the developer of the first artificial self-sustained nuclear reactor",
-      "evidence": "the prerogative to name the new element in honor of the recently deceased Enrico Fermi, the developer of the first artificial self-sustained nuclear reactor",
+      "retrievedValue": "They named the element Fermium in honor of the recently deceased Enrico Fermi, who developed the first artificial self-sustained nuclear reactor.",
+      "evidence": "They named the element Fermium in honor of the recently deceased Enrico Fermi, who developed the first artificial self-sustained nuclear reactor.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Fm.uses.0",
@@ -202,26 +166,26 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Fm.uses.1",
+      "id": "Fm.discovery.story.2",
       "subject": {
         "entity": "element:Fm",
-        "field": "/uses/1"
+        "field": "/discovery/story/2"
       },
       "method": "agent",
-      "claimedValue": "Fermium is currently used only in basic scientific research that expands knowledge of the rest of the periodic table.",
+      "claimedValue": "The Berkeley team's discovery was recognized as coming first, and they got to name the new element.",
       "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Uses",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "there are currently no uses for it outside of basic scientific research that expands knowledge of the rest of the periodic table",
-      "evidence": "there are currently no uses for it outside of basic scientific research that expands knowledge of the rest of the periodic table",
+      "retrievedValue": "However, the historical precedence of the Berkeley team discovery was recognized and they got to name the new element.",
+      "evidence": "However, the historical precedence of the Berkeley team discovery was recognized and they got to name the new element.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

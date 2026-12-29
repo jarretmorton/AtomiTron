@@ -16,7 +16,7 @@
       "retrievedValue": 47,
       "evidence": "RecordNumber 47",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Ag",
       "evidence": "Ag",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Silver",
       "evidence": "Silver",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 5,
       "evidence": "5",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 11,
       "evidence": "11",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -130,7 +130,7 @@
       "retrievedValue": 107.8682,
       "evidence": "107.8682(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -150,7 +150,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=Atomic-Weight",
           "upstream": "Los Alamos National Laboratory",
-          "value": "107.9"
+          "value": "107.86822"
         }
       ]
     },
@@ -166,9 +166,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Kr] 4d10 5s1",
-      "evidence": "[Kr]5s14d10",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1 4d10",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +197,7 @@
       "retrievedValue": 1.93,
       "evidence": "1.93 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -219,7 +219,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -240,7 +240,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -262,7 +262,7 @@
       "retrievedValue": 961.78,
       "evidence": "1234.93 K (961.78°C or 1763.20°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -275,7 +275,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=Melting-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "961.78°C"
+          "value": "1234.93 K (961.78 °C, 1763.204 °F)"
         }
       ]
     },
@@ -293,7 +293,7 @@
       "retrievedValue": 2162.0,
       "evidence": "2435 K (2162°C or 3924°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -306,7 +306,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "2162°C"
+          "value": "2435 K (2161.85 °C, 3923.33 °F)"
         }
       ]
     },
@@ -324,7 +324,7 @@
       "retrievedValue": 10.501,
       "evidence": "10.501 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -346,7 +346,7 @@
       "retrievedValue": 107,
       "evidence": "107Ag",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -367,7 +367,7 @@
       "retrievedValue": 106.90509,
       "evidence": "106.905 09(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -395,7 +395,7 @@
       "retrievedValue": 0.51839,
       "evidence": "0.518 39(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -424,7 +424,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -445,7 +445,7 @@
       "retrievedValue": 109,
       "evidence": "109Ag",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -466,7 +466,7 @@
       "retrievedValue": 108.904756,
       "evidence": "108.904 756(9)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -494,7 +494,7 @@
       "retrievedValue": 0.48161,
       "evidence": "0.481 61(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -523,7 +523,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -542,7 +542,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 47,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -562,7 +562,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 47,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -582,7 +582,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 60,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -614,7 +614,7 @@
         1
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -628,28 +628,6 @@
           "value": "2, 8, 18, 18, 1"
         }
       ]
-    },
-    {
-      "id": "Ag.discovery.year",
-      "subject": {
-        "entity": "element:Ag",
-        "field": "/discovery/year"
-      },
-      "method": "agent",
-      "claimedValue": "Ancient",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Silver has been known since ancient times.",
-      "evidence": "Silver has been known since ancient times.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
       "id": "Ag.discovery.story.0",
@@ -684,44 +662,22 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Silver has been known since ancient times.",
-      "evidence": "Silver has been known since ancient times.",
+      "retrievedValue": "Humans have been fascinated by silver since prehistoric times.",
+      "evidence": "Humans have been fascinated by silver since prehistoric times.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Ag.uses.0",
       "subject": {
         "entity": "element:Ag",
         "field": "/uses/0"
-      },
-      "method": "agent",
-      "claimedValue": "Sterling silver is used for things such as jewelry and silverware.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Sterling silver is used for jewelry, silverware, etc. where appearance is paramount.",
-      "evidence": "Sterling silver is used for jewelry, silverware, etc. where appearance is paramount.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Ag.uses.1",
-      "subject": {
-        "entity": "element:Ag",
-        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Silver has been used to make coins, although today other metals are usually used instead.",
@@ -740,10 +696,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Ag.uses.2",
+      "id": "Ag.uses.1",
       "subject": {
         "entity": "element:Ag",
-        "field": "/uses/2"
+        "field": "/uses/1"
       },
       "method": "agent",
       "claimedValue": "Silver is sometimes used in making things such as electrical contacts and printed circuit boards.",
@@ -762,10 +718,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Ag.uses.3",
+      "id": "Ag.uses.2",
       "subject": {
         "entity": "element:Ag",
-        "field": "/uses/3"
+        "field": "/uses/2"
       },
       "method": "agent",
       "claimedValue": "Silver nitrate is used to make photographic films and papers.",
@@ -782,6 +738,28 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Ag.uses.3",
+      "subject": {
+        "entity": "element:Ag",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Silver is used on high-touch surfaces, such as door handles and medical equipment, to help reduce the spread of germs.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/47#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "silver is frequently used on high-touch surfaces—such as door handles, medical equipment, and even bank pens—to help reduce the spread of germs",
+      "evidence": "silver is frequently used on high-touch surfaces—such as door handles, medical equipment, and even bank pens—to help reduce the spread of germs",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

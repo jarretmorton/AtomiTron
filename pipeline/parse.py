@@ -146,6 +146,10 @@ _TEMPLATES = [
     re.compile(rf"(?P<c>{_VAL})°C"),
     # Los Alamos: '2400K(2100°C,3800°F)' (zero-width spaces already removed)
     re.compile(rf"(?P<k>{_VAL})K\((?P<c>{_VAL})°C,(?P<f>{_VAL})°F\)"),
+    # Los Alamos predictions, in kelvin only: '637–780 K' (marker already removed)
+    re.compile(rf"(?P<k>{_VAL}) K"),
+    # Los Alamos since PubChem's late-2026 update: '1090 K (816.85 °C, 1502.33 °F)'
+    re.compile(rf"(?P<k>{_VAL}) K \((?P<c>{_VAL}) °C, (?P<f>{_VAL}) °F\)"),
 ]
 
 
@@ -188,6 +192,14 @@ def _temp_value(s: str) -> TempValue | None:
     return TempValue(lo, hi, approx)
 
 
+def _kelvin_to_celsius(k: TempValue) -> TempValue:
+    """Exact: °C = K − 273.15. Decimal arithmetic, so 637 K is 363.85 °C."""
+    def one(n: Num) -> Num:
+        text = str(Decimal(n.text) - Decimal("273.15"))
+        return Num(float(text), text)
+    return TempValue(one(k.low), one(k.high), k.approx)
+
+
 def _fmt(v: float, places: int) -> str:
     return f"{v:.{places}f}"
 
@@ -208,18 +220,24 @@ def temperature(s: str) -> Temperature | None:
     """Parse a melting or boiling point string from Jefferson Lab or Los Alamos."""
     s = clean(s)
     marker = None
-    if m := re.search(r"\((predicted|extrapolated|estimated)\)$", s):
-        marker, s = m.group(1), s[: m.start()]
+    if m := re.search(r"\((predicted|extrapolated|estimated)\)$|, (predicted|extrapolated|estimated)$", s):
+        marker, s = m.group(1) or m.group(2), s[: m.start()]
+    s = re.sub(r"(?<=\d) ± (?=\d)", "±", s)
     qualifier = None
     if m := re.search(r"\(([a-z ]+)\)$", s):
         qualifier, s = m.group(1), s[: m.start()]
     for t in _TEMPLATES:
         if m := t.fullmatch(s):
             parts = m.groupdict()
-            c = _temp_value(parts["c"])
+            k = _temp_value(parts["k"]) if parts.get("k") else None
+            if parts.get("c"):
+                c = _temp_value(parts["c"])
+            elif k and marker:
+                c = _kelvin_to_celsius(k)  # only predictions are given in kelvin alone
+            else:
+                return None
             if c is None:
                 return None
-            k = _temp_value(parts["k"]) if parts.get("k") else None
             f = _temp_value(parts["f"]) if parts.get("f") else None
             if (parts.get("k") and k is None) or (parts.get("f") and f is None):
                 return None
@@ -268,15 +286,16 @@ def abundance(s: str) -> Num | tuple[Num, Num] | None:
 
 
 def amdc_mass(s: str) -> Num | None:
-    """'86.938067185 ± 0.0000045' -> 86.938067185. Estimated masses are rejected."""
+    """'86.938067185 (0.0000045)' -> 86.938067185, with its absolute
+    uncertainty. PubChem wrote '± 0.0000045' before December 2026. Estimated masses are rejected."""
     s = clean(s)
     if "Estimated" in s:
         return None
-    m = re.fullmatch(r"(\d+\.\d+) ± ([\d.]+)", s)
+    m = re.fullmatch(r"(\d+\.\d+) (?:± (\d+\.?\d*)|\((\d+\.?\d*)\))", s)
     if not m:
         return None
     n = number(m.group(1))
-    return Num(n.value, n.text, float(m.group(2))) if n else None
+    return Num(n.value, n.text, float(m.group(2) or m.group(3))) if n else None
 
 
 _SECONDS = {
@@ -304,12 +323,13 @@ class HalfLife:
 
 
 def half_life(s: str) -> HalfLife | str | None:
-    """A definite measured half-life ('4.21 My ± 0.16'), the string 'Stable',
+    """A definite measured half-life ('4.21 My (0.16)', or '4.21 My ± 0.16' as
+    PubChem wrote it before December 2026; the uncertainty is absolute), the string 'Stable',
     or None. Estimated values, bounds and 'Not-specified' return None."""
     s = clean(s)
     if s == "Stable":
         return "Stable"
-    m = re.fullmatch(r"(\d+(?:\.\d+)?) ([A-Za-z]+) ± (\d+(?:\.\d+)?)", s)
+    m = re.fullmatch(r"(\d+(?:\.\d+)?) ([A-Za-z]+) (?:± (\d+(?:\.\d+)?)|\((\d+(?:\.\d+)?)\))", s)
     if not m or m.group(2) not in _SECONDS:
         return None
-    return HalfLife(number(m.group(1)), m.group(2), float(m.group(3)))  # type: ignore[arg-type]
+    return HalfLife(number(m.group(1)), m.group(2), float(m.group(3) or m.group(4)))  # type: ignore[arg-type]

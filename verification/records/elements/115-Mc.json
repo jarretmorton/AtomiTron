@@ -16,7 +16,7 @@
       "retrievedValue": 115,
       "evidence": "RecordNumber 115",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Mc",
       "evidence": "Mc",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Moscovium",
       "evidence": "Moscovium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 7,
       "evidence": "7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 15,
       "evidence": "15 - Pnictogen",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -128,15 +128,15 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Rn] 5f14 6d10 7s2 7p3",
-      "evidence": "[Rn] 7s2 7p3 5f14 6d10(predicted)",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p3",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "predicted: marked by the source"
+      "notes": "predicted: calculated for Z >= 104"
     },
     {
       "id": "Mc.state",
@@ -152,7 +152,7 @@
       "retrievedValue": "Expected to be a Solid",
       "evidence": "Expected to be a Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -173,7 +173,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -188,20 +188,20 @@
         "field": "/longestLivedIsotopeMassNumber"
       },
       "method": "extract",
-      "claimedValue": 290,
+      "claimedValue": 286,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 290,
-      "evidence": "290Mc",
+      "retrievedValue": 286,
+      "evidence": "286Mc",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "longest measured half-life among 4 ground-state isotopes; near tie with Mc-289 (410 ms), whose uncertainty overlaps"
+      "notes": "longest measured half-life among 5 ground-state isotopes"
     },
     {
       "id": "Mc.isotopes.0.massNumber",
@@ -210,14 +210,14 @@
         "field": "/isotopes/0/massNumber"
       },
       "method": "extract",
-      "claimedValue": 290,
+      "claimedValue": 286,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 290,
-      "evidence": "290Mc",
+      "retrievedValue": 286,
+      "evidence": "286Mc",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -231,14 +231,14 @@
         "field": "/isotopes/0/halfLife"
       },
       "method": "extract",
-      "claimedValue": 840.0,
-      "unit": "ms",
+      "claimedValue": 80.0,
+      "unit": "s",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 840.0,
-      "evidence": "840 ms ± 360",
+      "retrievedValue": 80.0,
+      "evidence": "80 s (60)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -257,7 +257,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 115,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -277,7 +277,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 115,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -292,12 +292,12 @@
         "field": "/atom/neutrons"
       },
       "method": "derive",
-      "claimedValue": 175,
+      "claimedValue": 171,
       "unit": null,
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
-      "retrievedValue": 175,
+      "retrievedValue": 171,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -333,7 +333,7 @@
         5
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -348,64 +348,20 @@
         "field": "/discovery/story/0"
       },
       "method": "agent",
-      "claimedValue": "Moscovium is named after the Moscow region of Russia.",
+      "claimedValue": "Moscovium is named in honor of the ancient land of Moscovia, which is present-day Russia, where it was first synthesized.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "element 115 was named Moscovium with the symbol Mc. Moscovium is the Moscow region of Russia",
-      "evidence": "element 115 was named Moscovium with the symbol Mc. Moscovium is the Moscow region of Russia",
+      "retrievedValue": "renamed moscovium in honor of the ancient land of Moscovia (present-day Russia), where the atom was first synthesized",
+      "evidence": "renamed moscovium in honor of the ancient land of Moscovia (present-day Russia), where the atom was first synthesized",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Mc.discovery.story.1",
-      "subject": {
-        "entity": "element:Mc",
-        "field": "/discovery/story/1"
-      },
-      "method": "agent",
-      "claimedValue": "Moscovium was discovered together by the Joint Institute for Nuclear Research in Russia, Oak Ridge National Laboratory, Vanderbilt University and Lawrence Livermore National Laboratory.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "together by the Joint Institute for Nuclear Research, Dubna (Russia), Oak Ridge National Laboratory (USA), Vanderbilt University (USA) and Lawrence Livermore National Laboratory (USA).",
-      "evidence": "together by the Joint Institute for Nuclear Research, Dubna (Russia), Oak Ridge National Laboratory (USA), Vanderbilt University (USA) and Lawrence Livermore National Laboratory (USA).",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Mc.discovery.story.2",
-      "subject": {
-        "entity": "element:Mc",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
-      "claimedValue": "Moscovium was given its name and the symbol Mc in 2016.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "On Novemer 28th, 2016, element 115 was named Moscovium with the symbol Mc.",
-      "evidence": "On Novemer 28th, 2016, element 115 was named Moscovium with the symbol Mc.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Mc.uses.0",

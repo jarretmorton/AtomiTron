@@ -17,20 +17,6 @@
         }
       },
       {
-        "value": "The name titanium comes from the Latin titans, the first sons of the Earth in Greek mythology.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/22#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Ti.discovery.story.1"
-        }
-      },
-      {
         "value": "In 1795, the German chemist Martin Heinrich Klaproth rediscovered the element and called it titanium.",
         "unit": null,
         "uncertain": false,
@@ -38,6 +24,20 @@
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/22#section=History",
           "retrieved": "2026-11-14",
           "via": "IUPAC CIAAW"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Ti.discovery.story.1"
+        }
+      },
+      {
+        "value": "William Gregor was given credit for discovering titanium, although Klaproth's name for the element stuck.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/22#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
         },
         "verification": {
           "status": "pass",
@@ -170,28 +170,6 @@
         "field": "/discovery/story/1"
       },
       "method": "agent",
-      "claimedValue": "The name titanium comes from the Latin titans, the first sons of the Earth in Greek mythology.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/22#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin titans, the first sons of the Earth, Greek mythology.",
-      "evidence": "From the Latin titans, the first sons of the Earth, Greek mythology.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Ti.discovery.story.2",
-      "subject": {
-        "entity": "element:Ti",
-        "field": "/discovery/story/2"
-      },
-      "method": "agent",
       "claimedValue": "In 1795, the German chemist Martin Heinrich Klaproth rediscovered the element and called it titanium.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/22#section=History",
@@ -294,6 +272,28 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Ti.discovery.story.2",
+      "subject": {
+        "entity": "element:Ti",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "William Gregor was given credit for discovering titanium, although Klaproth's name for the element stuck.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/22#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Gregor was given credit for the element's discovery, although Klaproth's name for the element stuck.",
+      "evidence": "Gregor was given credit for the element's discovery, although Klaproth's name for the element stuck.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

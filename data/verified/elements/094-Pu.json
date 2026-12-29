@@ -10,7 +10,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -24,7 +24,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Element-Symbol",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -38,7 +38,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Element-Name",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -52,7 +52,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Element-Period-Number",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -66,7 +66,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Atomic-Mass-Half-Life-and-Decay",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "IAEA Atomic Mass Data Center"
         },
         "verification": {
@@ -80,9 +80,9 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Electron-Configuration",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory",
-          "asWritten": "[Rn] 7s2 5f6"
+          "asWritten": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f6"
         },
         "verification": {
           "status": "pass",
@@ -95,7 +95,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Electronegativity",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -109,7 +109,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Element-Classification",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -123,7 +123,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Physical-Description",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -137,26 +137,12 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Melting-Point",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
           "status": "pass",
           "recordId": "Pu.meltingPoint"
-        }
-      },
-      "boilingPoint": {
-        "value": 3228.0,
-        "unit": "°C",
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Boiling-Point",
-          "retrieved": "2026-11-10",
-          "via": "Jefferson Lab"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Pu.boilingPoint"
         }
       },
       "density": {
@@ -165,7 +151,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Density",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -181,7 +167,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -190,12 +176,12 @@
             }
           },
           "atomicMass": {
-            "value": 244.064204401,
+            "value": 244.064191959,
             "unit": "u",
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -209,7 +195,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -227,7 +213,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -247,7 +233,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -268,7 +254,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -296,7 +282,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Atomic_and_Molecular_Properties/A1%3A_Atomic_Electron_Configurations",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -313,13 +299,13 @@
       },
       "uses": [
         {
-          "value": "A form of plutonium has been used to power things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
+          "value": "A type of plutonium is used to provide electricity for space probes that travel too far from the sun to use solar power.",
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-            "retrieved": "2026-11-14",
-            "via": "Los Alamos National Laboratory"
+            "retrieved": "2026-12-29",
+            "via": "Jefferson Lab"
           },
           "verification": {
             "status": "pass",
@@ -327,12 +313,12 @@
           }
         },
         {
-          "value": "Plutonium can be used to make a fuel called MOX for nuclear power reactors.",
+          "value": "Plutonium is used as a power and heat source for things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-            "retrieved": "2026-11-14",
+            "retrieved": "2026-12-29",
             "via": "Los Alamos National Laboratory"
           },
           "verification": {
@@ -341,12 +327,12 @@
           }
         },
         {
-          "value": "A form of plutonium was once used to power artificial heart pacemakers, but it has been replaced by lithium-based cells.",
+          "value": "Plutonium is a key material in the development of industrial nuclear reactors and nuclear power.",
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-            "retrieved": "2026-11-14",
+            "retrieved": "2026-12-29",
             "via": "Los Alamos National Laboratory"
           },
           "verification": {
@@ -372,12 +358,12 @@
             }
           },
           {
-            "value": "Seaborg first considered the name plutium, but later thought it did not sound as good as plutonium.",
+            "value": "Plutonium was named after Pluto, which was still considered a planet at the time.",
             "unit": null,
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=History",
-              "retrieved": "2026-11-14",
+              "retrieved": "2026-12-29",
               "via": "Los Alamos National Laboratory"
             },
             "verification": {

@@ -1,0 +1,3262 @@
+{
+  "steps": [
+    {
+      "step": "draft",
+      "startedAt": "2026-12-29T09:09:13Z",
+      "finishedAt": "2026-12-29T09:11:43Z",
+      "calls": [
+        {
+          "label": "draft-Al",
+          "requestId": "req_011CiVkkpbYZifDwWTAfhBXD",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 5169,
+            "output": 519,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ag",
+          "requestId": "req_011CiVkkpZp8auQf93TQCkyn",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4058,
+            "output": 982,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ac",
+          "requestId": "req_011CiVkkpd33WYihTFH1nxeT",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3415,
+            "output": 986,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Am",
+          "requestId": "req_011CiVkkpaZQXhRP7an5Twzb",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3550,
+            "output": 1338,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-As",
+          "requestId": "req_011CiVkmVBXQHkWLd1Gx3Dm2",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4330,
+            "output": 485,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Au",
+          "requestId": "req_011CiVkmXHXJpWSJScEAeBAz",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4403,
+            "output": 471,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ar",
+          "requestId": "req_011CiVkmLE1y3q4Zq9D16K5H",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3733,
+            "output": 1108,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Be",
+          "requestId": "req_011CiVkmtcg3EaJkesTKv3Sa",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4850,
+            "output": 593,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ba",
+          "requestId": "req_011CiVkmphXNDf6CtinttLwA",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4144,
+            "output": 1049,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Br",
+          "requestId": "req_011CiVkn398yP8ueiXzD66DA",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4138,
+            "output": 1207,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Bi",
+          "requestId": "req_011CiVkmtdRAaTFuLR1DSufU",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4039,
+            "output": 1435,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Cm",
+          "requestId": "req_011CiVknpC3hw8qJGE7EjzmM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3672,
+            "output": 423,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Cd",
+          "requestId": "req_011CiVknU8Ypiag5Xt1cqK7y",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3989,
+            "output": 1233,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Cr",
+          "requestId": "req_011CiVknqzgsdGXyAw8549y3",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3984,
+            "output": 866,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Fe",
+          "requestId": "req_011CiVkoTtCG6w7rdF68SrtF",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4004,
+            "output": 378,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Cs",
+          "requestId": "req_011CiVko6RrZbFdCvQ7pJoxc",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4171,
+            "output": 1036,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ca",
+          "requestId": "req_011CiVknR31xbZ5LX9qe6u14",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4312,
+            "output": 2164,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Dy",
+          "requestId": "req_011CiVkoFVZVAtSn3dhk1PuT",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4073,
+            "output": 1267,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Fr",
+          "requestId": "req_011CiVkopTwwzpLN44NwDLae",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3263,
+            "output": 339,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Fl",
+          "requestId": "req_011CiVkojpPh1nQLn5n29BaR",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3101,
+            "output": 572,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ge",
+          "requestId": "req_011CiVkp3bUUgamfAmf7Qgcp",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3805,
+            "output": 452,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Fm",
+          "requestId": "req_011CiVkojrsX75qHqV12kkB8",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3658,
+            "output": 948,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ga",
+          "requestId": "req_011CiVkp2PYf2JXUt6C8ZZVE",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3993,
+            "output": 896,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-He",
+          "requestId": "req_011CiVkpPFR6KF1ggEokFECz",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4622,
+            "output": 682,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-H",
+          "requestId": "req_011CiVkpAfdKnVBE6uuJqydB",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4126,
+            "output": 1118,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Hs",
+          "requestId": "req_011CiVkpUJXB3YVJcFmNQFmS",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3192,
+            "output": 475,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-I",
+          "requestId": "req_011CiVkpZNcxAHNMHSgLABx7",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3881,
+            "output": 537,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ir",
+          "requestId": "req_011CiVkpoJXCNjJdoXdwpjYF",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3876,
+            "output": 436,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Li",
+          "requestId": "req_011CiVkpuzboc557nxn8YH4s",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4217,
+            "output": 441,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-K",
+          "requestId": "req_011CiVkpqL4pXBa62MtLpUMQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4339,
+            "output": 786,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Kr",
+          "requestId": "req_011CiVkpsVnU2bC71gmdNQDA",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3729,
+            "output": 929,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Lu",
+          "requestId": "req_011CiVkqAaSq4G8iiF2jsNEZ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4416,
+            "output": 1087,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Lv",
+          "requestId": "req_011CiVkqDXJCZ5bffu6RS1iG",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3438,
+            "output": 1338,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Md",
+          "requestId": "req_011CiVkqU9sVpppF8PYurAyN",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3386,
+            "output": 882,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Mc",
+          "requestId": "req_011CiVkqMxoQB6pZgPGSekeJ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3402,
+            "output": 1022,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Mn",
+          "requestId": "req_011CiVkqsmSLMGUVyhKeecaJ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3866,
+            "output": 582,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-N",
+          "requestId": "req_011CiVkqzqb9UsGgSkndQVRV",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4664,
+            "output": 807,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Mt",
+          "requestId": "req_011CiVkqzQJ8j4zJja5EbNm3",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3488,
+            "output": 772,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Nb",
+          "requestId": "req_011CiVkr2QqqTqerYGicxGu1",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4538,
+            "output": 1072,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ne",
+          "requestId": "req_011CiVkrXeVT1BNURqpcrBvN",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3716,
+            "output": 726,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Nd",
+          "requestId": "req_011CiVkrG7MZxh9vcqDVwpUb",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3983,
+            "output": 1440,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-No",
+          "requestId": "req_011CiVkrhxrgE4NBFyBBBG82",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3702,
+            "output": 762,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Nh",
+          "requestId": "req_011CiVkrbhpbEh28XPv6NUzc",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3356,
+            "output": 985,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Os",
+          "requestId": "req_011CiVksEb6kPKDUAtoy1kGJ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3482,
+            "output": 505,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-O",
+          "requestId": "req_011CiVksCeX5ahb3uE3W7xtw",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4716,
+            "output": 763,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Np",
+          "requestId": "req_011CiVkrzot1BKYzN6LKwmg5",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3496,
+            "output": 1222,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Pa",
+          "requestId": "req_011CiVksipyndh6t8ZdJsnYq",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3866,
+            "output": 569,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-P",
+          "requestId": "req_011CiVksZUevLR6AXjBvvMJ4",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4220,
+            "output": 827,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Og",
+          "requestId": "req_011CiVksEC3JA1t2VzAhU2d1",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3238,
+            "output": 2031,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Pb",
+          "requestId": "req_011CiVkso4Dii8rkbKnvXdKj",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 5137,
+            "output": 1394,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Pm",
+          "requestId": "req_011CiVkt6WCyJLPKMBuFu6CW",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3860,
+            "output": 1048,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Po",
+          "requestId": "req_011CiVktR3vXf8pDHP5m1rSB",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4013,
+            "output": 492,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Rb",
+          "requestId": "req_011CiVktfdGYHfNcgWvjxbyx",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4183,
+            "output": 400,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Re",
+          "requestId": "req_011CiVktmGr8uvJaUEXwSXDf",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3814,
+            "output": 1055,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Rn",
+          "requestId": "req_011CiVktxgCQWEQ6fB5iHHN8",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3614,
+            "output": 712,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Rh",
+          "requestId": "req_011CiVktn8SNHuLu9RhgzNq6",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3870,
+            "output": 711,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Se",
+          "requestId": "req_011CiVkuSq7Vg95jjnxVV5oC",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4213,
+            "output": 705,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Sc",
+          "requestId": "req_011CiVkuSD9oHaQC38aaANo6",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4075,
+            "output": 700,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Pu",
+          "requestId": "req_011CiVktS8R4pnYdHfd7u45D",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3956,
+            "output": 1818,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Sn",
+          "requestId": "req_011CiVkuurZFigNwvKN2DtWM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4697,
+            "output": 399,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Sm",
+          "requestId": "req_011CiVkusbdKBsfYW89EZxoo",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4059,
+            "output": 906,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Sr",
+          "requestId": "req_011CiVkuznigv2EjKFw5aH7G",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4399,
+            "output": 754,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ta",
+          "requestId": "req_011CiVkvB5ME4QkDtMnN1cm4",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4227,
+            "output": 515,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Tc",
+          "requestId": "req_011CiVkvQrZxaatymWaNyv3s",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3620,
+            "output": 543,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-S",
+          "requestId": "req_011CiVkuS8h22z4b8SxoQr9p",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4476,
+            "output": 2433,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Th",
+          "requestId": "req_011CiVkvVj21aW3fmLxKi1Us",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4104,
+            "output": 538,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Ti",
+          "requestId": "req_011CiVkvZrJpicRSFV34uNMq",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4098,
+            "output": 770,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-U",
+          "requestId": "req_011CiVkvrtjnc36Jkj4UmbLN",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 5317,
+            "output": 532,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-V",
+          "requestId": "req_011CiVkw5od2ELRg1PTfuNv3",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4485,
+            "output": 444,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Tl",
+          "requestId": "req_011CiVkvmnfDWCzfDLb1Aobz",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4258,
+            "output": 904,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Tm",
+          "requestId": "req_011CiVkvpGVAbpu88EXHTohu",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3931,
+            "output": 1120,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Yb",
+          "requestId": "req_011CiVkwPy2CfpgzG7GPW4c7",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4374,
+            "output": 523,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Zr",
+          "requestId": "req_011CiVkwRFuZej16SFyHp6zY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 4172,
+            "output": 587,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "draft-Xe",
+          "requestId": "req_011CiVkwFKctsaeETYswTuzU",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 3933,
+            "output": 834,
+            "cache_read": 0
+          }
+        }
+      ],
+      "usage": {
+        "input": 297694,
+        "output": 64380,
+        "cache_read": 0
+      },
+      "estimatedCostUSD": 2.4784,
+      "servedBy": [
+        "claude-opus-5-5"
+      ],
+      "noAnswer": []
+    },
+    {
+      "step": "verify",
+      "startedAt": "2026-12-29T09:11:44Z",
+      "finishedAt": "2026-12-29T09:15:56Z",
+      "calls": [
+        {
+          "label": "verify-1-Al",
+          "requestId": "req_011CiVkwvq9pQo1dHG9tct6j",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1937,
+            "output": 82,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ac",
+          "requestId": "req_011CiVkwvpeoe61D4ZCiQVxo",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1839,
+            "output": 417,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ag",
+          "requestId": "req_011CiVkwvq9u1QqzvxRMJYxb",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1767,
+            "output": 464,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Au",
+          "requestId": "req_011CiVkxNrL84ADyHJLXzQiH",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1605,
+            "output": 90,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-As",
+          "requestId": "req_011CiVkxMGpxQrkEM4NqUdam",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1711,
+            "output": 97,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Be",
+          "requestId": "req_011CiVkxXMZ2rvKZhMZFk5dW",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1976,
+            "output": 95,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Am",
+          "requestId": "req_011CiVkwvpf4cJEh2GJSJkq7",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2184,
+            "output": 914,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ar",
+          "requestId": "req_011CiVkx4znJvqwFjVuhtmjo",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2361,
+            "output": 842,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Bi",
+          "requestId": "req_011CiVkxfZR4eBf3jfEDtYR2",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2401,
+            "output": 289,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ba",
+          "requestId": "req_011CiVkxWbuQTQ52Vwyprc15",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1854,
+            "output": 498,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Cm",
+          "requestId": "req_011CiVkxzHnrEcZ9FXfkCUQw",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1783,
+            "output": 77,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ca",
+          "requestId": "req_011CiVkxprknniDsLCbFkFMY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1947,
+            "output": 476,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Cr",
+          "requestId": "req_011CiVky93tbQrqoFri8wvfT",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1940,
+            "output": 118,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Br",
+          "requestId": "req_011CiVkxmxdQQrcVkFMGEDZZ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2253,
+            "output": 616,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Cd",
+          "requestId": "req_011CiVkxxyRESqKKixmardzS",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2243,
+            "output": 476,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Fe",
+          "requestId": "req_011CiVkyNdxLC5j8jsMm8pzR",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1607,
+            "output": 76,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Dy",
+          "requestId": "req_011CiVkyJRhSUoosFrPGaYJm",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2341,
+            "output": 304,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Fl",
+          "requestId": "req_011CiVkySRAYBdg1bKUbSw3j",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1777,
+            "output": 106,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Fr",
+          "requestId": "req_011CiVkycA43X8zLo8FydWKw",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1749,
+            "output": 79,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Fm",
+          "requestId": "req_011CiVkyVuGaPXAwj1xhGGi3",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2059,
+            "output": 370,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ge",
+          "requestId": "req_011CiVkym658kJ8N2j5rsGj3",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1790,
+            "output": 106,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Cs",
+          "requestId": "req_011CiVkyJNyQNJndvuKxETP4",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2086,
+            "output": 705,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ga",
+          "requestId": "req_011CiVkycJyjEVfM4LMLRK7p",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1911,
+            "output": 405,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-I",
+          "requestId": "req_011CiVkyz6uYX9A53R1WdhnL",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1661,
+            "output": 82,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ir",
+          "requestId": "req_011CiVkz7q13263G1utSNyzA",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1880,
+            "output": 93,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-He",
+          "requestId": "req_011CiVkywPSmhrpYRVMp3juR",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2364,
+            "output": 395,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Hs",
+          "requestId": "req_011CiVkyy9N2r4ZMjUtCgjx1",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1722,
+            "output": 313,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-H",
+          "requestId": "req_011CiVkytFBmfwxZohgK6CyV",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1909,
+            "output": 567,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Li",
+          "requestId": "req_011CiVkzKXTkss3VLkC2rLa8",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1763,
+            "output": 118,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-K",
+          "requestId": "req_011CiVkzFrCMmziR8o7BZKN8",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1834,
+            "output": 332,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Lu",
+          "requestId": "req_011CiVkzRwfdPWFaZyDTfiqU",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1726,
+            "output": 177,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Lv",
+          "requestId": "req_011CiVkzVR2DcpbcH2F2n9ZY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2049,
+            "output": 323,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Md",
+          "requestId": "req_011CiVkzesYmBqcJbVrVb8TZ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1865,
+            "output": 117,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Kr",
+          "requestId": "req_011CiVkzKFLTMUn8B3NDwrvM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1837,
+            "output": 569,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Mn",
+          "requestId": "req_011CiVkzpu3ZB85t5AepvLpc",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1788,
+            "output": 89,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-N",
+          "requestId": "req_011CiVkzqJc67LKL3Lxfh1nW",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2486,
+            "output": 126,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Mc",
+          "requestId": "req_011CiVkzbgJjwbmSsjXevE4C",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2084,
+            "output": 678,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Mt",
+          "requestId": "req_011CiVkzqbxb8H4eJBN5BWx1",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2008,
+            "output": 421,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ne",
+          "requestId": "req_011CiVm1C5mCSLTVJQN6Bkh5",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1693,
+            "output": 329,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Nd",
+          "requestId": "req_011CiVm12QLv651QBHSvgL87",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2569,
+            "output": 602,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Nb",
+          "requestId": "req_011CiVkzynqXSLpQ4ZgwpMuA",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1821,
+            "output": 674,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Nh",
+          "requestId": "req_011CiVm1H1BFfXVXwRYpAMyb",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1977,
+            "output": 566,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-O",
+          "requestId": "req_011CiVm1ZSe88wa8wXaB3ioj",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1775,
+            "output": 387,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-No",
+          "requestId": "req_011CiVm1YcnMp6msE4SY7WJ7",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2017,
+            "output": 454,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Os",
+          "requestId": "req_011CiVm1vB5RgeXikjeDUEPM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1619,
+            "output": 77,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Np",
+          "requestId": "req_011CiVm1ZTt8jHP7C8SH2vWu",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2066,
+            "output": 551,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Pa",
+          "requestId": "req_011CiVm23c445Sb36xdFZncF",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1569,
+            "output": 115,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-P",
+          "requestId": "req_011CiVm21ouNYc9vb727GGwi",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2235,
+            "output": 183,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Po",
+          "requestId": "req_011CiVm2FXAEBRwwXHgn3PjH",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1649,
+            "output": 102,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Og",
+          "requestId": "req_011CiVm1rDhUz9uhB9tJJ1mz",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1779,
+            "output": 603,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Rb",
+          "requestId": "req_011CiVm2SePfxf38aMVYei8G",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1750,
+            "output": 75,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Pb",
+          "requestId": "req_011CiVm24xQzU3B2SqmTMySb",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2682,
+            "output": 960,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Pm",
+          "requestId": "req_011CiVm2EB3tKHkRkCdNi9Sj",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2330,
+            "output": 588,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Rh",
+          "requestId": "req_011CiVm2hS8iaL3Y4agNA6KQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1945,
+            "output": 201,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Rn",
+          "requestId": "req_011CiVm2n3x5hEjtPHaXJ1Pg",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2229,
+            "output": 202,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Pu",
+          "requestId": "req_011CiVm2RUwbnae7s8KV8YRM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2788,
+            "output": 1062,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Re",
+          "requestId": "req_011CiVm2Zo1MC9Ch4AocHTFD",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1828,
+            "output": 461,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Sc",
+          "requestId": "req_011CiVm2zucXmLmjjwijbi6A",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1691,
+            "output": 107,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Sr",
+          "requestId": "req_011CiVm39kg3SRKnp734VjXb",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1704,
+            "output": 93,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Se",
+          "requestId": "req_011CiVm32vQUs6tqvz8S9tqA",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1814,
+            "output": 345,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Tc",
+          "requestId": "req_011CiVm3MsgauR67ubwGoEo7",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1858,
+            "output": 121,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ta",
+          "requestId": "req_011CiVm3KJ9kEfGmay5Jumjs",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1671,
+            "output": 230,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Sm",
+          "requestId": "req_011CiVm3327W9cGYS8h52UEi",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1777,
+            "output": 667,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Th",
+          "requestId": "req_011CiVm3Yho8dRfWYs4U6BZf",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1728,
+            "output": 90,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Ti",
+          "requestId": "req_011CiVm3aFZynPi9vDc3cEjx",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1817,
+            "output": 107,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-S",
+          "requestId": "req_011CiVm2vv1FMHE6M6csNibm",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2533,
+            "output": 910,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-V",
+          "requestId": "req_011CiVm3joYHoWsGy7McXBRc",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1700,
+            "output": 92,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-U",
+          "requestId": "req_011CiVm3iiJubixR5vK27hoD",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1763,
+            "output": 81,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Tm",
+          "requestId": "req_011CiVm3iBJrDBkvt4oAchzf",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1893,
+            "output": 206,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Yb",
+          "requestId": "req_011CiVm3tsVyNViqH4wjzgW6",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1652,
+            "output": 98,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Tl",
+          "requestId": "req_011CiVm3eBxKWMk6ZpkYLtzi",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2003,
+            "output": 489,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Xe",
+          "requestId": "req_011CiVm3sh4Dbqmk4Vn4WDNP",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1896,
+            "output": 479,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Zr",
+          "requestId": "req_011CiVm3yqtZYQNQ7ZSDrtBe",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1727,
+            "output": 384,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Al",
+          "requestId": "req_011CiVm4Jt7zYh48w5jCVu4y",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1937,
+            "output": 82,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ac",
+          "requestId": "req_011CiVm434NTj9eaivtQPYLg",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1839,
+            "output": 441,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ag",
+          "requestId": "req_011CiVm4942Xvm1nY12C52PW",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1767,
+            "output": 484,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-As",
+          "requestId": "req_011CiVm4UX4K6LPbXNuBRckf",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1711,
+            "output": 94,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Au",
+          "requestId": "req_011CiVm4bKb2FRJbxGWyQPtQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1605,
+            "output": 90,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Be",
+          "requestId": "req_011CiVm4j8tRBLu5wCxqTiWF",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1976,
+            "output": 94,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ar",
+          "requestId": "req_011CiVm4S6i6Q3zGiWhY7QDQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2361,
+            "output": 545,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Am",
+          "requestId": "req_011CiVm4LfHLRpP9GmqoGrAa",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2184,
+            "output": 814,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ba",
+          "requestId": "req_011CiVm4eJvaNDmVms9HrxEX",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1854,
+            "output": 521,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Bi",
+          "requestId": "req_011CiVm4s4PDsjzPCC1RfryY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2401,
+            "output": 258,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Cm",
+          "requestId": "req_011CiVm594YvL33Bd4EfjAtw",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1783,
+            "output": 103,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Cr",
+          "requestId": "req_011CiVm5KPR2ErSjAmTEeT5d",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1940,
+            "output": 116,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Br",
+          "requestId": "req_011CiVm4x22xjy4h93WCM7dR",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2253,
+            "output": 605,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ca",
+          "requestId": "req_011CiVm54naPR3yF2QosrLiG",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1947,
+            "output": 523,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Cd",
+          "requestId": "req_011CiVm58EhKt8YUQdCijn3V",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2243,
+            "output": 541,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Fe",
+          "requestId": "req_011CiVm5aegazADkdmj7dPoo",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1607,
+            "output": 78,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Dy",
+          "requestId": "req_011CiVm5X2tnoeNNkHwvsLbD",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2341,
+            "output": 304,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Fl",
+          "requestId": "req_011CiVm5exeCsoSxRmH8FGJQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1777,
+            "output": 112,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Fr",
+          "requestId": "req_011CiVm5pdKMMNhVrjeSfzYS",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1749,
+            "output": 78,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Fm",
+          "requestId": "req_011CiVm5htkcfj6PvzPZu1aa",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2059,
+            "output": 320,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Cs",
+          "requestId": "req_011CiVm5U5J535FL8vFHJFpU",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2086,
+            "output": 594,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ge",
+          "requestId": "req_011CiVm5ynEDBMF9Ez2JNmf8",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1790,
+            "output": 103,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ga",
+          "requestId": "req_011CiVm5q3cdxiQPbkJVat1u",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1911,
+            "output": 396,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-I",
+          "requestId": "req_011CiVm6CDLRKWvFkwKXMSPJ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1661,
+            "output": 82,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ir",
+          "requestId": "req_011CiVm6KvwCiUR9JZaAYWtD",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1880,
+            "output": 90,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Hs",
+          "requestId": "req_011CiVm6Apk8cW2Pif55pKTe",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1722,
+            "output": 267,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-H",
+          "requestId": "req_011CiVm63Ad7a7rouy87b7EQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1909,
+            "output": 512,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-He",
+          "requestId": "req_011CiVm64aTRQAhydXpz35X7",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2364,
+            "output": 635,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Li",
+          "requestId": "req_011CiVm6Xsn8XzKncE7KQ4fc",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1763,
+            "output": 126,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-K",
+          "requestId": "req_011CiVm6Tsv6NNsePLjDB1Kg",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1834,
+            "output": 334,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Lu",
+          "requestId": "req_011CiVm6dqCj9fMKeqG9ybW1",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1726,
+            "output": 172,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Md",
+          "requestId": "req_011CiVm6sLoZV6WYQoufeJgM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1865,
+            "output": 118,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Kr",
+          "requestId": "req_011CiVm6V3NCmaFwaZ13MLuY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1837,
+            "output": 581,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Lv",
+          "requestId": "req_011CiVm6hsHwc1FWJY8oKwM2",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2049,
+            "output": 548,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Mn",
+          "requestId": "req_011CiVm73xGy6rLCA5m6TpoY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1788,
+            "output": 90,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Mc",
+          "requestId": "req_011CiVm6oB2piZExLVFE5yuX",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2084,
+            "output": 584,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-N",
+          "requestId": "req_011CiVm7DLawS86dsSoEA2Gs",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2486,
+            "output": 120,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Mt",
+          "requestId": "req_011CiVm74R4dA8aRTGEyNWx9",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2008,
+            "output": 464,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ne",
+          "requestId": "req_011CiVm7PzHg5eSB39KU4qbQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1693,
+            "output": 277,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Nd",
+          "requestId": "req_011CiVm7L3QYNDy3uvSWVpLX",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2569,
+            "output": 612,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Nb",
+          "requestId": "req_011CiVm7DUX3RBKipYX2TD5b",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1821,
+            "output": 750,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Nh",
+          "requestId": "req_011CiVm7Xto2y1er89zcLu8Z",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1977,
+            "output": 523,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-O",
+          "requestId": "req_011CiVm7t4k54jVWSMvJaCKd",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1775,
+            "output": 185,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Np",
+          "requestId": "req_011CiVm7s7C84UhxdJpp5ann",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2066,
+            "output": 195,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-No",
+          "requestId": "req_011CiVm7iJ7hALJTht8J9RMs",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2017,
+            "output": 418,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Os",
+          "requestId": "req_011CiVm86LRchvzSphFQ1KXP",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1619,
+            "output": 75,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Pa",
+          "requestId": "req_011CiVm895dMPAApCTJcNAGS",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1569,
+            "output": 120,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-P",
+          "requestId": "req_011CiVm87PRiyKyvoNvmLRXL",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2235,
+            "output": 201,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Po",
+          "requestId": "req_011CiVm8N4ET8R4LFnW9n23b",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1649,
+            "output": 103,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Og",
+          "requestId": "req_011CiVm83dTpyHAWEK6m6tCf",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1779,
+            "output": 538,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Rb",
+          "requestId": "req_011CiVm8ZjheX47YyUxKQotT",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1750,
+            "output": 76,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Pb",
+          "requestId": "req_011CiVm8DNM8Y1jQLcSToEDj",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2682,
+            "output": 758,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Pm",
+          "requestId": "req_011CiVm8L7ADoTxrWDhoHktc",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2330,
+            "output": 509,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Rh",
+          "requestId": "req_011CiVm8hBvUsvNZphb13ha1",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1945,
+            "output": 192,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Rn",
+          "requestId": "req_011CiVm8oxDQZ6tJQu3VW16m",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2229,
+            "output": 190,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Sc",
+          "requestId": "req_011CiVm92Z14g4JfBefSTEWM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1691,
+            "output": 99,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Pu",
+          "requestId": "req_011CiVm8XzXWQCVrcVKe5u2E",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2788,
+            "output": 1033,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Re",
+          "requestId": "req_011CiVm8gXETG3L63oswGakP",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1828,
+            "output": 590,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Se",
+          "requestId": "req_011CiVm9Asouyv3KYd7Rp2vG",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1814,
+            "output": 120,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Sr",
+          "requestId": "req_011CiVm9EETvZcgD7fdA9Gvp",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1704,
+            "output": 93,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Tc",
+          "requestId": "req_011CiVm9Q4onCUz9EmvC4kKP",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1858,
+            "output": 114,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ta",
+          "requestId": "req_011CiVm9LBtx1jSpeeswtazY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1671,
+            "output": 299,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-S",
+          "requestId": "req_011CiVm8uZZPDe2uPAbfJN1p",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2533,
+            "output": 871,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Sm",
+          "requestId": "req_011CiVm9BYVVoWBLr5ZkiV8H",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1777,
+            "output": 609,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Th",
+          "requestId": "req_011CiVm9aEVQ4SJhmyv48Hwp",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1728,
+            "output": 95,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Ti",
+          "requestId": "req_011CiVm9eMncqY57PEq2Kgc5",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1817,
+            "output": 113,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-U",
+          "requestId": "req_011CiVm9kMCb9yNokE9cL2Qi",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1763,
+            "output": 81,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Tl",
+          "requestId": "req_011CiVm9g6U1P6sggVfKKU4z",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2003,
+            "output": 205,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-V",
+          "requestId": "req_011CiVm9oCr3swJVPxc6e2GY",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1700,
+            "output": 94,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Tm",
+          "requestId": "req_011CiVm9k2rFU3gsUmaoVwMx",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1893,
+            "output": 211,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Yb",
+          "requestId": "req_011CiVm9w4dMP4k4WcYVVo4V",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1652,
+            "output": 92,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Zr",
+          "requestId": "req_011CiVm9wLFRwZdUzwNps36p",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1727,
+            "output": 120,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Al",
+          "requestId": "req_011CiVmA6p1NMaiL9hQc5y7H",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1937,
+            "output": 82,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-2-Xe",
+          "requestId": "req_011CiVm9uQuqS1JU94knDirx",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1896,
+            "output": 481,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ac",
+          "requestId": "req_011CiVmA11WYBFzebDWbPPig",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1839,
+            "output": 435,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ag",
+          "requestId": "req_011CiVmA5EWSDVDw125TLAKf",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1767,
+            "output": 487,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-As",
+          "requestId": "req_011CiVmARq1EF1mUbGd3R6Ge",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1711,
+            "output": 79,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Au",
+          "requestId": "req_011CiVmAWZWRfQj7VzMz7bvo",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1605,
+            "output": 90,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Be",
+          "requestId": "req_011CiVmAeaDdx51cFxA7gM4u",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1976,
+            "output": 94,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Am",
+          "requestId": "req_011CiVmAEPfwDNL2idNYzhN4",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2184,
+            "output": 922,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ba",
+          "requestId": "req_011CiVmAaYd12dyCXNt9Kd7K",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1854,
+            "output": 517,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ar",
+          "requestId": "req_011CiVmAMP7P9hsXxaJn9jEQ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2361,
+            "output": 832,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Bi",
+          "requestId": "req_011CiVmAnH4tEEL8AYn4Z9tg",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2401,
+            "output": 314,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Cm",
+          "requestId": "req_011CiVmB6xxy7TfBDgGjxJZt",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1783,
+            "output": 88,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Cr",
+          "requestId": "req_011CiVmBH7fFePkersNGWkPG",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1940,
+            "output": 117,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ca",
+          "requestId": "req_011CiVmB4SADJV2SP93GqQAP",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1947,
+            "output": 529,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Br",
+          "requestId": "req_011CiVmB3e3PGopPrBtPTpzr",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2253,
+            "output": 669,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Cd",
+          "requestId": "req_011CiVmB5rFBP99zLvW6GT3x",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2243,
+            "output": 652,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Fe",
+          "requestId": "req_011CiVmBhNAdJZEsSRryrkyJ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1607,
+            "output": 83,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Dy",
+          "requestId": "req_011CiVmBZSRbUqd46znRnx8B",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2341,
+            "output": 268,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Fl",
+          "requestId": "req_011CiVmBjW9zVHewh6VWPoKE",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1777,
+            "output": 110,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Cs",
+          "requestId": "req_011CiVmBRwyXGWqWMqwMWDsv",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2086,
+            "output": 503,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Fr",
+          "requestId": "req_011CiVmBqoB8kQeTs5LpmHfo",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1749,
+            "output": 81,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ge",
+          "requestId": "req_011CiVmBxew2tFWjJqFxReH2",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1790,
+            "output": 104,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Fm",
+          "requestId": "req_011CiVmBqL9JCpcav7CEc94V",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2059,
+            "output": 309,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ga",
+          "requestId": "req_011CiVmBun3YYFbjY262Vh3N",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1911,
+            "output": 408,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-I",
+          "requestId": "req_011CiVmCHoc76ioiTQfQs2pW",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1661,
+            "output": 82,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-H",
+          "requestId": "req_011CiVmC13nwn1CVHrS62z1D",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1909,
+            "output": 428,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Hs",
+          "requestId": "req_011CiVmCB9WkMa8LqpK7KgRg",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1722,
+            "output": 254,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ir",
+          "requestId": "req_011CiVmCRP2JeQoQK8rHJFpS",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1880,
+            "output": 89,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-He",
+          "requestId": "req_011CiVmC93WFC3kzc13C4RPM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2364,
+            "output": 576,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Li",
+          "requestId": "req_011CiVmCZmo9GYcTkuZUUpst",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1763,
+            "output": 122,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Lu",
+          "requestId": "req_011CiVmCeZGuZ3Lxax94JDre",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1726,
+            "output": 172,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-K",
+          "requestId": "req_011CiVmCThB23jarzAUnmLSC",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1834,
+            "output": 425,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Kr",
+          "requestId": "req_011CiVmCUuqzRTgcpjf4Lpfv",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1837,
+            "output": 533,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Md",
+          "requestId": "req_011CiVmCt8MTLcTCFGGaQ5Mv",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1865,
+            "output": 116,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Mn",
+          "requestId": "req_011CiVmCzttuSJdrY9oxEzp5",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1788,
+            "output": 89,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Lv",
+          "requestId": "req_011CiVmCjDKsXVMRNTSUVu5Y",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2049,
+            "output": 481,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-N",
+          "requestId": "req_011CiVmDA6YH9benZscWZDB3",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2486,
+            "output": 129,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Mc",
+          "requestId": "req_011CiVmCseaKkf2szg1adBeg",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2084,
+            "output": 637,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Mt",
+          "requestId": "req_011CiVmD4yxckyi6W3Ch5LC7",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2008,
+            "output": 412,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Nb",
+          "requestId": "req_011CiVmDChodcF9fB4gbofho",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1821,
+            "output": 714,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ne",
+          "requestId": "req_011CiVmDT41QYuPvAd9mmGN2",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1693,
+            "output": 364,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Nd",
+          "requestId": "req_011CiVmDMWt5Q8yEUv7dTgdq",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2569,
+            "output": 657,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Nh",
+          "requestId": "req_011CiVmDV8mPeTA2KeJwrTYf",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1977,
+            "output": 481,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Np",
+          "requestId": "req_011CiVmDqDFuWRKK68shKTvG",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2066,
+            "output": 202,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Os",
+          "requestId": "req_011CiVmE5dRu12hdy1WKEqFA",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1619,
+            "output": 74,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-No",
+          "requestId": "req_011CiVmDpw9BCAABGrQmKfkB",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2017,
+            "output": 405,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-O",
+          "requestId": "req_011CiVmDwKcUhgWmZgRqNBXq",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1775,
+            "output": 291,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Pa",
+          "requestId": "req_011CiVmEEQGwGRu1MijE9aTq",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1569,
+            "output": 115,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-P",
+          "requestId": "req_011CiVmECnnVYkFkswiBM76b",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2235,
+            "output": 169,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Og",
+          "requestId": "req_011CiVmDyGwZj2BML3ViEC4e",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1779,
+            "output": 649,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Po",
+          "requestId": "req_011CiVmERx48igGjivwqpKgZ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1649,
+            "output": 104,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Rb",
+          "requestId": "req_011CiVmEcMP2oVT3adH6CQhw",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1750,
+            "output": 79,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Pb",
+          "requestId": "req_011CiVmEFNKMFEfVkTGdzhNX",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2682,
+            "output": 836,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Pm",
+          "requestId": "req_011CiVmEQNZ1KyTEGLDqzu9S",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2330,
+            "output": 493,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Rh",
+          "requestId": "req_011CiVmEnr9xydm7Lf3f9MpW",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1945,
+            "output": 166,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Rn",
+          "requestId": "req_011CiVmEtWivVyoR2AhXrbnZ",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2229,
+            "output": 193,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Pu",
+          "requestId": "req_011CiVmEbHP959mDfVnwh56G",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2788,
+            "output": 1033,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Re",
+          "requestId": "req_011CiVmEk4j2qoZDEoQqXsZC",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1828,
+            "output": 536,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Sc",
+          "requestId": "req_011CiVmF7CiAtyfffoxCYjh3",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1691,
+            "output": 104,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-S",
+          "requestId": "req_011CiVmEzfJv1LxUhieXWK3T",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2533,
+            "output": 405,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Sr",
+          "requestId": "req_011CiVmFFvqEo8kC1tcEhoYx",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1704,
+            "output": 93,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Se",
+          "requestId": "req_011CiVmFBtzHLd5R7agfkpmp",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1814,
+            "output": 364,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Tc",
+          "requestId": "req_011CiVmFRghyhiFrDs1NRoFP",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1858,
+            "output": 121,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ta",
+          "requestId": "req_011CiVmFNfdoQ9iKtu78fGNP",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1671,
+            "output": 228,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Th",
+          "requestId": "req_011CiVmFYwGtRu4soNFjhMeG",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1728,
+            "output": 88,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Ti",
+          "requestId": "req_011CiVmFcRd1RZfPF56sEVFz",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1817,
+            "output": 114,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Sm",
+          "requestId": "req_011CiVmFFs7RmfAZfjKRgQaN",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1777,
+            "output": 596,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-V",
+          "requestId": "req_011CiVmFnrvzQUyZvG4xpioN",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1700,
+            "output": 87,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Tl",
+          "requestId": "req_011CiVmFdYqfJ4fn3kKu5c57",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 2003,
+            "output": 353,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-U",
+          "requestId": "req_011CiVmFmXJvPbus7qaiFhZd",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1763,
+            "output": 180,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Tm",
+          "requestId": "req_011CiVmFiVkFpyLDEpzkN1i6",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1893,
+            "output": 259,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Yb",
+          "requestId": "req_011CiVmFzWQuQ6ycW8aZPJ7n",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1652,
+            "output": 98,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Zr",
+          "requestId": "req_011CiVmFziozogna3RAhaVcM",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1727,
+            "output": 268,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-3-Xe",
+          "requestId": "req_011CiVmFviD3tQ8QryPz5yoj",
+          "servedBy": "claude-opus-5-5",
+          "stopReason": "end_turn",
+          "usage": {
+            "input": 1896,
+            "output": 565,
+            "cache_read": 0
+          }
+        }
+      ],
+      "usage": {
+        "input": 424935,
+        "output": 71656,
+        "cache_read": 0
+      },
+      "estimatedCostUSD": 3.1329,
+      "servedBy": [
+        "claude-opus-5-5"
+      ],
+      "noAnswer": []
+    }
+  ],
+  "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc"
+}

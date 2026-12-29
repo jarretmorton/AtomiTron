@@ -3,20 +3,6 @@
   "discovery": {
     "story": [
       {
-        "value": "The name cesium comes from the Latin word caesius, which means sky blue.",
-        "unit": null,
-        "uncertain": false,
-        "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-          "retrieved": "2026-11-14",
-          "via": "Los Alamos National Laboratory"
-        },
-        "verification": {
-          "status": "pass",
-          "recordId": "Cs.discovery.story.0"
-        }
-      },
-      {
         "value": "Cesium was discovered in 1860 by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff.",
         "unit": null,
         "uncertain": false,
@@ -27,7 +13,7 @@
         },
         "verification": {
           "status": "pass",
-          "recordId": "Cs.discovery.story.1"
+          "recordId": "Cs.discovery.story.0"
         }
       },
       {
@@ -41,6 +27,20 @@
         },
         "verification": {
           "status": "pass",
+          "recordId": "Cs.discovery.story.1"
+        }
+      },
+      {
+        "value": "Cesium was the first element to be discovered by spectroscopy.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
+        },
+        "verification": {
+          "status": "pass",
           "recordId": "Cs.discovery.story.2"
         }
       }
@@ -51,8 +51,8 @@
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "IUPAC CIAAW"
       },
       "verification": {
         "status": "pass",
@@ -81,7 +81,7 @@
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -106,54 +106,10 @@
   ],
   "records": [
     {
-      "id": "Cs.discovery.year",
-      "subject": {
-        "entity": "element:Cs",
-        "field": "/discovery/year"
-      },
-      "method": "agent",
-      "claimedValue": 1860,
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Cesium was discovered spectroscopically in 1860 by Bunsen and Kirchhoff in mineral water from Durkheim.",
-      "evidence": "Cesium was discovered spectroscopically in 1860 by Bunsen and Kirchhoff in mineral water from Durkheim.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
       "id": "Cs.discovery.story.0",
       "subject": {
         "entity": "element:Cs",
         "field": "/discovery/story/0"
-      },
-      "method": "agent",
-      "claimedValue": "The name cesium comes from the Latin word caesius, which means sky blue.",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "From the Latin word caesius, sky blue.",
-      "evidence": "From the Latin word caesius, sky blue.",
-      "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
-      "consistency": {
-        "runs": 3,
-        "agreeing": 3
-      },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
-    },
-    {
-      "id": "Cs.discovery.story.1",
-      "subject": {
-        "entity": "element:Cs",
-        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Cesium was discovered in 1860 by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff.",
@@ -172,10 +128,10 @@
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
     },
     {
-      "id": "Cs.discovery.story.2",
+      "id": "Cs.discovery.story.1",
       "subject": {
         "entity": "element:Cs",
-        "field": "/discovery/story/2"
+        "field": "/discovery/story/1"
       },
       "method": "agent",
       "claimedValue": "Cesium was first isolated in 1882 by the German chemist Carl Setterberg.",
@@ -226,16 +182,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "It is also used in photoelectric cells",
-      "evidence": "It is also used in photoelectric cells",
+      "retrievedValue": "Cesium metal is used in photoelectric cells",
+      "evidence": "Cesium metal is used in photoelectric cells",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Cs.uses.2",
@@ -258,6 +214,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Cs.discovery.story.2",
+      "subject": {
+        "entity": "element:Cs",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Cesium was the first element to be discovered by spectroscopy.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Cesium was the first element to be discovered by spectroscopy.",
+      "evidence": "Cesium was the first element to be discovered by spectroscopy.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Cs.discovery.year",
+      "subject": {
+        "entity": "element:Cs",
+        "field": "/discovery/year"
+      },
+      "method": "agent",
+      "claimedValue": 1860,
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
+      "upstream": "IUPAC CIAAW",
+      "retrievedValue": "Caesium was discovered by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff in 1860.",
+      "evidence": "Caesium was discovered by the German chemist Robert Wilhelm Bunsen and the German physicist Gustav Robert Kirchhoff in 1860.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

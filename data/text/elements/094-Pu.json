@@ -17,12 +17,12 @@
         }
       },
       {
-        "value": "Seaborg first considered the name plutium, but later thought it did not sound as good as plutonium.",
+        "value": "Plutonium was named after Pluto, which was still considered a planet at the time.",
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=History",
-          "retrieved": "2026-11-14",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory"
         },
         "verification": {
@@ -34,13 +34,13 @@
   },
   "uses": [
     {
-      "value": "A form of plutonium has been used to power things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
+      "value": "A type of plutonium is used to provide electricity for space probes that travel too far from the sun to use solar power.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-        "retrieved": "2026-11-14",
-        "via": "Los Alamos National Laboratory"
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
       },
       "verification": {
         "status": "pass",
@@ -48,12 +48,12 @@
       }
     },
     {
-      "value": "Plutonium can be used to make a fuel called MOX for nuclear power reactors.",
+      "value": "Plutonium is used as a power and heat source for things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -62,12 +62,12 @@
       }
     },
     {
-      "value": "A form of plutonium was once used to power artificial heart pacemakers, but it has been replaced by lithium-based cells.",
+      "value": "Plutonium is a key material in the development of industrial nuclear reactors and nuclear power.",
       "unit": null,
       "uncertain": false,
       "source": {
         "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-        "retrieved": "2026-11-14",
+        "retrieved": "2026-12-29",
         "via": "Los Alamos National Laboratory"
       },
       "verification": {
@@ -106,20 +106,20 @@
         "field": "/discovery/story/1"
       },
       "method": "agent",
-      "claimedValue": "Seaborg first considered the name plutium, but later thought it did not sound as good as plutonium.",
+      "claimedValue": "Plutonium was named after Pluto, which was still considered a planet at the time.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Seaborg originally considered the name \"plutium\", but later thought that it did not sound as good as \"plutonium.\"",
-      "evidence": "Seaborg originally considered the name \"plutium\", but later thought that it did not sound as good as \"plutonium.\"",
+      "retrievedValue": "He suggested that the new element be named for the next planet, Pluto, which was still considered a planet at the time",
+      "evidence": "He suggested that the new element be named for the next planet, Pluto, which was still considered a planet at the time",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Pu.uses.0",
@@ -128,20 +128,20 @@
         "field": "/uses/0"
       },
       "method": "agent",
-      "claimedValue": "A form of plutonium has been used to power things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
+      "claimedValue": "A type of plutonium is used to provide electricity for space probes that travel too far from the sun to use solar power.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Pu-238 has also been used to power instruments left on the Moon by Apollo astronauts, weather satellites and interplanetary probes",
-      "evidence": "Pu-238 has also been used to power instruments left on the Moon by Apollo astronauts, weather satellites and interplanetary probes",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Plutonium-238 is used in radioisotope thermoelectric generators to provide electricity for space probes that venture too far from the sun to use solar power",
+      "evidence": "Plutonium-238 is used in radioisotope thermoelectric generators to provide electricity for space probes that venture too far from the sun to use solar power",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Pu.uses.1",
@@ -150,20 +150,20 @@
         "field": "/uses/1"
       },
       "method": "agent",
-      "claimedValue": "Plutonium can be used to make a fuel called MOX for nuclear power reactors.",
+      "claimedValue": "Plutonium is used as a power and heat source for things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "plutonium and uranium which can be used to form a mixed U/Pu oxide or \"MOX\" fuel for reuse in nuclear power reactors",
-      "evidence": "plutonium and uranium which can be used to form a mixed U/Pu oxide or \"MOX\" fuel for reuse in nuclear power reactors",
+      "retrievedValue": "It is also used as a power and heat source for instruments left on the Moon by Apollo astronauts, weather satellites",
+      "evidence": "It is also used as a power and heat source for instruments left on the Moon by Apollo astronauts, weather satellites",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     },
     {
       "id": "Pu.uses.2",
@@ -172,20 +172,20 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "A form of plutonium was once used to power artificial heart pacemakers, but it has been replaced by lithium-based cells.",
+      "claimedValue": "Plutonium is a key material in the development of industrial nuclear reactors and nuclear power.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "Plutonium-238 was at one time used successfully to power artificial heart pacemakers but has been replaced by lithium-based primary cells.",
-      "evidence": "Plutonium-238 was at one time used successfully to power artificial heart pacemakers but has been replaced by lithium-based primary cells.",
+      "retrievedValue": "is a key material in the development of industrial nuclear reactors and nuclear power",
+      "evidence": "is a key material in the development of industrial nuclear reactors and nuclear power",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

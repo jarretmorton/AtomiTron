@@ -16,7 +16,7 @@
       "retrievedValue": 25,
       "evidence": "RecordNumber 25",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Mn",
       "evidence": "Mn",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Manganese",
       "evidence": "Manganese",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 4,
       "evidence": "4",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 7,
       "evidence": "7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -130,7 +130,7 @@
       "retrievedValue": 54.938043,
       "evidence": "54.938 043(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -146,13 +146,9 @@
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=Atomic-Weight",
           "upstream": "Jefferson Lab",
           "value": "54.938044"
-        },
-        {
-          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=Atomic-Weight",
-          "upstream": "Los Alamos National Laboratory",
-          "value": "54.94"
         }
-      ]
+      ],
+      "notes": "older values not matching CIAAW: Los Alamos National Laboratory 54.938046"
     },
     {
       "id": "Mn.electronConfiguration",
@@ -166,9 +162,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Ar] 3d5 4s2",
-      "evidence": "[Ar]4s23d5",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d5",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +193,7 @@
       "retrievedValue": 1.55,
       "evidence": "1.55 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -219,7 +215,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -240,7 +236,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -262,7 +258,7 @@
       "retrievedValue": 1246.0,
       "evidence": "1519 K (1246°C or 2275°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -275,7 +271,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=Melting-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "1246°C"
+          "value": "1519 K (1245.85 °C, 2274.53 °F)"
         }
       ]
     },
@@ -293,7 +289,7 @@
       "retrievedValue": 2061.0,
       "evidence": "2334 K (2061°C or 3742°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -306,7 +302,7 @@
         {
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "2061°C"
+          "value": "2334 K (2060.85 °C, 3741.53 °F)"
         }
       ]
     },
@@ -324,7 +320,7 @@
       "retrievedValue": 7.3,
       "evidence": "7.3 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -346,7 +342,7 @@
       "retrievedValue": 55,
       "evidence": "55Mn",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -367,7 +363,7 @@
       "retrievedValue": 54.938043,
       "evidence": "54.938 043(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -395,7 +391,7 @@
       "retrievedValue": 1.0,
       "evidence": "1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -424,7 +420,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -443,7 +439,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 25,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -463,7 +459,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 25,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -483,7 +479,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 30,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -513,7 +509,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -561,16 +557,16 @@
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=History",
       "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "isolated by Gahn in 1774 by reduction of the dioxide with carbon.",
-      "evidence": "isolated by Gahn in 1774 by reduction of the dioxide with carbon.",
+      "retrievedValue": "Johan Gahn purified manganese for the first time in 1774, proving that manganese was indeed its own element.",
+      "evidence": "Johan Gahn purified manganese for the first time in 1774, proving that manganese was indeed its own element.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T08:47:18Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac",
+      "notes": "re-checked after PubChem reworded the passage; prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-recheck-52483612226"
     },
     {
       "id": "Mn.uses.0",
@@ -623,12 +619,12 @@
         "field": "/uses/2"
       },
       "method": "agent",
-      "claimedValue": "Manganese dioxide is used in dry cells.",
+      "claimedValue": "Manganese dioxide is used as a drying agent in black paints.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=Uses",
-      "upstream": "Los Alamos National Laboratory",
-      "retrievedValue": "The dioxide (pyrolusite) is used as a depolarizer in dry cells",
-      "evidence": "The dioxide (pyrolusite) is used as a depolarizer in dry cells",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "and as a drying agent in black paints.",
+      "evidence": "and as a drying agent in black paints.",
       "result": "pass",
       "checkedAt": "2026-11-14T06:32:14Z",
       "consistency": {
@@ -645,20 +641,20 @@
         "field": "/uses/3"
       },
       "method": "agent",
-      "claimedValue": "Manganese dioxide is used as a drying agent in black paints.",
+      "claimedValue": "Soda cans are made of aluminum alloyed with manganese to make the metal corrosion resistant.",
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/25#section=Uses",
-      "upstream": "Jefferson Lab",
-      "retrievedValue": "and as a drying agent in black paints.",
-      "evidence": "and as a drying agent in black paints.",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Soda cans are made of aluminum alloyed with manganese to make the metal corrosion resistant.",
+      "evidence": "Soda cans are made of aluminum alloyed with manganese to make the metal corrosion resistant.",
       "result": "pass",
-      "checkedAt": "2026-11-14T06:32:14Z",
+      "checkedAt": "2026-12-29T09:15:56Z",
       "consistency": {
         "runs": 3,
         "agreeing": 3
       },
-      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
-      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

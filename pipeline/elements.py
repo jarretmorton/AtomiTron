@@ -3,6 +3,8 @@
     python -m pipeline.elements            # all 118, using the download cache
     python -m pipeline.elements --refresh  # fetch everything again
     python -m pipeline.elements --only 11  # one element, for debugging
+    python -m pipeline.elements --only 33 --recheck meltingPoint boilingPoint
+                                           # re-verify just these fields and save them
 
 Writes data/verified/elements/, verification/records/elements/ and a release
 report in verification/reports/. Text facts (history, uses) are added by a
@@ -22,7 +24,7 @@ from typing import Any, Callable
 
 from . import parse as P
 from .derive import (
-    MAIN_GROUPS, derive, electron_count, normalize_configuration, parse_configuration, source_order_configuration,
+    MAIN_GROUPS, abbreviate_configuration, derive, electron_count, normalize_configuration, parse_configuration, source_order_configuration,
 )
 from .fetch import fetch
 from .nist import PhaseData, phase_data
@@ -56,6 +58,11 @@ CONTRIBUTORS = {
     "Atomic Mass Data Center": "IAEA Atomic Mass Data Center",
     "PubChem": "PubChem",
 }
+
+# In November 2026 Los Alamos labelled these figures "whitephosphorus". The
+# numbers are the same today, without the label, so shown alone they would
+# read as true of every form (left out, 2026-12-29).
+LOST_LABEL = {("P", "/meltingPoint"), ("P", "/boilingPoint")}
 
 TEMP_TOLERANCE_C = 1.0  # methodology section 5
 ROOM_C = 25.0
@@ -388,10 +395,10 @@ class ElementBuilder:
         if "Los Alamos National Laboratory" in parsed:
             raw = parsed["Los Alamos National Laboratory"][0]
             corroboration = [{"sourceUrl": LT_CONFIGS, "upstream": "LibreTexts Chemistry", "value": lt}] if "LibreTexts Chemistry" in parsed else None
-            normalized = normalize_configuration(raw)
+            normalized = abbreviate_configuration(raw)
             written = source_order_configuration(raw)
-            # The app lists subshells shell by shell; PubChem may order them
-            # differently. Keep the source's spelling so a reader can match it.
+            # The app lists subshells shell by shell after a noble-gas core;
+            # PubChem may order them differently or write the core out. Keep the source's spelling so a reader can match it.
             self.add("/electronConfiguration", normalized, None, heading, "Los Alamos National Laboratory", raw,
                      as_written=written if written != normalized else None,
                      uncertain=predicted, corroboration=corroboration,
@@ -441,6 +448,10 @@ class ElementBuilder:
                 parsed[who], raws[who] = t, raw
         if not parsed:
             return
+        if (self.symbol, pointer) in LOST_LABEL:
+            self.drops.append((pointer, "holds only for white phosphorus, which the source no longer says: "
+                               + "; ".join(f"{w} {raws[w]}" for w in parsed)))
+            return
         if any(t.qualifier for t in parsed.values()):
             self.drops.append((pointer, "qualified value (a specific form or condition): " + "; ".join(f"{w} {raws[w]}" for w in parsed)))
             return
@@ -453,6 +464,7 @@ class ElementBuilder:
                 return
             w, t = ranged[0]
             self.add(pointer, {"min": t.celsius.low.value, "max": t.celsius.high.value}, "°C", heading, w, raws[w], uncertain=True,
+                     as_written=re.sub(r", \w+$", "", raws[w]) if "°C" not in raws[w] else None,
                      notes="predicted or extrapolated; stated as a range by the source")
             return
 
@@ -548,7 +560,7 @@ class ElementBuilder:
         if h == "Stable":
             self.add(pointer, "Stable", None, heading, via, "Stable")
         else:
-            self.add(pointer, h.value.value, h.unit, heading, via, f"{h.value.text} {h.unit} ± {h.uncertainty:g}")
+            self.add(pointer, h.value.value, h.unit, heading, via, f"{h.value.text} {h.unit} ({h.uncertainty:g})")
 
     def isotopes(self) -> int | None:
         """Adds the isotope facts and returns the mass number the atom shows."""
@@ -688,6 +700,16 @@ class ElementBuilder:
                 fail(["/meltingPoint", "/boilingPoint", "/state"], f"Liquid at room temperature but melts at {mp} °C, boils at {bp} °C")
             if s == "Gas" and ((bp is not None and not bp < ROOM_C) or (mp is not None and not mp < ROOM_C)):
                 fail(["/meltingPoint", "/boilingPoint", "/state"], f"Gas at room temperature but melts at {mp} °C, boils at {bp} °C")
+        if state and state["uncertain"]:
+            # Two predictions can contradict each other (oganesson: "Expected to
+            # be a Gas", yet predicted to boil above 160 °C). The ranges say how
+            # sure they are; the bare word doesn't, so the word is left out.
+            mp, bp = (self.facts.get(p, {}).get("value") for p in ("/meltingPoint", "/boilingPoint"))
+            low, high = (lambda v: isinstance(v, dict) and v["max"] < ROOM_C), (lambda v: isinstance(v, dict) and v["min"] > ROOM_C)
+            word = state["value"].split()[-1]
+            if (word == "Gas" and (high(mp) or high(bp))) or (word == "Solid" and (low(mp) or low(bp))) or (
+                    word == "Liquid" and (high(mp) or low(bp))):
+                self.drop("/state", f"predicted {word!r} contradicts the predicted melting point {mp} °C or boiling point {bp} °C")
         weight = self.facts.get("/atomicWeight")
         natural = [m.group(1) for p in self.facts if (m := re.fullmatch(r"(/isotopes/\d+)/abundance", p))]
         masses = [self.facts[f"{b}/atomicMass"]["value"] for b in natural if f"{b}/atomicMass" in self.facts]
@@ -807,11 +829,36 @@ def write_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
+# Fields no other fact is derived from, so they can be replaced on their own.
+RECHECKABLE = ("electronegativity", "meltingPoint", "boilingPoint", "density")
+
+
+def replace_fields(element: dict, records: dict, built: Built, fields: list[str]) -> None:
+    """Replace the named fields of a published element, and their records, with
+    freshly verified ones. A field that no longer passes is removed."""
+    pointers = {f"/{f}" for f in fields}
+    fresh = {r["subject"]["field"]: r for r in built.records if r["subject"]["field"] in pointers}
+    kept = []
+    for r in records["items"]:
+        r = fresh.pop(r["subject"]["field"], None) if r["subject"]["field"] in pointers else r
+        if r:
+            kept.append(r)
+    records["items"] = kept + list(fresh.values())
+    for f in fields:
+        element.pop(f, None)
+        if f in built.element:
+            element[f] = built.element[f]
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refresh", action="store_true", help="fetch from the sources again instead of using the cache")
     ap.add_argument("--only", type=int, help="process a single atomic number and print the result")
+    ap.add_argument("--recheck", nargs="+", choices=RECHECKABLE, metavar="FIELD",
+                    help="with --only: update just these fields in the published files (" + ", ".join(RECHECKABLE) + ")")
     args = ap.parse_args(argv)
+    if args.recheck and not args.only:
+        ap.error("--recheck needs --only")
 
     checked_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     nist_cache: dict[str, PhaseData | None] = {}
@@ -831,6 +878,12 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.only:
         z, sym, built = results[0]
+        if args.recheck and built.element:
+            name = f"{z:03d}-{sym}.json"
+            data, records = (json.loads((d / name).read_text("utf-8")) for d in (DATA_DIR, RECORDS_DIR))
+            replace_fields(data["items"][0], records, built, args.recheck)
+            write_json(DATA_DIR / name, data)
+            write_json(RECORDS_DIR / name, records)
         print(json.dumps({"drops": built.drops, "notes": built.notes, "element": built.element}, indent=2, ensure_ascii=False))
         return
 
