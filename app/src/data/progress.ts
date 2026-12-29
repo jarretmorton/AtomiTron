@@ -5,7 +5,7 @@
 
 import { CHALLENGES, isClue, type Challenge } from '../content/challenges';
 import { parseFormula } from './chemistry';
-import { makeable, type Discoveries } from './discoveries';
+import { compoundsMade, makeable, type Discoveries } from './discoveries';
 import { isRenderable } from './facts';
 import type { ReactionData } from './reactions';
 import type { Reaction } from './schema';
@@ -22,8 +22,14 @@ const reactionsSeen = (seen: Discoveries, data: ReactionData): Reaction[] => dat
 /** How far a challenge has come. */
 export function challengeProgress(c: Challenge, seen: Discoveries, data: ReactionData): { have: number; need: number } {
   if (isClue(c)) return { have: Number(c.make in seen), need: 1 };
-  const have = reactionsSeen(seen, data).filter((r) => c.match(r, (id) => id.startsWith('compound:') && id in seen)).length;
+  const have = reactionsSeen(seen, data).filter((r) => answers(c, r, seen, data)).length;
   return { have: Math.min(have, c.count), need: c.count };
+}
+
+/** Whether a combination is what a challenge asks for, before it has been watched. */
+export function answers(c: Challenge, r: Reaction, seen: Discoveries, data: ReactionData): boolean {
+  if (isClue(c)) return compoundsMade(r, data).some((x) => x.id === c.make);
+  return c.match(r, (id) => id.startsWith('compound:') && id in seen);
 }
 
 export function challengesDone(seen: Discoveries, data: ReactionData): Challenge[] {
