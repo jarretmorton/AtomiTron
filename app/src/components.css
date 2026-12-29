@@ -759,8 +759,19 @@ a.chip {
   text-decoration: none;
 }
 
+/* At the right of what was picked; on a phone it wraps to its own line. */
 .keep-going {
-  margin: 16px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+@media (max-width: 719px) {
+  .keep-going {
+    flex-basis: 100%;
+  }
 }
 
 /* A formula's small numbers don't make its chip taller than the others. */

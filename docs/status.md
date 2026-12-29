@@ -119,8 +119,9 @@ Jarret chose press and hold from four mockups, and dropped the Combine tab.
   table.
 - **No split screen:** the first version showed the result in a bar under the
   table. Jarret had it removed the same day.
-- **The result page** with its five layers is at `#/combine/Na+Cl`, and ends
-  with "Keep going with" for what was made. `#/combine` alone, the old tab's
+- **The result page** with its five layers is at `#/combine/Na+Cl`, and starts
+  with what was picked (elements link to their pages) and "Keep going with"
+  for what was made. `#/combine` alone, the old tab's
   address, shows the table.
 - **From an element page:** Combine opens the table with that element picked
   (`#/table/Na`). It's there when a checked reaction uses the element.
