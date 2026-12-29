@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { BLANK, CHALLENGES, blanked, clueFact, isClue } from '../app/src/content/challenges';
 import { backupName, makeBackup, planRestore } from '../app/src/data/backup';
+import { parseFormula } from '../app/src/data/chemistry';
 import { discover, makeable, readDiscoveries, type Discoveries } from '../app/src/data/discoveries';
 import { isRenderable } from '../app/src/data/facts';
 import { badges, challengesDone, earned, newlyDone } from '../app/src/data/progress';
@@ -37,6 +38,20 @@ describe('challenges', () => {
     // With a question of its own, the statement needs no blank.
     if (c.ask) expect(String(fact.value).toLowerCase()).toContain(/make (.+)\?/.exec(c.ask)![1]);
     else expect(shown).toContain(BLANK);
+  });
+
+  it.each(CHALLENGES.filter(isClue).map((c) => [c.id, c] as const))('%s has a hint that never gives the answer', (_, c) => {
+    const compound = data.compounds.get(c.make)!;
+    expect(c.hint).not.toBe(c.record);
+    const fact = clueFact(compound, c.hint)!;
+    expect(isRenderable(fact)).toBe(true);
+    const shown = blanked(String(fact.value), compound.name.value).toLowerCase();
+    expect(shown).toContain(BLANK);
+    // Nor any element in it: "sodium", "oxygen".
+    for (const symbol of Object.keys(parseFormula(compound.formula.value)!)) {
+      const name = [...data.compounds.values()].find((x) => x.element === `element:${symbol}`)!.name.value;
+      expect(shown).not.toContain(name.toLowerCase());
+    }
   });
 
   it('start undone, and are all done, with every badge, once everything has been watched', () => {
