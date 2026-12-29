@@ -16,6 +16,7 @@ import {
   fromTokens,
   loadReactions,
   pickables,
+  resultHref,
   substanceFor,
   type EnergyTerm,
   type ReactionData,
@@ -131,11 +132,14 @@ function realChemistry(r: Reaction, data: ReactionData): HTMLElement[] {
   return out;
 }
 
-function substanceCard(c: Compound): HTMLElement {
+/** Everything known about a substance. The journal shows it too, under a heading of its own. */
+export function substanceCard(c: Compound, heading = true): HTMLElement {
   const card = el('div', 'substance');
-  const head = el('h3', undefined);
-  head.append(formulaNode(isRenderable(c.formula) ? c.formula.value : '?'));
-  card.append(head);
+  if (heading) {
+    const head = el('h3', undefined);
+    head.append(formulaNode(isRenderable(c.formula) ? c.formula.value : '?'));
+    card.append(head);
+  }
   // What it looks like as a structure: PubChem's drawing, and a 3D model you
   // can turn (molecules) or a small crystal (salts with a verified statement).
   const visuals = el('div', 'visual-row');
@@ -276,7 +280,7 @@ function entryView(r: Reaction, data: ReactionData, scale: number): HTMLElement 
   art.append(energy);
 
   const made = (r.products ?? []).map((s) => data.compounds.get(s.substance)).filter((c): c is Compound => !!c);
-  art.append(layer(4, made.length > 1 ? 'The new substances' : 'The new substance', false, ...made.map(substanceCard)));
+  art.append(layer(4, made.length > 1 ? 'The new substances' : 'The new substance', false, ...made.map((c) => substanceCard(c))));
   art.append(layer(5, 'The real chemistry', false, ...realChemistry(r, data)));
   return art;
 }
@@ -337,7 +341,7 @@ function resultView(tokens: string[], data: ReactionData): HTMLElement {
       for (const r of near.slice(0, 8)) {
         const li = el('li');
         const a = el('a', undefined, r.title);
-        a.href = `#/combine/${r.inputs.map((i) => pickables(data).find((p) => p.id === i)?.token ?? '').join('+')}`;
+        a.href = resultHref(r, data);
         li.append(a);
         ul.append(li);
       }

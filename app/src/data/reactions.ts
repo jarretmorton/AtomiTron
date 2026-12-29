@@ -78,6 +78,12 @@ export function fromTokens(tokens: string[], data: ReactionData): { ids: EntityI
   return { ids, unknown };
 }
 
+/** The address of an entry's result page. */
+export function resultHref(r: Reaction, data: ReactionData): string {
+  const items = pickables(data);
+  return `#/combine/${r.inputs.map((i) => encodeURIComponent(items.find((p) => p.id === i)?.token ?? '')).join('+')}`;
+}
+
 const sameSet = (a: readonly string[], b: readonly string[]) => a.length === b.length && a.every((x) => b.includes(x));
 
 /** The entries a selection finds: those whose inputs are exactly the selection. */

@@ -22,6 +22,8 @@
   --rule: #d6d8d3;
   --link: #0068a3;
   --on-link: #ffffff; /* lettering on a button filled with --link */
+  --danger: #b3261e; /* a button that replaces or deletes */
+  --on-danger: #ffffff;
 
   /* Periodic-table classes: Okabe-Ito hues as tints, with darker edges and
      shapes so color never carries meaning alone. Edges clear 3:1 on their tint. */
@@ -72,6 +74,8 @@
     --rule: #2e343b;
     --link: #56b4e9;
     --on-link: #121519;
+  --danger: #ff8a80;
+  --on-danger: #121519;
     --metal-bg: #183449;
     --metal-edge: #56b4e9;
     --semi-bg: #133a30;
@@ -97,6 +101,8 @@
   --rule: #2e343b;
   --link: #56b4e9;
   --on-link: #121519;
+  --danger: #ff8a80;
+  --on-danger: #121519;
   --metal-bg: #183449;
   --metal-edge: #56b4e9;
   --semi-bg: #133a30;
@@ -432,24 +438,6 @@ h1 {
   margin: 0 0 8px;
   font-size: var(--fs-2xl);
   line-height: 1.2;
-}
-
-.placeholder {
-  max-width: 40rem;
-  padding: 24px;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-}
-
-.placeholder p {
-  margin: 0 0 8px;
-}
-
-.placeholder .coming {
-  margin: 16px 0 0;
-  color: var(--muted);
-  font-size: var(--fs-md);
 }
 
 /* ---- Footer -------------------------------------------------------------- */

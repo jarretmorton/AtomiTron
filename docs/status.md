@@ -1,9 +1,35 @@
 # AtomiTron status
 
-*Updated 2026-12-29. Phases 1 to 3 are built, merged and live: all 118
-elements, and Combine mode with 57 compounds and 49 reactions. Phase 4
-(journal and challenges) hasn't started. The element data was refreshed from
-PubChem on 2026-12-29 (see below).*
+*Updated 2026-12-29. Phases 1 to 3 are merged and live: all 118 elements,
+and Combine mode with 57 compounds and 49 reactions. Phase 4 (journal,
+challenges, badges, backup) is built and waiting for Jarret's review. Phase 5
+(open questions, Spot the Error) hasn't started.*
+
+## Phase 4: journal, challenges and badges (2026-12-29)
+
+- **Compounds** (`#/journal`): everything made on this device, by day. A row
+  opens to the same verified facts and citations as on its result page, with
+  links to make it again. What's still to find is counted, never named.
+- **Challenges** (`#/journal/challenges`, `app/src/content/challenges.ts`): 14,
+  all optional. Nine are clues: a verified statement with the compound's name
+  blanked out and its citation kept (following it gives the answer away, on
+  purpose). Five ask for something to be found, such as a pair that doesn't
+  react. No new facts were written. The spec's "table salt" reads "salt",
+  because no verified statement calls sodium chloride table salt.
+- **Badges** (`#/journal/badges`, `app/src/data/progress.ts`): 11, with fixed
+  targets, so new reactions never take one back.
+- **What's stored:** only `atomitron.discoveries`, which now holds reaction ids
+  beside the compound ids, each with its first day. Challenges and badges are
+  worked out from it. A combination counts once it has played to its end.
+- **Journal backup** (Settings): Back up and Restore from backup, with the
+  words and rules of the other apps' Library backup. Restoring makes the
+  journal match the file exactly, and asks first.
+- **Checkpoint 2** (spec 10.4a) comes now: a spot review of about 25 facts,
+  weighted toward reactions and energies. Not prepared yet.
+- **Still to see on the iPad mini:** Back up opening the share sheet from the
+  Home Screen app, and picking the file again in Restore.
+- **For phase 5:** hypotheses and discovered questions join the journal, and
+  its backup.
 
 ## The reaction stage (2026-12-29)
 
@@ -27,8 +53,8 @@ dragged forward or back, by the picture or the slider.
   licence and `endsStage` in `media.ts`; salt is the only one so far.
 - **New discovery:** the first time a compound is made on a device, the stage
   says so and counts it. Ids and dates are in `localStorage` under
-  `atomitron.discoveries` (`app/src/data/discoveries.ts`), ready for the
-  phase 4 journal, which should also back them up.
+  `atomitron.discoveries` (`app/src/data/discoveries.ts`), read by
+  the journal.
 - **Moved:** the hazard box sits right under the stage, and the looping
   electron diagram is now in "The bond".
 - **Fixed on the way:** pure elements among the products (splitting water)
@@ -402,8 +428,7 @@ Addonaut and AlphaBrick:
 - On a phone the version follows the name on one line, as in the other apps
   (2026-12-26). To make room beside four buttons, the name is 16px up to 400px
   wide, and the version is hidden under 350px (it's still in Settings, under
-  About). Journal stays in the banner as a reminder that it's coming, though
-  it's only a placeholder until phase 4.
+  About).
 - **Common sizes** (2026-12-26): text is 11, 12, 14, 16, 20 or 24px and
   buttons are 36 or 44px, as `--fs-*` and `--btn-*` in `styles.css`, the
   same as in the other apps. A 36px button still takes taps 44px high (spec
