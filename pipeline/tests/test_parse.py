@@ -95,6 +95,14 @@ class Temperatures(unittest.TestCase):
         t = P.temperature("44.15(whitephosphorus)")
         self.assertEqual((t.qualifier, t.celsius), ("whitephosphorus", None))
 
+    def test_kelvin_only_predictions(self):
+        t = P.temperature("283 ± 11 K, predicted")
+        self.assertEqual((t.celsius.low.value, t.celsius.high.value, t.marker), (-1.15, 20.85, "predicted"))
+        t = P.temperature("637–780 K, extrapolated")
+        self.assertEqual((t.celsius.low.value, t.celsius.high.value), (363.85, 506.85))
+        self.assertFalse(P.temperature("1800 K, predicted").celsius.is_range)
+        self.assertIsNone(P.temperature("1800 K"))  # a measurement must state °C itself
+
     def test_unknown_shape(self):
         self.assertIsNone(P.temperature("hot"))
 
@@ -116,6 +124,12 @@ class Isotopes(unittest.TestCase):
         self.assertEqual((h.value.value, h.unit), (4.21, "My"))
         self.assertGreater(h.seconds, P.half_life("2.6 My ± 0.4").seconds)
         self.assertEqual(P.half_life("Stable"), "Stable")
+        self.assertIsNone(P.half_life("Stable (>15Zy)"))  # a bound, not a measurement
+        new = P.half_life("4.21 My (0.16)")
+        self.assertEqual((new.value.value, new.unit, new.uncertainty), (4.21, "My", 0.16))
+        self.assertIsNone(P.half_life("2 ms (>260ns) [Estimated]"))
+        self.assertEqual(P.amdc_mass("1.00782503191 (0.00000000001)").value, 1.00782503191)
+        self.assertIsNone(P.amdc_mass("7.052801 (0.001077) [Estimated]"))
         for s in ("2 s [Estimated]", ">80 us", "Not-specified", "Stable >1.3Ey"):
             self.assertIsNone(P.half_life(s), s)
 

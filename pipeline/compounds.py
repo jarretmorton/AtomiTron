@@ -492,10 +492,42 @@ def input_id(sub: dict) -> str:
     return sub.get("element") or sub["id"]
 
 
+def rederive_states() -> None:
+    """Point each published element's derived state at the melting and boiling
+    points that are published now."""
+    data_path, records_path = ROOT / "data" / "verified" / "compounds.json", ROOT / "verification" / "records" / "reactions.json"
+    data, records = (json.loads(p.read_text("utf-8")) for p in (data_path, records_path))
+    b = Builder(refresh=False)
+    for s in data["items"]:
+        old = s["standardState"]
+        if not s.get("element") or "derivation" not in old:
+            continue
+        b.records = []
+        fresh = {"id": s["id"], "key": s["id"]}
+        b.element_state(fresh, s["element"].split(":")[1])
+        new = fresh.get("standardState")
+        if new is None or new["value"] != old["value"]:
+            raise SystemExit(f"{s['id']}: its state can no longer be derived as {old['value']!r}")
+        if new["derivation"] == old["derivation"]:
+            new = old  # nothing changed: keep the record as it was
+        else:
+            i = next(i for i, r in enumerate(records["items"]) if r["id"] == b.records[0]["id"])
+            records["items"][i] = b.records[0]
+            print(f"{s['id']}: state now derived from {', '.join(new['derivation']['inputs'])}")
+        s["standardState"] = new
+    for path, content in ((data_path, data), (records_path, records)):
+        path.write_text(json.dumps(content, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refresh", action="store_true")
+    ap.add_argument("--states", action="store_true",
+                    help="only re-derive published elements' states, after pipeline.elements changed their temperatures")
     args = ap.parse_args(argv)
+    if args.states:
+        rederive_states()
+        return
     defs = json.loads(DEFINITIONS.read_text("utf-8"))
     b = Builder(args.refresh)
     subs = {k: s for k, d in defs["substances"].items() if (s := b.substance(k, d))}

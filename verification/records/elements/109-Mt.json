@@ -16,7 +16,7 @@
       "retrievedValue": 109,
       "evidence": "RecordNumber 109",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Mt",
       "evidence": "Mt",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Meitnerium",
       "evidence": "Meitnerium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 7,
       "evidence": "7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 9,
       "evidence": "9",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -128,15 +128,15 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/109#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Rn] 5f14 6d7 7s2",
-      "evidence": "[Rn]7s25f146d7(calculated)",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d7",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "predicted: marked by the source"
+      "notes": "predicted: calculated for Z >= 104"
     },
     {
       "id": "Mt.state",
@@ -152,7 +152,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -174,7 +174,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -189,20 +189,20 @@
         "field": "/longestLivedIsotopeMassNumber"
       },
       "method": "extract",
-      "claimedValue": 277,
+      "claimedValue": 278,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/109#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 277,
-      "evidence": "277Mt",
+      "retrievedValue": 278,
+      "evidence": "278Mt",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
       },
       "verifier": "pipeline/elements.py",
-      "notes": "longest measured half-life among 8 ground-state isotopes; near tie with Mt-278 (6 s), whose uncertainty overlaps"
+      "notes": "longest measured half-life among 8 ground-state isotopes"
     },
     {
       "id": "Mt.isotopes.0.massNumber",
@@ -211,14 +211,14 @@
         "field": "/isotopes/0/massNumber"
       },
       "method": "extract",
-      "claimedValue": 277,
+      "claimedValue": 278,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/109#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 277,
-      "evidence": "277Mt",
+      "retrievedValue": 278,
+      "evidence": "278Mt",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -232,14 +232,14 @@
         "field": "/isotopes/0/halfLife"
       },
       "method": "extract",
-      "claimedValue": 9.0,
+      "claimedValue": 6.0,
       "unit": "s",
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/109#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": 9.0,
-      "evidence": "9 s ± 6",
+      "retrievedValue": 6.0,
+      "evidence": "6 s (3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -258,7 +258,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 109,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -278,7 +278,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 109,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -293,12 +293,12 @@
         "field": "/atom/neutrons"
       },
       "method": "derive",
-      "claimedValue": 168,
+      "claimedValue": 169,
       "unit": null,
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
-      "retrievedValue": 168,
+      "retrievedValue": 169,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -334,7 +334,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1

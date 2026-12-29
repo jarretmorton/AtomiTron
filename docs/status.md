@@ -2,40 +2,35 @@
 
 *Updated 2026-12-29. Phases 1 to 3 are built, merged and live: all 118
 elements, and Combine mode with 57 compounds and 49 reactions. Phase 4
-(journal and challenges) hasn't started. PubChem has changed its element data
-since November, and the pipeline needs updating for it (see below).*
+(journal and challenges) hasn't started. The element data was refreshed from
+PubChem on 2026-12-29 (see below).*
 
-## PubChem changed its element data (found 2026-12-29)
+## Element data refreshed (2026-12-29)
 
-PubChem's element pages now carry a newer Los Alamos table and a newer
-half-life table (NUBASE 2026). The app still shows the facts verified in
-November. What a fresh run of `python -m pipeline.elements` finds today:
+PubChem updated its element pages after our November run: a new Los Alamos
+table and the 2026 NUBASE half-life table. All 118 elements were re-verified
+against them. Every changed value is listed in
+[the change report](../verification/reports/elements-2026-12-29-changes.md).
 
-- **Don't publish a full run yet.** The pipeline can't read the new half-life
-  format ("807.12 ms (0.15)"), so 34 elements would go missing. The new
-  predicted values ("283 ± 11 K, predicted") aren't read either, and
-  configurations are now written out in full instead of as `[Ar] ...`.
-- **Eight live values would now be left out,** because Los Alamos no longer
-  agrees with Jefferson Lab to within 1 °C: the melting points of zirconium,
-  gadolinium, ytterbium and neptunium, and the boiling points of potassium,
-  osmium, actinium and plutonium.
-- **Two more have changed at the source:** the boiling points of francium
-  (680 to 676.85 °C) and curium (3100 to 3109.85 °C). The predicted ranges
-  for copernicium, livermorium, tennessine and oganesson are also rewritten.
-- **The labels are gone.** Los Alamos no longer marks "diamond",
-  "sublimation" or "white phosphorus", so the qualifier rule decided on
-  2026-11-15 has nothing to label for carbon and phosphorus. Phosphorus's
-  figures (44.15 and 280.5 °C) would now pass unlabelled, although the older
-  data gave them for white phosphorus only. Astatine's density is "about 7"
-  from Jefferson Lab and 8.91 from Los Alamos.
-- **Not checked:** whether the history and uses passages changed.
-
-**Arsenic is fixed.** Both contributors now give a melting point (817 °C)
-above the boiling point (614 °C), so the consistency check drops both. The
-melting point was taken off with
-`python -m pipeline.elements --only 33 --recheck meltingPoint boilingPoint`,
-which updates only the named fields. See
-[the report](../verification/reports/arsenic-recheck-2026-12-29.md).
+- **Arsenic** no longer shows a melting point. Both contributors now put it
+  (817 °C) above the boiling point (614 °C), so the consistency check drops
+  both.
+- **Lawrencium** has its configuration and shells, marked as predicted: Los
+  Alamos now agrees with LibreTexts. It needs rethinking as a "Nobody knows
+  yet" topic.
+- **Phosphorus** stays without melting and boiling points. Los Alamos no
+  longer labels them "white phosphorus" but gives the same numbers, so they
+  are held back by name (`LOST_LABEL` in `pipeline/elements.py`).
+- **Contradicting predictions:** a predicted state is left out when the
+  predicted temperatures rule it out (oganesson, copernicium).
+- **Los Alamos densities aren't used.** Several gases are 1,000 times too
+  high (nitrogen 1.2506 "g/cm³").
+- **Still to do: history and uses.** 167 of the 758 statements cite Los
+  Alamos passages that have been reworded. They need re-checking through the
+  Claude API, which costs money, so it waits for Jarret's go-ahead.
+- `python -m pipeline.elements --only 33 --recheck density` updates single
+  fields. After any change to element temperatures, run
+  `python -m pipeline.compounds --states`.
 
 ## Phase 3: reactions (started 2026-11-15)
 
@@ -522,8 +517,8 @@ Still open from requirements section 9:
      uses text verified through the Claude API.
 3. ~~Checkpoint 1.~~ Done 2026-11-15: see the section above. Its four
    fixes are built.
-4. **Update the element pipeline for PubChem's new data,** then re-verify all
-   118 elements (see the top of this file).
+4. **Re-check the 167 history and uses statements** whose Los Alamos passages
+   changed (see the top of this file).
 5. **Phase 4:** the discovery journal, badges, challenges, export and import.
    Checkpoint 2 follows it.
 6. **To consider: combine Table and Combine into one page** (Jarret,

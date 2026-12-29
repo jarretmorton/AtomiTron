@@ -10,7 +10,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -24,7 +24,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Element-Symbol",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -38,7 +38,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Element-Name",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -52,7 +52,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Element-Period-Number",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -66,7 +66,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Atomic-Mass-Half-Life-and-Decay",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "IAEA Atomic Mass Data Center"
         },
         "verification": {
@@ -80,8 +80,9 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Electron-Configuration",
-          "retrieved": "2026-11-10",
-          "via": "Los Alamos National Laboratory"
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory",
+          "asWritten": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f12"
         },
         "verification": {
           "status": "pass",
@@ -94,7 +95,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Electronegativity",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -108,7 +109,7 @@
         "uncertain": true,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Element-Classification",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -122,7 +123,7 @@
         "uncertain": true,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Physical-Description",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -138,7 +139,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -147,12 +148,12 @@
             }
           },
           "atomicMass": {
-            "value": 257.095105419,
+            "value": 257.095092876,
             "unit": "u",
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -166,7 +167,7 @@
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/100#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -184,7 +185,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -204,7 +205,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -225,7 +226,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -253,7 +254,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Atomic_and_Molecular_Properties/A1%3A_Atomic_Electron_Configurations",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {

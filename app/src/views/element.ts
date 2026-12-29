@@ -8,7 +8,7 @@ import type { Element, Fact, Isotope } from '../data/schema';
 import { atomLegend, atomSvg, type AtomModel } from '../ui/atom';
 import { openAtom3d } from '../ui/atom3d';
 import { citation, el, factRow, predictedBadge } from '../ui/fact';
-import { asWrittenNote, shellSourceNote, shellsWorking, valenceWorkingNote } from '../ui/working';
+import { asWrittenNote, shellSourceNote, shellsWorking, temperatureAsWritten, valenceWorkingNote } from '../ui/working';
 import { configuration, halfLifeText, percent } from '../ui/format';
 import { getTempUnit, setTempUnit, TEMP_UNITS, type TempUnit } from '../units';
 import { CLASSES } from './table';
@@ -63,7 +63,7 @@ function atomSection(e: Element): HTMLElement {
     };
     if (drawnShells) {
       // Tap the flat atom to open the moving 3D one. Every element with verified
-      // shells has it; lawrencium's arrangement is disputed, so it stays flat.
+      // shells has it; one whose arrangement is disputed stays flat.
       const open = el('button', 'atom-open');
       open.type = 'button';
       open.setAttribute('aria-label', `Open the 3D model of a ${name} atom`);
@@ -146,8 +146,8 @@ function propertiesSection(e: Element): HTMLElement {
     if (temps) s.append(unitPicker(render));
     for (const row of [
       factRow('State at room temperature', e.state),
-      factRow('Melting point', e.meltingPoint),
-      factRow('Boiling point', e.boilingPoint),
+      factRow('Melting point', e.meltingPoint, { detail: temperatureAsWritten(e.meltingPoint) }),
+      factRow('Boiling point', e.boilingPoint, { detail: temperatureAsWritten(e.boilingPoint) }),
       factRow('Density', e.density),
     ]) if (row) s.append(row);
   };

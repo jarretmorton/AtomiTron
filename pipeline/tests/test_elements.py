@@ -40,6 +40,21 @@ class Arsenic(unittest.TestCase):
         self.assertIn("/state", b.facts)
 
 
+class PredictedState(unittest.TestCase):
+    def state(self, word, melting):
+        b = ElementBuilder(118, ARSENIC, "2026-12-29", "2026-12-29T00:00:00Z", lambda name: None, ({}, "2026-12-29"))
+        b.add("/state", word, None, None, JL, word, uncertain=True)
+        b.add("/meltingPoint", melting, "°C", None, LANL, "", uncertain=True)
+        b.consistency()
+        return "/state" in b.facts
+
+    def test_dropped_only_when_the_whole_range_contradicts_it(self):
+        self.assertFalse(self.state("Expected to be a Gas", {"min": 36.85, "max": 66.85}))
+        self.assertFalse(self.state("Expected to be a Solid", {"min": -1.15, "max": 20.85}))
+        self.assertTrue(self.state("Expected to be a Solid", {"min": -39.15, "max": 60.85}))
+        self.assertTrue(self.state("Expected to be a Solid", {"min": 363.85, "max": 506.85}))
+
+
 class Recheck(unittest.TestCase):
     def test_replaces_only_the_named_fields(self):
         def rec(field, value):

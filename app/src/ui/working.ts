@@ -58,12 +58,22 @@ export function valenceWorkingNote(e: Element): Node | undefined {
   return frag;
 }
 
+/** A temperature the source gives only in another unit, e.g. "283 ± 11 K". */
+export function temperatureAsWritten(fact: Fact | undefined): string | undefined {
+  const written = fact?.source.asWritten;
+  return written && `${sourceName(fact.source.url) ?? 'The source'} gives this as ${written}.`;
+}
+
 /** Says how the source spells a configuration the app lists in shell order. */
 export function asWrittenNote(fact: Fact | undefined): Node | undefined {
   const written = fact?.source.asWritten;
   if (!fact || !written) return undefined;
   const frag = document.createDocumentFragment();
-  frag.append(`${sourceName(fact.source.url) ?? 'The source'} writes this as `, configuration(written),
-    ': the same subshells in a different order. AtomiTron lists them shell by shell.');
+  // '[Ar] …' stands for argon's subshells, which the source may write out.
+  const core = /^\[(\w+)\]/.exec(String(fact.value))?.[1];
+  const difference = core && !written.startsWith('[')
+    ? `the same subshells, written out in full. AtomiTron shortens the inner ones to [${core}] and lists the rest shell by shell.`
+    : 'the same subshells in a different order. AtomiTron lists them shell by shell.';
+  frag.append(`${sourceName(fact.source.url) ?? 'The source'} writes this as `, configuration(written), `: ${difference}`);
   return frag;
 }

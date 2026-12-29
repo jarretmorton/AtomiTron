@@ -10,7 +10,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -24,7 +24,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Element-Symbol",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -38,7 +38,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Element-Name",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "PubChem"
         },
         "verification": {
@@ -52,7 +52,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Element-Period-Number",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -66,7 +66,7 @@
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Element-Group-Number",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -75,12 +75,12 @@
         }
       },
       "longestLivedIsotopeMassNumber": {
-        "value": 285,
+        "value": 286,
         "unit": null,
         "uncertain": false,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Atomic-Mass-Half-Life-and-Decay",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "IAEA Atomic Mass Data Center"
         },
         "verification": {
@@ -94,9 +94,9 @@
         "uncertain": true,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Electron-Configuration",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Los Alamos National Laboratory",
-          "asWritten": "[Rn] 7s2 5f14 6d10"
+          "asWritten": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10"
         },
         "verification": {
           "status": "pass",
@@ -109,7 +109,7 @@
         "uncertain": true,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Element-Classification",
-          "retrieved": "2026-11-10",
+          "retrieved": "2026-12-29",
           "via": "Jefferson Lab"
         },
         "verification": {
@@ -117,31 +117,36 @@
           "recordId": "Cn.classification"
         }
       },
-      "state": {
-        "value": "Expected to be a Solid",
-        "unit": null,
+      "meltingPoint": {
+        "value": {
+          "min": -1.15,
+          "max": 20.85
+        },
+        "unit": "°C",
         "uncertain": true,
         "source": {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Physical-Description",
-          "retrieved": "2026-11-10",
-          "via": "Jefferson Lab"
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Melting-Point",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory",
+          "asWritten": "283 ± 11 K"
         },
         "verification": {
           "status": "pass",
-          "recordId": "Cn.state"
+          "recordId": "Cn.meltingPoint"
         }
       },
       "boilingPoint": {
         "value": {
-          "min": -24.0,
-          "max": 196.0
+          "min": 56.85,
+          "max": 76.85
         },
         "unit": "°C",
         "uncertain": true,
         "source": {
           "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Boiling-Point",
-          "retrieved": "2026-11-10",
-          "via": "Los Alamos National Laboratory"
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory",
+          "asWritten": "340 ± 10 K"
         },
         "verification": {
           "status": "pass",
@@ -151,12 +156,12 @@
       "isotopes": [
         {
           "massNumber": {
-            "value": 285,
+            "value": 286,
             "unit": null,
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -165,12 +170,12 @@
             }
           },
           "halfLife": {
-            "value": 30.0,
+            "value": 72.0,
             "unit": "s",
             "uncertain": false,
             "source": {
               "url": "https://pubchem.ncbi.nlm.nih.gov/element/112#section=Atomic-Mass-Half-Life-and-Decay",
-              "retrieved": "2026-11-10",
+              "retrieved": "2026-12-29",
               "via": "IAEA Atomic Mass Data Center"
             },
             "verification": {
@@ -181,14 +186,14 @@
         }
       ],
       "atom": {
-        "isotope": 285,
+        "isotope": 286,
         "protons": {
           "value": 112,
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -203,12 +208,12 @@
           }
         },
         "neutrons": {
-          "value": 173,
+          "value": 174,
           "unit": null,
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -229,7 +234,7 @@
           "uncertain": false,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {
@@ -257,7 +262,7 @@
           "uncertain": true,
           "source": {
             "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.06%3A_Quantum-Mechanical_Orbitals_and_Electron_Configurations",
-            "retrieved": "2026-11-10",
+            "retrieved": "2026-12-29",
             "via": "LibreTexts Chemistry"
           },
           "verification": {

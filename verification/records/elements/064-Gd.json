@@ -16,7 +16,7 @@
       "retrievedValue": 64,
       "evidence": "RecordNumber 64",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -37,7 +37,7 @@
       "retrievedValue": "Gd",
       "evidence": "Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -65,7 +65,7 @@
       "retrievedValue": "Gadolinium",
       "evidence": "Gadolinium",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -86,7 +86,7 @@
       "retrievedValue": 6,
       "evidence": "6",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -108,7 +108,7 @@
       "retrievedValue": 157.249,
       "evidence": "157.249(2)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -124,13 +124,9 @@
           "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Atomic-Weight",
           "upstream": "Jefferson Lab",
           "value": "157.25"
-        },
-        {
-          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Atomic-Weight",
-          "upstream": "Los Alamos National Laboratory",
-          "value": "157.2"
         }
-      ]
+      ],
+      "notes": "older values not matching CIAAW: Los Alamos National Laboratory 157.253"
     },
     {
       "id": "Gd.electronConfiguration",
@@ -144,9 +140,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Electron-Configuration",
       "upstream": "Los Alamos National Laboratory",
       "retrievedValue": "[Xe] 4f7 5d1 6s2",
-      "evidence": "[Xe]6s24f75d1",
+      "evidence": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f7 5d1",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -175,7 +171,7 @@
       "retrievedValue": 1.2,
       "evidence": "1.2 (Pauling Scale)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -197,7 +193,7 @@
       "retrievedValue": "Solid",
       "evidence": "Solid",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -218,7 +214,7 @@
       "retrievedValue": "Metal",
       "evidence": "Metal",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -227,20 +223,20 @@
       "notes": "single contributor"
     },
     {
-      "id": "Gd.meltingPoint",
+      "id": "Gd.boilingPoint",
       "subject": {
         "entity": "element:Gd",
-        "field": "/meltingPoint"
+        "field": "/boilingPoint"
       },
       "method": "extract",
-      "claimedValue": 1313.0,
+      "claimedValue": 3273.0,
       "unit": "°C",
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Melting-Point",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Boiling-Point",
       "upstream": "Jefferson Lab",
-      "retrievedValue": 1313.0,
-      "evidence": "1586 K (1313°C or 2395°F)",
+      "retrievedValue": 3273.0,
+      "evidence": "3546 K (3273°C or 5923°F)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -251,9 +247,9 @@
       },
       "corroboration": [
         {
-          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Melting-Point",
+          "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Boiling-Point",
           "upstream": "Los Alamos National Laboratory",
-          "value": "1312°C"
+          "value": "3546 K (3272.85 °C, 5923.13 °F)"
         }
       ]
     },
@@ -271,7 +267,7 @@
       "retrievedValue": 7.9,
       "evidence": "7.90 grams per cubic centimeter",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -293,7 +289,7 @@
       "retrievedValue": 152,
       "evidence": "152Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -314,7 +310,7 @@
       "retrievedValue": 151.919799,
       "evidence": "151.919 799(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -340,9 +336,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Isotope-Mass-and-Abundance",
       "upstream": "IUPAC CIAAW",
       "retrievedValue": 0.00204,
-      "evidence": "0.002 04(2)",
+      "evidence": "0.002 04(3)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -369,9 +365,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Atomic-Mass-Half-Life-and-Decay",
       "upstream": "IAEA Atomic Mass Data Center",
       "retrievedValue": 108.0,
-      "evidence": "108 Ty ± 8",
+      "evidence": "108 Ty (8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -392,7 +388,7 @@
       "retrievedValue": 154,
       "evidence": "154Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -413,7 +409,7 @@
       "retrievedValue": 153.920873,
       "evidence": "153.920 873(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -439,9 +435,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Isotope-Mass-and-Abundance",
       "upstream": "IUPAC CIAAW",
       "retrievedValue": 0.02187,
-      "evidence": "0.021 87(9)",
+      "evidence": "0.021 87(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -457,27 +453,6 @@
       "notes": "fraction of atoms in nature"
     },
     {
-      "id": "Gd.isotopes.1.halfLife",
-      "subject": {
-        "entity": "element:Gd",
-        "field": "/isotopes/1/halfLife"
-      },
-      "method": "extract",
-      "claimedValue": "Stable",
-      "unit": null,
-      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Atomic-Mass-Half-Life-and-Decay",
-      "upstream": "IAEA Atomic Mass Data Center",
-      "retrievedValue": "Stable",
-      "evidence": "Stable",
-      "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
-      "consistency": {
-        "runs": 1,
-        "agreeing": 1
-      },
-      "verifier": "pipeline/elements.py"
-    },
-    {
       "id": "Gd.isotopes.2.massNumber",
       "subject": {
         "entity": "element:Gd",
@@ -491,7 +466,7 @@
       "retrievedValue": 155,
       "evidence": "155Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -512,7 +487,7 @@
       "retrievedValue": 154.92263,
       "evidence": "154.922 630(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -533,14 +508,14 @@
         "field": "/isotopes/2/abundance"
       },
       "method": "extract",
-      "claimedValue": 0.14828,
+      "claimedValue": 0.1483,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Isotope-Mass-and-Abundance",
       "upstream": "IUPAC CIAAW",
-      "retrievedValue": 0.14828,
-      "evidence": "0.148 28(60)",
+      "retrievedValue": 0.1483,
+      "evidence": "0.148 30(31)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -569,7 +544,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -590,7 +565,7 @@
       "retrievedValue": 156,
       "evidence": "156Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -611,7 +586,7 @@
       "retrievedValue": 155.922131,
       "evidence": "155.922 131(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -637,9 +612,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Isotope-Mass-and-Abundance",
       "upstream": "IUPAC CIAAW",
       "retrievedValue": 0.20493,
-      "evidence": "0.204 93(22)",
+      "evidence": "0.204 93(23)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -668,7 +643,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -689,7 +664,7 @@
       "retrievedValue": 157,
       "evidence": "157Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -710,7 +685,7 @@
       "retrievedValue": 156.923968,
       "evidence": "156.923 968(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -736,9 +711,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Isotope-Mass-and-Abundance",
       "upstream": "IUPAC CIAAW",
       "retrievedValue": 0.15657,
-      "evidence": "0.156 57(17)",
+      "evidence": "0.156 57(9)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -767,7 +742,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -788,7 +763,7 @@
       "retrievedValue": 158,
       "evidence": "158Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -809,7 +784,7 @@
       "retrievedValue": 157.924112,
       "evidence": "157.924 112(8)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -835,9 +810,9 @@
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Isotope-Mass-and-Abundance",
       "upstream": "IUPAC CIAAW",
       "retrievedValue": 0.2482,
-      "evidence": "0.248 20(20)",
+      "evidence": "0.248 20(17)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -866,7 +841,7 @@
       "retrievedValue": "Stable",
       "evidence": "Stable",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -887,7 +862,7 @@
       "retrievedValue": 160,
       "evidence": "160Gd",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -908,7 +883,7 @@
       "retrievedValue": 159.927062,
       "evidence": "159.927 062(9)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -929,14 +904,14 @@
         "field": "/isotopes/6/abundance"
       },
       "method": "extract",
-      "claimedValue": 0.21811,
+      "claimedValue": 0.21809,
       "unit": null,
       "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/64#section=Isotope-Mass-and-Abundance",
       "upstream": "IUPAC CIAAW",
-      "retrievedValue": 0.21811,
-      "evidence": "0.218 11(28)",
+      "retrievedValue": 0.21809,
+      "evidence": "0.218 09(28)",
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -963,7 +938,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 64,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -983,7 +958,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.05%3A_Elements-_Defined_by_Their_Number_of_Protons",
       "retrievedValue": 64,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -1003,7 +978,7 @@
       "sourceUrl": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/04%3A_Atoms_and_Elements/4.08%3A_Isotopes_-_When_the_Number_of_Neutrons_Varies",
       "retrievedValue": 94,
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1
@@ -1037,7 +1012,7 @@
         2
       ],
       "result": "pass",
-      "checkedAt": "2026-11-15T18:28:44Z",
+      "checkedAt": "2026-12-29T08:29:35Z",
       "consistency": {
         "runs": 1,
         "agreeing": 1

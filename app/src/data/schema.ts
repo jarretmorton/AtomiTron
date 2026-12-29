@@ -131,7 +131,7 @@ export interface Element {
   atomicWeight?: Fact<number | Range>;
   /** No natural isotopes: longest-lived isotope per the AMDC half-life table. A mass number, not an atomic weight. */
   longestLivedIsotopeMassNumber?: Fact<number>;
-  /** Omitted when the contributors disagree (lawrencium). */
+  /** Omitted when the contributors disagree. */
   electronConfiguration?: Fact<string>;
   electronegativity?: Fact<number>;
   valenceElectrons?: Fact<number>;
