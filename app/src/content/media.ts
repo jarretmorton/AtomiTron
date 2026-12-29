@@ -15,6 +15,8 @@ export interface Photo {
   sourceUrl: string;
   /** Reaction ids (without "reaction:") it is shown with. */
   reactions: string[];
+  /** It shows the product itself, so the reaction stage can end on it. */
+  endsStage?: boolean;
 }
 
 export const PHOTOS: Photo[] = [
@@ -29,6 +31,7 @@ export const PHOTOS: Photo[] = [
     file: 'nasa-salt-crystals.jpg',
     alt: 'Close-up of clear salt crystals.',
     credit: 'Public domain (NASA).',
+    endsStage: true,
     sourceUrl: `${LT}/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/04%3A_Chemical_Bonds/4.03%3A_The_Reaction_of_Sodium_with_Chlorine`,
     reactions: ['sodium-chlorine'],
   },

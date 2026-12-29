@@ -11,7 +11,7 @@ import { citation, conceptNote, el } from './fact';
 import { num } from './format';
 import { startModel3d, type Ball, type Stick, type Vec } from './model3d';
 
-const MEDIA = `${import.meta.env.BASE_URL}media/`;
+export const MEDIA = `${import.meta.env.BASE_URL}media/`;
 
 export interface Model {
   cid: number;
@@ -26,13 +26,24 @@ export function hasModel(c: Compound): boolean {
   return `../../../data/models/cid-${cidOf(c)}.json` in modelFiles;
 }
 
+/** PubChem's model of a substance, or null when it has none (metals and salts). */
+export async function loadModel(c: Compound): Promise<Model | null> {
+  return (await modelFiles[`../../../data/models/cid-${cidOf(c)}.json`]?.()) ?? null;
+}
+
 const cidOf = (c: Compound) => Number(c.id.split('-').pop());
 
 /** Element colors (color-blind safe); every ball also shows its symbol. */
 const COLOR: Record<string, string> = {
   H: 'var(--el-h)', C: 'var(--el-c)', N: 'var(--el-n)', O: 'var(--el-o)',
   Na: 'var(--el-na)', Cl: 'var(--el-cl)', S: 'var(--el-s)', Br: 'var(--el-br)',
+  Cu: 'var(--el-cu)', Au: 'var(--el-au)', He: 'var(--el-noble)', Ne: 'var(--el-noble)', Ar: 'var(--el-noble)',
 };
+
+/** The custom property holding an element's color; metals without their own share one. */
+export function elementColor(symbol: string): string {
+  return COLOR[symbol]?.slice(4, -1) ?? '--el-metal';
+}
 
 /** "Ca(OH)2" with its counts as subscripts, as one inline element. */
 export function formulaNode(formula: string): HTMLElement {
@@ -173,6 +184,8 @@ export function molecule3d(c: Compound): HTMLElement | null {
 const CRYSTALS: Record<number, { a: string; b: string; concept: keyof typeof CONCEPTS }> = {
   5234: { a: 'Na', b: 'Cl', concept: 'saltLattice' },
 };
+
+export const hasCrystal = (c: Compound) => cidOf(c) in CRYSTALS;
 
 export function crystal3d(c: Compound): HTMLElement | null {
   const x = CRYSTALS[cidOf(c)];
