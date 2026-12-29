@@ -555,6 +555,7 @@ function player(r: Reaction, o: StageOptions, captions: Caption[], draw: (p: Pai
   function celebrate() {
     const before = readDiscoveries();
     const { fresh, found, total } = discover(r, o.data);
+    view.dispatchEvent(new CustomEvent('watched', { bubbles: true })); // for the challenge above it
     const news = newlyDone(before, readDiscoveries(), o.data);
     if (!fresh.length && !news.challenges && !news.badges.length) return;
     const badge = el('p', 'stage-found');

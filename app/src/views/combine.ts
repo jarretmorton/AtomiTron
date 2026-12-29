@@ -23,6 +23,7 @@ import {
 } from '../data/reactions';
 import type { Compound, Fact, Phase, Range, Reaction } from '../data/schema';
 import { bondDiagram, planBond, type AtomInfo, type BondPlan } from '../ui/bond-diagram';
+import { challengeVerdict } from '../ui/challenge';
 import { citation, conceptNote, el, factRow } from '../ui/fact';
 import { num } from '../ui/format';
 import { reactionStage } from '../ui/stage';
@@ -328,6 +329,8 @@ function resultView(tokens: string[], data: ReactionData): HTMLElement {
     }
     picked.append(row);
   }
+  const challenge = challengeVerdict(found, data, page);
+  if (challenge) page.append(challenge);
   if (!found.length) {
     const card = el('article', 'card entry');
     card.append(

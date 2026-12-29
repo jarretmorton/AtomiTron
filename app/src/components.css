@@ -1460,6 +1460,34 @@ span.chip {
   flex: none;
 }
 
+/* On a result page it says right or not: a check mark or a cross, and the word. */
+.combine-view > .challenge-strip {
+  margin: 12px 0 16px;
+}
+
+.challenge-strip.right {
+  border-color: var(--semi-edge);
+}
+
+.challenge-strip.right > .goal-mark {
+  border-color: var(--semi-edge);
+  background: var(--semi-edge);
+  color: var(--surface);
+}
+
+.challenge-strip.wrong {
+  border-color: var(--non-edge);
+}
+
+.challenge-strip.wrong > .goal-mark {
+  border-color: var(--non-edge);
+  color: var(--non-edge);
+}
+
+.verdict > strong {
+  font-size: var(--fs-xl);
+}
+
 /* An empty ring until it's done, then a filled one with a check mark. */
 .goal-mark {
   display: grid;

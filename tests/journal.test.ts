@@ -13,6 +13,7 @@ import { isRenderable } from '../app/src/data/facts';
 import { badges, challengesDone, earned, newlyDone } from '../app/src/data/progress';
 import { buildData, findEntries, fromTokens, resultHref } from '../app/src/data/reactions';
 import type { Dataset } from '../app/src/data/schema';
+import { verdict } from '../app/src/ui/challenge';
 import { ROOT } from './integrity';
 
 const read = <T>(p: string): T => JSON.parse(readFileSync(join(ROOT, p), 'utf8')) as T;
@@ -92,6 +93,36 @@ it('links every entry to its own result page', () => {
     const tokens = resultHref(r, data).replace('#/combine/', '').split('+').map(decodeURIComponent);
     expect(findEntries(fromTokens(tokens, data).ids, data).map((x) => x.id)).toContain(r.id);
   }
+});
+
+describe('the verdict on a result page', () => {
+  const challenge = (id: string) => CHALLENGES.find((c) => c.id === id)!;
+  const of = (id: string, before: Discoveries, now: Discoveries, ...rs: string[]) => verdict(challenge(id), rs.map(reaction), before, now, data);
+  const seen = (...ids: string[]): Discoveries => {
+    watch(...ids);
+    return readDiscoveries();
+  };
+
+  it('is right at once, and done once it has been watched', () => {
+    expect(of('sunblock', {}, {}, 'zinc-oxygen')).toMatchObject({ right: true, done: false });
+    expect(of('sunblock', {}, seen('zinc-oxygen'), 'zinc-oxygen')).toMatchObject({ right: true, done: true });
+  });
+
+  it('says what a wrong answer made instead', () => {
+    expect(of('sunblock', {}, {}, 'iron-oxygen')).toMatchObject({ right: false, text: expect.stringContaining('iron(III) oxide') });
+    expect(of('sunblock', {}, {}).right).toBe(false);
+    expect(of('sunblock', {}, {}, 'helium-oxygen').text).toBe('Nothing is made here.');
+  });
+
+  it('is right when one of two results fits', () => expect(of('fizz', {}, {}, 'carbon-oxygen', 'carbon-oxygen-monoxide').right).toBe(true));
+
+  it('counts two ways, and not the same way twice', () => {
+    expect(of('water-twice', {}, {}, 'hydrogen-oxygen').text).toContain('1 of 2');
+    const one = seen('hydrogen-oxygen');
+    expect(of('water-twice', {}, one, 'hydrogen-oxygen').text).toContain('find another');
+    expect(of('water-twice', one, one, 'hydrogen-oxygen')).toMatchObject({ right: false, title: 'Already counted' });
+    expect(of('water-twice', one, seen('methane-oxygen'), 'methane-oxygen').done).toBe(true);
+  });
 });
 
 describe('journal backup', () => {
