@@ -72,7 +72,7 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
   are verified and pass the gate, in `data/verified/`.
   Pilots: $2.00 and $2.11. **Total API spend so far: about $67.**
 - **Combine screens (2026-11-16, branch `claude/phase-3-combine`):**
-  - **Picker** (`#/combine`): the elements in the reaction list, laid out as
+  - **Picker** (`#/combine`, replaced 2026-12-29 by the table itself): the elements in the reaction list, laid out as
     in the periodic table (the others dimmed), plus the compounds, with
     hints for what pairs with a selection.
   - **Result** (`#/combine/Na+Cl`), with a hazard box first when there's a
@@ -108,6 +108,25 @@ On branch `claude/phase-3-reactions`. The plan and its decisions are in
     Pillow, to crop the drawings).
 - **Arsenic's melting point** still needs its fix, to be confirmed when the
   qualifier rule is built into the element pipeline.
+
+## Combining from the table (2026-12-29)
+
+Jarret chose press and hold from four mockups, and dropped the Combine tab.
+
+- **On the table:** a tap opens an element's page, as before. Press and hold
+  picks the element instead. What can be added is marked +, and taps then pick
+  until Clear. The compounds sit under the table.
+- **The bar under the page** shows what's picked, its partners (some are
+  scrolled out of view in portrait), and then a short result, with the hazard
+  first. "Keep going with" carries on with what was made.
+- **The full result** with its five layers is unchanged, at `#/combine/Na+Cl`.
+  `#/combine` alone, the old tab's address, shows the table.
+- **Without a long press:** an element page has a Combine button when a
+  checked reaction uses that element (`#/table/Na`).
+- **The banner** has three buttons, so its name, tagline and version keep
+  their full size on phones 44px narrower than before.
+- **Still to see on the iPad:** that Safari's own link preview stays away on a
+  long press.
 
 ## Where things stand
 
@@ -491,9 +510,8 @@ Still open from requirements section 9:
      uses text verified through the Claude API.
 3. ~~Checkpoint 1.~~ Done 2026-11-15: see the section above. Its four
    fixes are built.
-4. **To consider: combine Table and Combine into one page** (Jarret,
-   2026-12-26). The banner's four buttons leave no room for the version
-   number on a narrow phone. Only an idea so far; nothing is designed.
+4. ~~Combine Table and Combine into one page.~~ Built 2026-12-29: see
+   "Combining from the table" above.
 
 ## Picking it back up
 

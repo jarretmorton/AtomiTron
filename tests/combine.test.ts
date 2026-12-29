@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parseFormula } from '../app/src/data/chemistry';
 import { derive } from '../app/src/data/derive';
-import { buildData, energyWorking, entriesWith, findEntries, fromTokens, pickables } from '../app/src/data/reactions';
+import { buildData, energyWorking, entriesWith, findEntries, fromTokens, partnersOf, pick, pickables } from '../app/src/data/reactions';
 import type { Dataset, Element } from '../app/src/data/schema';
 import { planBond, type AtomInfo } from '../app/src/ui/bond-diagram';
 import { ROOT } from './integrity';
@@ -55,6 +55,24 @@ describe('picking', () => {
   it('hints at partners for a partial selection', () => {
     const { ids } = fromTokens(['Na'], data);
     expect(entriesWith(ids, data).length).toBeGreaterThan(0);
+  });
+
+  it('adds a partner, puts a picked one back, and starts over with anything else', () => {
+    expect(pick([], 'element:Na', data)).toEqual(['element:Na']);
+    expect(pick(['element:Na'], 'element:Cl', data)).toEqual(['element:Na', 'element:Cl']);
+    expect(pick(['element:Na', 'element:Cl'], 'element:Na', data)).toEqual(['element:Cl']);
+    expect(pick(['element:Na'], 'element:Fe', data)).toEqual(['element:Fe']);
+    expect(pick(['element:Na', 'element:Cl'], 'element:U', data)).toEqual(['element:U']);
+  });
+
+  it('reaches every entry by picking its inputs one at a time, in either order', () => {
+    for (const r of data.reactions) {
+      for (const order of [r.inputs, [...r.inputs].reverse()]) {
+        const picked = order.reduce<typeof r.inputs>((sel, id) => pick(sel, id, data), []);
+        expect(findEntries(picked, data).map((x) => x.id), r.id).toContain(r.id);
+      }
+    }
+    expect(partnersOf([], data)).toEqual([]);
   });
 });
 

@@ -23,9 +23,11 @@ function placeholder(title: string, body: string, phase: number): () => HTMLElem
 }
 
 export const views = {
-  table: () => tableView(),
+  // #/table/Na opens the table with sodium picked, ready to combine.
+  table: (params: string[]) => tableView(params[0]),
   element: (params: string[]) => elementView(params[0]),
-  combine: (params: string[]) => combineView(params),
+  // The full result, #/combine/Na+Cl. With nothing after it (an old link), the table.
+  combine: (params: string[]) => (params[0] ? combineView(params[0]) : tableView()),
   journal: placeholder('Journal', 'Every compound you discover and every hypothesis you write is collected here.', 4),
   settings: () => settingsView(),
 } satisfies Record<string, (params: string[]) => HTMLElement>;

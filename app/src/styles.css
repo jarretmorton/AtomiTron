@@ -280,7 +280,7 @@ a {
 }
 
 /* ---- Header pages -------------------------------------------------------- */
-/* Table (the start), Combine, Journal, then Settings last. The current page
+/* Table (the start), Journal, then Settings last. The current page
    is a soft amber pill with a bold label, so it never relies on colour alone. */
 
 .tabs {
@@ -319,7 +319,7 @@ a {
   display: none;
 }
 
-/* Phones: room for the full name and version beside four icons. */
+/* Phones: room for the full name and version beside three icons. */
 @media (max-width: 719px) {
   .brand {
     gap: 7px;
@@ -336,16 +336,16 @@ a {
   }
 }
 
-/* Four buttons leave little room on a phone: the name is a little smaller, so
+/* The buttons leave little room on a small phone: the name is a little smaller, so
    the version still fits after it. */
-@media (max-width: 459px) {
+@media (max-width: 415px) {
   .brand-line {
     font-size: var(--fs-xl);
   }
 }
 
 /* Smaller letters and margins, so the tagline still fits. */
-@media (max-width: 419px) {
+@media (max-width: 375px) {
   .header-inner {
     gap: 4px;
     padding-left: max(12px, env(safe-area-inset-left));
@@ -362,7 +362,7 @@ a {
 
 /* Below this there is no room for the tagline, so the name sits alone in the
    middle of the icon, and a smaller icon leaves the version its room. */
-@media (max-width: 383px) {
+@media (max-width: 339px) {
   .brand-text {
     justify-content: center;
   }
@@ -381,7 +381,7 @@ a {
   }
 }
 
-@media (max-width: 370px) {
+@media (max-width: 326px) {
   .header-inner {
     padding-left: max(8px, env(safe-area-inset-left));
   }
@@ -397,7 +397,7 @@ a {
 }
 
 /* Very narrow, or large zoom: the version is still in Settings, under About. */
-@media (max-width: 349px) {
+@media (max-width: 305px) {
   .version-tag {
     display: none;
   }

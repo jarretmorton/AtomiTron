@@ -169,6 +169,148 @@
   font-size: var(--fs-md);
 }
 
+/* Said above the table, because nothing else shows that a press and hold works. */
+.table-hint {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: var(--fs-md);
+}
+
+.table-view h2 {
+  margin: 20px 0 8px;
+  font-size: var(--fs-xl);
+}
+
+/* Press and hold picks a tile, so Safari's own link preview and text selection stay out of the way. */
+.table-view .tile {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .table-view .tile {
+    transition: transform 0.15s;
+  }
+
+  .table-view .tile:active {
+    transform: scale(0.9);
+    transition: transform 0.45s;
+  }
+}
+
+/* While something is picked, the rest goes plain and what can be added stands out, marked +. */
+.picking .tile:not(.picked-one, .partner) {
+  border-color: var(--rule);
+  background: var(--bg);
+  color: var(--muted);
+}
+
+.picking .partner {
+  z-index: 1;
+  box-shadow: 0 0 0 2.5px var(--ink);
+}
+
+.picking .chip.partner::before {
+  content: '+';
+}
+
+.picking .tile.partner .tile-shape {
+  top: 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.picking .tile.picked-one {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.picking .tile.picked-one .tile-shape {
+  color: var(--surface);
+}
+
+/* The bar under the page: what's picked, then the short result. The page gets shorter
+   to make room, so nothing hides behind it. */
+#dock {
+  display: contents;
+}
+
+.pick-bar {
+  flex: none;
+  max-height: 55%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-top: 2px solid var(--ink);
+  background: var(--surface);
+}
+
+.pick-bar:focus {
+  outline: none;
+}
+
+.pick-bar-inner {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  max-width: 960px;
+  margin-inline: auto;
+  padding: 12px var(--gutter-r) calc(16px + env(safe-area-inset-bottom)) var(--gutter);
+}
+
+.pick-bar-inner > * {
+  max-width: 100%;
+}
+
+.pick-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  justify-self: stretch;
+}
+
+.pick-note {
+  margin: 0;
+  color: var(--muted);
+}
+
+.pick-result {
+  justify-self: stretch;
+}
+
+.pick-result-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+.pick-result h2 {
+  margin: 0;
+  font-size: var(--fs-xl);
+  line-height: 1.3;
+}
+
+.pick-result .equation {
+  margin: 0;
+  font-size: var(--fs-lg);
+}
+
+/* Side by side where there's room, the hazard first either way. */
+.pick-result-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0 20px;
+}
+
+.pick-result-body > * {
+  flex: 1 1 320px;
+}
+
 /* ---- Element page ---------------------------------------------------------- */
 
 .element-view {
@@ -653,26 +795,12 @@
   font-size: var(--fs-xl);
 }
 
-.combine-tray,
-.combine-hints,
 .chip-list,
 .picked {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   align-items: center;
-}
-
-.combine-tray {
-  min-height: var(--tap);
-  padding: 8px;
-  border: 2px dashed var(--rule);
-  border-radius: var(--radius);
-  background: var(--surface);
-}
-
-.tray-empty {
-  color: var(--muted);
 }
 
 .chip {
@@ -691,6 +819,11 @@
   font-weight: 600;
   line-height: 32px;
   cursor: pointer;
+}
+
+/* A formula's small numbers don't make its chip taller than the others. */
+.chip sub {
+  line-height: 0;
 }
 
 .chip-name {
@@ -719,52 +852,27 @@ span.chip {
   cursor: default;
 }
 
-.combine-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 10px 0;
-}
-
 .primary-btn {
   display: inline-flex;
   align-items: center;
   min-height: var(--btn-lg);
   padding: 0 18px;
+  border: 0;
   border-radius: var(--radius);
   background: var(--link);
   color: var(--on-link);
+  font-family: inherit;
+  cursor: pointer;
   font-size: var(--fs-md);
   font-weight: 700;
   text-decoration: none;
 }
 
-.primary-btn[aria-disabled] {
-  background: var(--rule);
-  color: var(--muted);
-  pointer-events: none;
-}
-
 .hint-label {
   color: var(--muted);
+  font-size: var(--fs-md);
 }
 
-/* Picker tiles are buttons laid out like the table. */
-button.tile {
-  font: inherit;
-  cursor: pointer;
-}
-
-button.tile.off {
-  opacity: 0.28;
-  cursor: default;
-}
-
-button.tile[aria-pressed="true"] {
-  outline: 3px solid var(--ink);
-  outline-offset: 1px;
-  font-weight: 800;
-}
 
 /* Layers */
 .entry > .statements {
