@@ -1,5 +1,5 @@
 // Combine mode's full result (spec 3.3): whether the substances picked on the
-// table react, and why, in five layers. Everything shown is a verified fact with its citation, a
+// table react, and why: a stage with its cards, then three sections. Everything shown is a verified fact with its citation, a
 // value derived from verified facts (the summary, the energy and its
 // working, the diagram), or an explanation with its own verification record.
 // A combination AtomiTron has no entry for says exactly that: it never
@@ -27,8 +27,9 @@ import { challengeVerdict } from '../ui/challenge';
 import { citation, conceptNote, el, factRow } from '../ui/fact';
 import { num } from '../ui/format';
 import { reactionStage } from '../ui/stage';
+import { summaryCards } from '../ui/summary';
 import { PHOTOS } from '../content/media';
-import { beforeAfter, crystal3d, hasCrystal, energyHill, energyScale, formulaNode, molecule3d, photosFor, pubchemDrawing } from '../ui/visuals';
+import { beforeAfter, crystal3d, hasCrystal, energyHill, energyScale, formulaNode, hasModel, molecule3d, photosFor, pubchemDrawing } from '../ui/visuals';
 
 const PHASE: Record<Phase, string> = { s: 's', l: 'l', g: 'g' };
 
@@ -53,12 +54,12 @@ function nameOf(c: Compound | undefined): string {
 
 // ---- Result ---------------------------------------------------------------------------
 
-function layer(n: number, title: string, open: boolean, ...children: (Node | null)[]): HTMLDetailsElement {
+function layer(title: string, ...children: (Node | null)[]): HTMLDetailsElement {
   const d = el('details', 'layer');
   // ?layers=open (development only) opens every layer, for screenshots.
-  d.open = open || (import.meta.env.DEV && location.search.includes('layers=open'));
+  d.open = import.meta.env.DEV && location.search.includes('layers=open');
   const s = el('summary', undefined);
-  s.append(el('span', 'layer-n', String(n)), ` ${title}`, icon('toggle', 20));
+  s.append(title, icon('toggle', 20));
   d.append(s, ...children.filter((c): c is Node => c !== null));
   return d;
 }
@@ -105,8 +106,16 @@ function workingTerm(t: EnergyTerm): HTMLElement {
   return li;
 }
 
-function realChemistry(r: Reaction, data: ReactionData): HTMLElement[] {
-  const out: HTMLElement[] = [equation(r, data)];
+/** The equation, which way the energy goes and what starts it, then the sum. */
+function workOutEnergy(r: Reaction, data: ReactionData, scale: number): (HTMLElement | null)[] {
+  const out: (HTMLElement | null)[] = [equation(r, data), energyHill(r, scale)];
+  const dir = r.energy?.direction;
+  if (dir && isRenderable(dir)) {
+    const concept = dir.value === 'exothermic' ? CONCEPTS.exothermic : CONCEPTS.endothermic;
+    out.push(factRow('Energy', dir, { show: (f) => ({ text: f.value === 'exothermic' ? 'Exothermic' : 'Endothermic' }), concept }));
+  }
+  const trigger = r.energy?.trigger;
+  if (trigger && isRenderable(trigger)) out.push(el('h4', undefined, 'What starts it'), statements([trigger]));
   const h = r.energy?.enthalpy;
   if (!h || !isRenderable(h)) {
     if (r.energy?.unavailable) out.push(el('p', 'note', `No reaction energy: ${r.energy.unavailable}`));
@@ -134,20 +143,22 @@ function realChemistry(r: Reaction, data: ReactionData): HTMLElement[] {
 }
 
 /** Everything known about a substance. The journal shows it too, under a heading of its own. */
-export function substanceCard(c: Compound, heading = true): HTMLElement {
+export function substanceCard(c: Compound, where: 'result' | 'journal' = 'journal'): HTMLElement {
   const card = el('div', 'substance');
-  if (heading) {
+  const onResult = where === 'result';
+  if (onResult) {
     const head = el('h3', undefined);
     head.append(formulaNode(isRenderable(c.formula) ? c.formula.value : '?'));
     card.append(head);
   }
   // What it looks like as a structure: PubChem's drawing, and a 3D model you
   // can turn (molecules) or a small crystal (salts with a verified statement).
+  // The result page's cards already show the model, or the drawing where there is none.
   const visuals = el('div', 'visual-row');
-  if (!c.element) visuals.append(pubchemDrawing(c)); // pure elements have no drawing in the bundle
-  const model = molecule3d(c) ?? crystal3d(c);
-  if (model) visuals.append(model);
-  card.append(visuals);
+  const model = hasModel(c) || hasCrystal(c);
+  if (!c.element && (model || !onResult)) visuals.append(pubchemDrawing(c)); // pure elements have no drawing in the bundle
+  if (model && !onResult) visuals.append((molecule3d(c) ?? crystal3d(c))!);
+  if (visuals.childElementCount) card.append(visuals);
   // A state worked out by code says how (rule state-at-room-temperature).
   const derived = c.standardState.derivation?.inputs.length;
   const stateHow = derived
@@ -160,7 +171,7 @@ export function substanceCard(c: Compound, heading = true): HTMLElement {
     factRow('State at room temperature', c.standardState, { detail: stateHow }),
     factRow('Melting point', c.meltingPoint),
     factRow('Boiling point', c.boilingPoint),
-    factRow('What it looks like', c.appearance),
+    onResult ? null : factRow('What it looks like', c.appearance), // already in the before-and-after row
   ]) {
     if (row) card.append(row);
   }
@@ -229,9 +240,11 @@ function entryView(r: Reaction, data: ReactionData, scale: number): HTMLElement 
   const stageSlot = el('div', 'stage-slot');
   const hz = hazardBox(r);
   art.append(stageSlot);
-  if (hz) art.append(hz);
+  const reacts = r.kind !== 'no-reaction';
   const product = r.products?.length === 1 ? data.compounds.get(r.products[0]!.substance) : undefined;
   const bond = bondFor(r, data);
+  // Without a stage, the sentence it ends on is shown in its place.
+  const noStage = () => stageSlot.replaceWith(...[reacts ? statements(r.summary.slice(0, 1)) : null].filter((n) => n !== null));
   bond
     .then((plan) =>
       reactionStage(r, {
@@ -241,48 +254,40 @@ function entryView(r: Reaction, data: ReactionData, scale: number): HTMLElement 
         info: atomInfo,
         photo: PHOTOS.find((p) => p.endsStage && p.reactions.includes(r.id.slice('reaction:'.length))),
         lattice: !!product && hasCrystal(product),
+        summary: reacts ? summaryCards(r, data, scale) : undefined,
       }),
     )
-    .then((stage) => (stage ? stageSlot.replaceWith(stage) : stageSlot.remove()))
-    .catch(() => stageSlot.remove()); // the layers below hold every fact without it
+    .then((stage) => (stage ? stageSlot.replaceWith(stage) : noStage()))
+    .catch(noStage);
 
-  if (r.kind === 'no-reaction') {
+  const photos = photosFor(r);
+  if (!reacts) {
+    if (hz) art.append(hz);
     art.append(statements(r.summary) ?? el('p', undefined, ''), el('h3', undefined, 'Why'), statements(r.whyNot) ?? el('p'));
-    const photos = photosFor(r);
     if (photos) art.append(photos);
     return art;
   }
 
-  const diagramSlot = el('div', 'diagram-slot');
-  bond.then((plan) => {
-    if (plan && product) diagramSlot.replaceWith(bondDiagram(plan, `How the electrons move when ${nameOf(product)} forms`));
-    else diagramSlot.remove();
-  }, () => diagramSlot.remove());
-  art.append(layer(1, 'What happens', true, statements(r.summary), beforeAfter(r, data.compounds), photosFor(r)));
+  // The stage ends on the first sentence of the summary; the others go here.
+  const more = statements(r.summary.slice(1));
+  if (more) art.append(more);
+  if (hz) art.append(hz);
+  if (photos) art.append(photos);
 
+  // Only where the bond has been checked against a source.
   const bt = r.bonding?.type;
-  art.append(
-    bt && isRenderable(bt)
-      ? layer(2, 'The bond', false, factRow('Kind of bond', bt), statements(r.bonding?.why), diagramSlot, shellsList(r, data))
-      : layer(2, 'The bond', false, el('p', 'note', 'The bond for this reaction hasn’t been checked against a source yet.')),
-  );
-
-  const dir = r.energy?.direction;
-  const energy = layer(3, 'Energy', false, energyHill(r, scale));
-  if (dir && isRenderable(dir)) {
-    const concept = dir.value === 'exothermic' ? CONCEPTS.exothermic : CONCEPTS.endothermic;
-    const row = factRow('Energy', dir, { show: (f) => ({ text: f.value === 'exothermic' ? 'Exothermic' : 'Endothermic' }), concept });
-    if (row) energy.append(row);
-  } else if (r.energy?.unavailable) {
-    energy.append(el('p', 'note', r.energy.unavailable));
+  if (bt && isRenderable(bt)) {
+    const diagramSlot = el('div', 'diagram-slot');
+    bond.then((plan) => {
+      if (plan && product) diagramSlot.replaceWith(bondDiagram(plan, `How the electrons move when ${nameOf(product)} forms`));
+      else diagramSlot.remove();
+    }, () => diagramSlot.remove());
+    art.append(layer('Why the atoms join', factRow('Kind of bond', bt), statements(r.bonding?.why), diagramSlot, shellsList(r, data)));
   }
-  const trigger = r.energy?.trigger;
-  if (trigger && isRenderable(trigger)) energy.append(el('h4', undefined, 'What starts it'), statements([trigger])!);
-  art.append(energy);
 
   const made = (r.products ?? []).map((s) => data.compounds.get(s.substance)).filter((c): c is Compound => !!c);
-  art.append(layer(4, made.length > 1 ? 'The new substances' : 'The new substance', false, ...made.map((c) => substanceCard(c))));
-  art.append(layer(5, 'The real chemistry', false, ...realChemistry(r, data)));
+  art.append(layer('Meet the substances', beforeAfter(r, data.compounds), ...made.map((c) => substanceCard(c, 'result'))));
+  art.append(layer('Work out the energy', ...workOutEnergy(r, data, scale)));
   return art;
 }
 

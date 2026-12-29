@@ -848,17 +848,6 @@ span.chip {
   flex: none;
 }
 
-.layer-n {
-  display: inline-grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--surface);
-  font-size: var(--fs-md);
-}
-
 .layer[open] {
   padding-bottom: 12px;
 }
@@ -1295,6 +1284,176 @@ span.chip {
 .stage-note {
   color: var(--muted);
   font-size: var(--fs-md);
+}
+
+/* What a source says is happening, named while it shows. */
+.stage-event {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 12px;
+  border: 1px solid var(--stage-shell);
+  border-radius: var(--radius);
+  background: var(--stage-bg);
+  color: var(--stage-ink);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* The cards that fill as the reaction plays. Upright they sit under the
+   picture; sideways, what comes out sits beside it. */
+.stage.with-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  grid-template-areas:
+    'view view'
+    'found found'
+    'bar bar'
+    'caption caption'
+    'in out'
+    'kj out'
+    'note note';
+  grid-template-rows: repeat(5, auto) 1fr;
+  column-gap: 12px;
+}
+
+.with-cards > .stage-note {
+  margin-top: 8px;
+}
+
+.with-cards > .stage-view { grid-area: view; }
+.with-cards > .stage-found { grid-area: found; }
+.with-cards > .stage-bar { grid-area: bar; }
+.with-cards > .stage-caption { grid-area: caption; margin-bottom: 0; }
+.with-cards > .stage-note { grid-area: note; }
+.sum-in { grid-area: in; }
+.sum-kj { grid-area: kj; }
+.sum-out { grid-area: out; }
+
+.sum-card {
+  min-width: 0;
+  margin-top: 12px;
+  padding: 12px;
+  border: 2px dashed var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.sum-card.on {
+  border-style: solid;
+}
+
+.sum-card h3 {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: var(--fs-md);
+  font-weight: 600;
+}
+
+.sum-card p {
+  margin: 0 0 4px;
+}
+
+.sum-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+}
+
+.sum-row strong,
+.sum-energy {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+}
+
+.sum-row strong {
+  white-space: nowrap;
+}
+
+.sum-energy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.sum-energy .icon {
+  color: var(--non-edge);
+}
+
+.sum-bar {
+  height: 10px;
+  margin: 8px 0 4px;
+  border-radius: 5px;
+  background: var(--rule);
+  overflow: hidden;
+}
+
+.sum-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+  background: var(--non-edge);
+}
+
+.sum-which {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 8px;
+}
+
+.sum-model .model-fig {
+  margin: 0;
+}
+
+.sum-model .model3d {
+  max-width: none;
+  height: 240px;
+  margin: 0;
+  aspect-ratio: auto;
+}
+
+.sum-model figcaption,
+.sum-model .concept {
+  font-size: var(--fs-sm);
+}
+
+@media (orientation: landscape) and (min-width: 900px) {
+  .stage.with-cards {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.25fr);
+    grid-template-areas:
+      'view view out'
+      'found found out'
+      'bar bar out'
+      'in kj out'
+      'caption caption out'
+      'note note out';
+    grid-template-rows: repeat(5, auto) 1fr;
+  }
+
+  .sum-out {
+    margin-top: 0;
+  }
+
+  .sum-model .model3d {
+    height: 300px;
+  }
+}
+
+@media (max-width: 599px) {
+  .stage.with-cards {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'view' 'found' 'bar' 'caption' 'in' 'kj' 'out' 'note';
+    grid-template-rows: none;
+  }
 }
 
 .stage-found {

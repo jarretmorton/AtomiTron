@@ -171,6 +171,42 @@ export function planStage(reactants: Species[], products: Species[]): StagePlan 
   };
 }
 
+/** One electron an atom brings to a shared pair, and the bonds it sits in. */
+export interface SharedElectron {
+  atom: number;
+  /** Its place among the electrons this atom shares. */
+  k: number;
+  of: number;
+  /** Index into endBonds, and which of the bond's pairs. */
+  end: { bond: number; pair: number };
+  /** The same for startBonds, when that bond is known. */
+  start: { bond: number; pair: number } | null;
+}
+
+/**
+ * The electrons shared in the products: each line of a bond is one pair, one
+ * electron from each atom. Null unless every atom's lines are exactly the
+ * electrons its verified valence count leaves it short of a full outer shell.
+ */
+export function planSharing(plan: StagePlan, valence: (symbol: string) => number | undefined): SharedElectron[] | null {
+  const slots = (bonds: Shape['bonds']) => {
+    const out: { bond: number; pair: number }[][] = plan.start.map(() => []);
+    bonds.forEach((b, bond) => {
+      for (let pair = 0; pair < b.order; pair++) for (const a of [b.a, b.b]) out[a]!.push({ bond, pair });
+    });
+    return out;
+  };
+  const [ends, starts] = [slots(plan.endBonds), slots(plan.startBonds)];
+  const electrons: SharedElectron[] = [];
+  for (const [atom, { symbol }] of plan.start.entries()) {
+    const v = valence(symbol);
+    if (v === undefined || ends[atom]!.length !== (symbol === 'H' ? 2 : 8) - v) return null;
+    const known = starts[atom]!.length === ends[atom]!.length;
+    ends[atom]!.forEach((end, k) => electrons.push({ atom, k, of: ends[atom]!.length, end, start: known ? starts[atom]![k]! : null }));
+  }
+  return electrons;
+}
+
 /** Two substances that don't react: placed side by side, to meet and part. */
 export function planMeeting(a: Shape, b: Shape): StagePlan {
   const p = place([{ shape: a, count: 1 }, { shape: b, count: 1 }], 1);

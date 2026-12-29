@@ -66,7 +66,7 @@ function group(...children: (Node | null)[]): HTMLElement {
 
 export function photosFor(r: Reaction): HTMLElement | null {
   const id = r.id.slice('reaction:'.length);
-  const list = PHOTOS.filter((p) => p.reactions.includes(id));
+  const list = PHOTOS.filter((p) => p.reactions.includes(id) && !p.endsStage); // the stage shows that one
   if (!list.length) return null;
   const box = el('div', 'photos');
   for (const p of list) {

@@ -53,7 +53,7 @@ function compoundEntry(c: Compound, seen: Discoveries, data: ReactionData): HTML
   d.addEventListener('toggle', () => {
     if (built || !d.open) return;
     built = true;
-    d.append(substanceCard(c, false), el('h4', undefined, 'Make it again'), resultLinks(c.id, seen, data));
+    d.append(substanceCard(c), el('h4', undefined, 'Make it again'), resultLinks(c.id, seen, data));
   });
   return d;
 }

@@ -10,7 +10,7 @@ import { parseFormula } from '../app/src/data/chemistry';
 import { compoundsMade, discover, readDiscoveries } from '../app/src/data/discoveries';
 import { buildData } from '../app/src/data/reactions';
 import type { Dataset, Reaction } from '../app/src/data/schema';
-import { WORLD, ballRadius, clusterShape, modelShape, planStage, type Species } from '../app/src/ui/stage-plan';
+import { WORLD, ballRadius, clusterShape, modelShape, planSharing, planStage, type Species } from '../app/src/ui/stage-plan';
 import { ROOT } from './integrity';
 
 const read = <T>(p: string): T => JSON.parse(readFileSync(join(ROOT, p), 'utf8')) as T;
@@ -56,7 +56,7 @@ describe('stage plans', () => {
 
 describe('effects', () => {
   it('each rest on wording that is still in a verified statement', () => {
-    const facts = new Map(data.reactions.flatMap((r) => r.summary.map((f) => [f.verification.recordId, f] as const)));
+    const facts = new Map(data.reactions.flatMap((r) => [...r.summary, ...(r.hazard?.why ?? [])].map((f) => [f.verification.recordId, f] as const)));
     for (const e of EFFECTS) expect(facts.get(e.record)?.value, e.record).toContain(e.quote);
   });
 
@@ -72,6 +72,52 @@ describe('effects', () => {
 
   it('give rusting iron no light, however much energy it gives out', () => {
     expect(effectsFor(data.reactions.find((r) => r.id === 'reaction:iron-oxygen')!).effects).toEqual([]);
+  });
+});
+
+describe('burning', () => {
+  it('is drawn only where the statement says something burns, or has a flame', () => {
+    for (const e of EFFECTS) {
+      if (e.effect.kind !== 'flame') continue;
+      const f = data.reactions.flatMap((r) => [...r.summary, ...(r.hazard?.why ?? [])]).find((x) => x.verification.recordId === e.record)!;
+      expect(String(f.value), e.record).toMatch(/burn|flame|combustion|catches fire/i);
+    }
+    const cells = data.reactions.find((r) => r.id === 'reaction:glucose-oxygen')!;
+    expect(effectsFor(cells).effects).toEqual([]);
+  });
+});
+
+describe('shared electrons', () => {
+  const VALENCE: Record<string, number> = {};
+  for (const s of ['001-H', '006-C', '007-N', '008-O', '017-Cl', '035-Br']) {
+    VALENCE[s.slice(4)] = read<{ items: { valenceElectrons: { value: number } }[] }>(`data/verified/elements/${s}.json`).items[0]!.valenceElectrons.value;
+  }
+  const covalent = reactions.filter((r) => r.bonding?.type?.value === 'covalent');
+  const sharing = (id: string) => {
+    const r = covalent.find((x) => x.id === `reaction:${id}`)!;
+    const plan = planStage(species(r.reactants), species(r.products))!;
+    return { plan, electrons: planSharing(plan, (s) => VALENCE[s]) };
+  };
+
+  it('come in pairs, one from each atom, and fill each outer shell', () => {
+    expect(covalent.length).toBeGreaterThan(8);
+    for (const r of covalent) {
+      const { plan, electrons } = sharing(r.id.slice('reaction:'.length));
+      if (!electrons) continue;
+      const pairs = new Map<string, number[]>();
+      for (const e of electrons) pairs.set(`${e.end.bond}/${e.end.pair}`, [...(pairs.get(`${e.end.bond}/${e.end.pair}`) ?? []), e.atom]);
+      expect(pairs.size).toBe(plan.endBonds.reduce((n, b) => n + b.order, 0));
+      for (const [key, atoms] of pairs) {
+        const b = plan.endBonds[Number(key.split('/')[0])]!;
+        expect([...atoms].sort()).toEqual([b.a, b.b].sort());
+      }
+    }
+    expect(sharing('hydrogen-oxygen').electrons).toHaveLength(8);
+    expect(sharing('methane-oxygen').electrons).toHaveLength(16);
+  });
+
+  it('are left out where the lines do not fit the valence electrons, as in carbon monoxide', () => {
+    expect(sharing('carbon-oxygen-monoxide').electrons).toBeNull();
   });
 });
 

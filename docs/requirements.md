@@ -33,12 +33,11 @@ The content is generated and verified by a multi-agent pipeline (orchestrator-wo
 
 - Select two or more elements (or compounds) to see whether they react.
 - If they don't react: explain why in plain language.
-- If they do, show the result in layers:
-  1. **Summary:** what forms, in plain language, plus an animated reaction diagram showing the electrons transferring or being shared.
-  2. **Bonding:** ionic, covalent or metallic, and why, with a detailed electron and shell diagram.
-  3. **Energy:** exothermic or endothermic, and what it takes to start the reaction (heat, spark, catalyst).
-  4. **New substance:** melting point, boiling point, state, appearance, uses.
-  5. **Real chemistry:** balanced equation and enthalpy, with the calculation shown.
+- If they do, show it on one result page (changed by the user on 2026-12-29 from five numbered layers):
+  1. **Stage and cards:** an animation of the reaction, with the electrons transferring or being shared. Cards beside it show what you start with, the energy in or out, and what you get, with a 3D model to turn where there is one. They fill and empty with the animation's slider, and stay at the end. The summary in plain language and any hazard come right under it.
+  2. **Why the atoms join:** ionic, covalent or metallic, and why, with a detailed electron and shell diagram. Shown only where the bond is verified.
+  3. **Meet the substances:** what each one looks like, then the new substance's melting point, boiling point, state and uses.
+  4. **Work out the energy:** balanced equation, exothermic or endothermic, what it takes to start the reaction (heat, spark, catalyst), and enthalpy with the calculation shown.
 
 ### 3.4 Discovery journal and challenges
 
@@ -162,7 +161,7 @@ Hand this whole doc to Claude Code. Build in the phases below, and stop for revi
 
 1. **Skeleton:** repo, CLAUDE.md, data schema, app shell, GitHub Pages deploy.
 2. **Elements:** pipeline verifies all 118 elements. Build the periodic table and element pages with animated atoms.
-3. **Reactions v1:** pipeline drafts and verifies a starter set of about 50 common reactions. Build combine mode with all five layers.
+3. **Reactions v1:** pipeline drafts and verifies a starter set of about 50 common reactions. Build combine mode with its full result page.
 4. **Journal and challenges:** discovery journal, badges, challenges, export and import.
 5. **Open questions and Spot the Error:** markers attached to elements, plus the separate error mode.
 6. **Scale up:** grow the reaction set to hundreds, publish the verification reports, and add the "How we verify" page.
