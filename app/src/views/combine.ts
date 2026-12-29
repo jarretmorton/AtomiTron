@@ -35,7 +35,7 @@ function statement(f: Fact): HTMLElement | null {
   return li;
 }
 
-export function statements(facts: Fact[] | undefined): HTMLElement | null {
+function statements(facts: Fact[] | undefined): HTMLElement | null {
   const items = (facts ?? []).map(statement).filter((x): x is HTMLElement => x !== null);
   if (!items.length) return null;
   const ul = el('ul', 'statements');
@@ -59,7 +59,7 @@ function layer(n: number, title: string, open: boolean, ...children: (Node | nul
   return d;
 }
 
-export function hazardBox(r: Reaction): HTMLElement | null {
+function hazardBox(r: Reaction): HTMLElement | null {
   const why = statements(r.hazard?.why);
   if (!why) return null;
   const box = el('aside', 'hazard-box');
@@ -70,7 +70,7 @@ export function hazardBox(r: Reaction): HTMLElement | null {
   return box;
 }
 
-export function equation(r: Reaction, data: ReactionData): HTMLElement {
+function equation(r: Reaction, data: ReactionData): HTMLElement {
   const p = el('p', 'equation');
   const side = (list: Reaction['reactants']) => {
     (list ?? []).forEach((s, i) => {
@@ -306,6 +306,21 @@ function resultView(tokens: string[], data: ReactionData): HTMLElement {
   if (found.length > 1) page.append(el('p', 'note', `AtomiTron has ${found.length} entries for this combination: what forms depends on the conditions.`));
   const scale = energyScale(data.reactions);
   for (const r of found) page.append(entryView(r, data, scale));
+  // What was made can go straight into the next combination.
+  const items = new Map(pickables(data).map((p) => [p.id, p]));
+  const made = found.flatMap((r) => (r.products ?? []).map((s) => data.compounds.get(s.substance)?.element ?? s.substance));
+  const next = [...new Set(made)].flatMap((id) => (ids.includes(id) ? [] : (items.get(id) ?? [])));
+  if (next.length) {
+    const row = el('p', 'picked keep-going');
+    row.append(el('span', 'hint-label', 'Keep going with'));
+    for (const p of next) {
+      const a = el('a', 'chip');
+      a.href = `#/table/${encodeURIComponent(p.token)}`;
+      a.append(formulaNode(p.formula), el('span', 'chip-name', p.name));
+      row.append(a);
+    }
+    page.append(row);
+  }
   document.title = `${found.map((r) => r.title).join(' · ')} — AtomiTron`;
   return page;
 }
