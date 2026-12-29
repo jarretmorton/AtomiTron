@@ -22,6 +22,7 @@ on:
           - draft-and-verify
           - verify-explanations
           - recheck-changed
+          - refill-removed
           - reactions-pilot
           - reactions-all
           - reactions-some
@@ -32,6 +33,11 @@ on:
         default: remaining
       reactions:
         description: "For reactions-some: reaction ids separated by spaces (assembled locally afterwards, with the earlier runs)"
+        type: string
+        default: ""
+
+      recheck:
+        description: "For refill-removed: the re-check run (a folder name in verification/agent-runs) whose removed statements to replace"
         type: string
         default: ""
 
@@ -61,7 +67,7 @@ jobs:
       - name: Collect the source passages
         if: ${{ !startsWith(inputs.task, 'reactions') }}
         env:
-          ELEMENTS: ${{ inputs.task == 'reverify-pilot' && 'H C N O Na Mg Cl Fe Cu Au' || inputs.task == 'verify-explanations' && '--concepts-only' || inputs.task == 'recheck-changed' && 'all' || inputs.elements }}
+          ELEMENTS: ${{ inputs.task == 'reverify-pilot' && 'H C N O Na Mg Cl Fe Cu Au' || inputs.task == 'verify-explanations' && '--concepts-only' || (inputs.task == 'recheck-changed' || inputs.task == 'refill-removed') && 'all' || inputs.elements }}
         run: python -m pipeline.text_sources $ELEMENTS
 
       - name: Re-verify the pilot statements through the Claude API
@@ -103,6 +109,24 @@ jobs:
           python -m pipeline.text_facts changed-claims "$RUN"
           python -m pipeline.agents_api verify "$RUN"
           python -m pipeline.text_facts apply-changed "$RUN"
+          python -m pipeline.text_facts apply
+          cp "$RUN/report.md" "$RUN/comparison.md"
+
+      # New statements for the gaps a re-check left, from the passages as they
+      # read now. Published statements aren't touched.
+      - name: Replace removed statements through the Claude API
+        if: inputs.task == 'refill-removed'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RECHECK: ${{ inputs.recheck }}
+        run: |
+          RUN="verification/agent-runs/$(date -u +%F)-api-refill-${{ github.run_id }}"
+          echo "RUN=$RUN" >> "$GITHUB_ENV"
+          test -n "$RECHECK"
+          python -m pipeline.agents_api refill "$RUN" "verification/agent-runs/$RECHECK"
+          python -m pipeline.text_facts refill-claims "$RUN" "verification/agent-runs/$RECHECK"
+          python -m pipeline.agents_api verify "$RUN"
+          python -m pipeline.text_facts apply-refill "$RUN"
           python -m pipeline.text_facts apply
           cp "$RUN/report.md" "$RUN/comparison.md"
 

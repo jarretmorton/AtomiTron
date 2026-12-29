@@ -25,7 +25,7 @@ class Recheck(unittest.TestCase):
         pairs = [statement(0, "Same.", "the same words"), statement(1, "Dropped.", "old words"), statement(2, "Kept.", "older words")]
         self.file = self.dir / "text" / "001-X.json"
         T.write_json(self.file, {"element": "element:X", "discovery": None, "uses": [f for f, _ in pairs], "records": [r for _, r in pairs]})
-        T.write_json(self.dir / "src" / "sources.json", [{"id": "X/Uses/Lab", "element": "X", "elementName": "Xium", "url": URL,
+        T.write_json(self.dir / "src" / "sources.json", [{"id": "X/Uses/Lab", "element": "X", "elementName": "Xium", "heading": "Uses", "url": URL,
                                                          "contributor": "Lab", "retrieved": "new", "text": "the same words and new words"}])
         for name, value in (("TEXT_DIR", self.dir / "text"), ("SOURCES_DIR", self.dir / "src")):
             p = mock.patch.object(T, name, value)
@@ -56,6 +56,25 @@ class Recheck(unittest.TestCase):
         with self.assertRaises(SystemExit):
             T.apply_changed(self.run_dir)
         self.assertEqual(self.file.read_text("utf-8"), before)
+
+    def test_refill_adds_only_what_was_removed(self):
+        self.verdicts({"X.uses.1": {"verdict": "not_supported", "reason": "gone"}, "X.uses.2": {"verdict": "supported", "excerpt": "new words"}})
+        T.apply_changed(self.run_dir)
+        self.assertEqual(T.gaps(self.run_dir), {"X": {"story": 0, "uses": 1, "year": False}})
+        refill = self.dir / "refill"
+        draft = lambda t: {"text": t, "passage": "X/Uses/Lab", "excerpt": "and new"}
+        T.write_json(refill / "drafts.json", {"elements": {"X": {"discoveryYear": {"value": 1800}, "story": [draft("No room.")],
+                                                                 "uses": [draft("kept."), draft("Fresh."), draft("Too many.")]}}})
+        T.refill_claims(refill, self.run_dir)
+        self.assertEqual([c["text"] for c in T.load_json(refill / "claims.json")], ["Fresh."])
+        T.write_json(refill / "run.json", {"verifier": "v"})
+        for n in range(1, 4):
+            T.write_json(refill / f"verdicts-{n}.json", {"claims": {"X.uses.0": {"verdict": "supported", "excerpt": "and new"}}})
+        T.apply_refill(refill)
+        text = T.load_json(self.file)
+        self.assertEqual([f["value"] for f in text["uses"]], ["Same.", "Kept.", "Fresh."])
+        self.assertEqual([r["id"] for r in text["records"]], ["X.uses.0", "X.uses.1", "X.uses.2"])
+        self.assertEqual(text["records"][2]["subject"]["field"], "/uses/2")
 
 
 if __name__ == "__main__":
