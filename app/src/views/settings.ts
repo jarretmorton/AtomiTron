@@ -2,6 +2,7 @@
 // (light or dark) lives here rather than in the header, and About sits at the bottom.
 
 import { el } from '../ui/fact';
+import { backupSection } from './backup-section';
 import { THEME_OPTIONS, currentTheme, setTheme } from '../theme';
 
 function themePicker(): HTMLElement {
@@ -64,6 +65,6 @@ export function settingsView(): HTMLElement {
     sources,
   );
 
-  section.append(h1, look, about);
+  section.append(h1, look, backupSection(), about);
   return section;
 }

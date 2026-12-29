@@ -13,7 +13,8 @@ import { CONCEPTS } from '../content/concepts';
 import { effectsFor, type Effect } from '../content/effects';
 import type { Photo } from '../content/media';
 import { atomTotals, parseFormula } from '../data/chemistry';
-import { discover } from '../data/discoveries';
+import { discover, readDiscoveries } from '../data/discoveries';
+import { newlyDone } from '../data/progress';
 import { isRange, isRenderable } from '../data/facts';
 import { substanceFor, type ReactionData } from '../data/reactions';
 import type { Compound, Fact, Reaction } from '../data/schema';
@@ -552,16 +553,23 @@ function player(r: Reaction, o: StageOptions, captions: Caption[], draw: (p: Pai
   }
 
   function celebrate() {
-    if (r.kind === 'no-reaction') return;
+    const before = readDiscoveries();
     const { fresh, found, total } = discover(r, o.data);
-    if (!fresh.length) return;
+    const news = newlyDone(before, readDiscoveries(), o.data);
+    if (!fresh.length && !news.challenges && !news.badges.length) return;
     const badge = el('p', 'stage-found');
     badge.setAttribute('role', 'status');
     const names = fresh.map((c) => c.name.value).join(' and ');
     const words = el('span');
-    words.append(el('strong', undefined, `New discovery: ${names}`), el('span', 'stage-count', `${found} of ${total} compounds made`));
+    if (fresh.length) words.append(el('strong', undefined, `New discovery: ${names}`), el('span', 'stage-count', `${found} of ${total} compounds made`));
+    if (news.challenges) words.append(el('strong', 'stage-news', news.challenges > 1 ? `${news.challenges} challenges done` : 'Challenge done'));
+    if (news.badges.length) words.append(el('strong', 'stage-news', `New badge: ${news.badges.join(' and ')}`));
     badge.append(icon('star', 20), words);
-    view.append(badge);
+    // A phone's picture is too small to hold it, so there it sits just below.
+    if (window.matchMedia('(max-width: 719px)').matches) {
+      badge.classList.add('below');
+      view.after(badge);
+    } else view.append(badge);
   }
 
   function tick(now: number) {
