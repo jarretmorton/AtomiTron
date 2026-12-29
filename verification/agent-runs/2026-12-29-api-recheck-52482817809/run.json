@@ -1,0 +1,74 @@
+{
+  "steps": [
+    {
+      "step": "verify",
+      "startedAt": "2026-12-29T08:36:32Z",
+      "finishedAt": "2026-12-29T08:36:32Z",
+      "calls": [
+        {
+          "label": "verify-1-Be",
+          "requestId": "req_011CiViGEyifzYNp3sRjZwsq",
+          "servedBy": null,
+          "stopReason": "error: AuthenticationError",
+          "message": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiViGEyifzYNp3sRjZwsq'}",
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-H",
+          "requestId": "req_011CiViGEzx2GcL8EzuoRuo4",
+          "servedBy": null,
+          "stopReason": "error: AuthenticationError",
+          "message": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiViGEzx2GcL8EzuoRuo4'}",
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-He",
+          "requestId": "req_011CiViGEziGCw2eeshsi2Av",
+          "servedBy": null,
+          "stopReason": "error: AuthenticationError",
+          "message": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiViGEziGCw2eeshsi2Av'}",
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        },
+        {
+          "label": "verify-1-Li",
+          "requestId": "req_011CiViGF2C43VXVVHxrHzXp",
+          "servedBy": null,
+          "stopReason": "error: AuthenticationError",
+          "message": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiViGF2C43VXVVHxrHzXp'}",
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      },
+      "estimatedCostUSD": 0.0,
+      "servedBy": [],
+      "noAnswer": [
+        "verify-1-Be (error: AuthenticationError)",
+        "verify-1-H (error: AuthenticationError)",
+        "verify-1-He (error: AuthenticationError)",
+        "verify-1-Li (error: AuthenticationError)"
+      ],
+      "stoppedBy": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiViGF2C43VXVVHxrHzXp'}"
+    }
+  ],
+  "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 39f92ac"
+}
