@@ -14,6 +14,7 @@
 import { ELEMENTS, type IndexRow } from '../data/elements';
 import { findEntries, loadReactions, partnersOf, pickables, type Pickable, type ReactionData } from '../data/reactions';
 import type { EntityId } from '../data/schema';
+import { challengeStrip } from '../ui/challenge';
 import { el } from '../ui/fact';
 import { formulaNode } from '../ui/visuals';
 
@@ -251,6 +252,8 @@ export function tableView(picked?: string): HTMLElement {
   loadReactions()
     .then((d) => {
       data = d;
+      const strip = challengeStrip(d);
+      if (strip) hint.before(strip);
       const all = pickables(d);
       items = new Map(all.map((p) => [p.id, p]));
       for (const p of all.filter((x) => !x.isElement)) {

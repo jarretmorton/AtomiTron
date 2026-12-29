@@ -43,6 +43,9 @@ export function makeable(data: ReactionData): Compound[] {
   return [...new Set(data.reactions.flatMap((r) => compoundsMade(r, data)))];
 }
 
+/** Every reaction that makes a compound. */
+export const waysTo = (id: string, data: ReactionData) => data.reactions.filter((r) => compoundsMade(r, data).some((c) => c.id === id));
+
 /** Records a combination and what it makes, and returns the new compounds, with the running count. */
 export function discover(r: Reaction, data: ReactionData): { fresh: Compound[]; found: number; total: number } {
   const seen = readDiscoveries();

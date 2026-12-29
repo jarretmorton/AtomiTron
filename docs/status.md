@@ -2,7 +2,7 @@
 
 *Updated 2026-12-29. Phases 1 to 3 are merged and live: all 118 elements,
 and Combine mode with 57 compounds and 49 reactions. Phase 4 (journal,
-challenges, badges, backup) is built and waiting for Jarret's review. Phase 5
+challenges, badges, backup) was merged and went live on 2026-12-29. Phase 5
 (open questions, Spot the Error) hasn't started.*
 
 ## Phase 4: journal, challenges and badges (2026-12-29)
@@ -16,6 +16,10 @@ challenges, badges, backup) is built and waiting for Jarret's review. Phase 5
   purpose). Five ask for something to be found, such as a pair that doesn't
   react. No new facts were written. The spec's "table salt" reads "salt",
   because no verified statement calls sodium chloride table salt.
+  **Try it** opens the table with the challenge above it until it's done or
+  stopped (`app/src/ui/challenge.ts`), because Jarret found nothing on a card
+  that said what to do next. **Hints** stay folded until tapped and never name
+  the answer or an element in it (Jarret, 2026-12-29; a test checks this).
 - **Badges** (`#/journal/badges`, `app/src/data/progress.ts`): 11, with fixed
   targets, so new reactions never take one back.
 - **What's stored:** only `atomitron.discoveries`, which now holds reaction ids
@@ -24,8 +28,13 @@ challenges, badges, backup) is built and waiting for Jarret's review. Phase 5
 - **Journal backup** (Settings): Back up and Restore from backup, with the
   words and rules of the other apps' Library backup. Restoring makes the
   journal match the file exactly, and asks first.
-- **Checkpoint 2** (spec 10.4a) comes now: a spot review of about 25 facts,
-  weighted toward reactions and energies. Not prepared yet.
+- **Checkpoint 2** (spec 10.4a): 25 facts are drawn and wait for Jarret's
+  check by hand, on [the worksheet](../verification/spot-reviews/checkpoint-2-worksheet.pdf).
+  16 are about reactions and energies, 4 about compounds, and 5 come from the
+  2026-12-29 element refresh. Then write `checkpoint-2.md` and the answers, as
+  for checkpoint 1, and re-check the category of any disagreement. To draw it
+  again: `python -m pipeline.spot_review_reactions checkpoint-2`, then
+  `python -m pipeline.spot_worksheet checkpoint-2`.
 - **Still to see on the iPad mini:** Back up opening the share sheet from the
   Home Screen app, and picking the file again in Restore.
 - **For phase 5:** hypotheses and discovered questions join the journal, and
