@@ -432,8 +432,36 @@
               "status": "pass",
               "recordId": "Cs.discovery.story.1"
             }
+          },
+          {
+            "value": "Cesium was the first element to be discovered by spectroscopy.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Cs.discovery.story.2"
+            }
           }
-        ]
+        ],
+        "year": {
+          "value": 1860,
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/55#section=History",
+            "retrieved": "2026-12-29",
+            "via": "IUPAC CIAAW"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Cs.discovery.year"
+          }
+        }
       }
     }
   ]

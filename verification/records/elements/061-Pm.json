@@ -523,6 +523,72 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Pm.discovery.story.2",
+      "subject": {
+        "entity": "element:Pm",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Promethium is named after Prometheus, who in Greek mythology stole fire from the gods.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "The researchers named the element promethium, after Prometheus, who in Greek mythology stole fire from the gods!",
+      "evidence": "The researchers named the element promethium, after Prometheus, who in Greek mythology stole fire from the gods!",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Pm.uses.2",
+      "subject": {
+        "entity": "element:Pm",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "An isotope of promethium is often used to make paint glow.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Promethium-147 is the most widely consumed isotope of the element. It's often used to make paint glow.",
+      "evidence": "Promethium-147 is the most widely consumed isotope of the element. It's often used to make paint glow.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Pm.uses.3",
+      "subject": {
+        "entity": "element:Pm",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Promethium could be used as a portable X-ray source.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Promethium could also be used as a portable X-ray source",
+      "evidence": "Promethium could also be used as a portable X-ray source",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

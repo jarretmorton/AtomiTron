@@ -15,6 +15,34 @@
           "status": "pass",
           "recordId": "Kr.discovery.story.0"
         }
+      },
+      {
+        "value": "The name krypton comes from the Greek word kryptos, meaning \"concealed\" or \"hidden\".",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
+          "retrieved": "2026-12-29",
+          "via": "IUPAC CIAAW"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Kr.discovery.story.1"
+        }
+      },
+      {
+        "value": "Krypton was found as small amounts of liquid that remained behind after the more volatile components of liquid air had boiled away.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Jefferson Lab"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Kr.discovery.story.2"
+        }
       }
     ],
     "year": {
@@ -186,6 +214,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Kr.discovery.story.1",
+      "subject": {
+        "entity": "element:Kr",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "The name krypton comes from the Greek word kryptos, meaning \"concealed\" or \"hidden\".",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
+      "upstream": "IUPAC CIAAW",
+      "retrievedValue": "The name derives from the Greek kryptos for \"concealed\" or \"hidden\".",
+      "evidence": "The name derives from the Greek kryptos for \"concealed\" or \"hidden\".",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Kr.discovery.story.2",
+      "subject": {
+        "entity": "element:Kr",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Krypton was found as small amounts of liquid that remained behind after the more volatile components of liquid air had boiled away.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/36#section=History",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Small amounts of liquid krypton remained behind after the more volatile components of liquid air had boiled away.",
+      "evidence": "Small amounts of liquid krypton remained behind after the more volatile components of liquid air had boiled away.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

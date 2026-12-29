@@ -1432,6 +1432,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Xe.discovery.year",
+      "subject": {
+        "entity": "element:Xe",
+        "field": "/discovery/year"
+      },
+      "method": "agent",
+      "claimedValue": 1898,
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=History",
+      "upstream": "IUPAC CIAAW",
+      "retrievedValue": "discovered by the Scottish chemist William Ramsay and the English chemist Morris William Travers in 1898",
+      "evidence": "discovered by the Scottish chemist William Ramsay and the English chemist Morris William Travers in 1898",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Xe.uses.3",
+      "subject": {
+        "entity": "element:Xe",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Xenon is useful in some light sources, such as high-speed light bulbs used for photography.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/54#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "it is useful in some light sources like high-speed light bulbs used for photography",
+      "evidence": "it is useful in some light sources like high-speed light bulbs used for photography",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

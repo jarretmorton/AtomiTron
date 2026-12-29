@@ -15,6 +15,34 @@
           "status": "pass",
           "recordId": "Np.discovery.story.0"
         }
+      },
+      {
+        "value": "Neptunium was named for the planet Neptune, the next planet beyond Uranus, because uranium was named for Uranus.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/93#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Np.discovery.story.1"
+        }
+      },
+      {
+        "value": "Philip Abelson noticed that whatever was producing an unknown half-life did not have a chemistry like any other known element, but was similar to uranium.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/93#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Np.discovery.story.2"
+        }
       }
     ],
     "year": {
@@ -114,6 +142,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Np.discovery.story.1",
+      "subject": {
+        "entity": "element:Np",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "Neptunium was named for the planet Neptune, the next planet beyond Uranus, because uranium was named for Uranus.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/93#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Because uranium was named for Uranus, neptunium was named for Neptune, the next planet beyond Uranus.",
+      "evidence": "Because uranium was named for Uranus, neptunium was named for Neptune, the next planet beyond Uranus.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Np.discovery.story.2",
+      "subject": {
+        "entity": "element:Np",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Philip Abelson noticed that whatever was producing an unknown half-life did not have a chemistry like any other known element, but was similar to uranium.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/93#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Abelson noticed that whatever was producing this half-life did not have a chemistry like any other known element but that it was similar to uranium.",
+      "evidence": "Abelson noticed that whatever was producing this half-life did not have a chemistry like any other known element but that it was similar to uranium.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

@@ -741,6 +741,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "He.discovery.story.2",
+      "subject": {
+        "entity": "element:He",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Helium was discovered on the sun before it was found on the earth.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "was discovered on the sun before it was found on the earth.",
+      "evidence": "was discovered on the sun before it was found on the earth.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "He.uses.3",
+      "subject": {
+        "entity": "element:He",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Magnetic resonance imaging (MRI) machines, used in medicine, cannot work without helium.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Magnetic resonance imaging (MRI) machines can't work without helium and allow millions of patients each year to avoid unnecessary surgery.",
+      "evidence": "Magnetic resonance imaging (MRI) machines can't work without helium and allow millions of patients each year to avoid unnecessary surgery.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

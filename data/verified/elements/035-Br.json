@@ -466,6 +466,20 @@
             "status": "pass",
             "recordId": "Br.uses.2"
           }
+        },
+        {
+          "value": "Bromine is used today in products including dyes and sanitizers.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Br.uses.3"
+          }
         }
       ],
       "discovery": {
@@ -496,6 +510,20 @@
             "verification": {
               "status": "pass",
               "recordId": "Br.discovery.story.1"
+            }
+          },
+          {
+            "value": "Carl Löwig found bromine in a sample of mineral spring water from his hometown of Bad Kreuznach, Germany.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/35#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Br.discovery.story.2"
             }
           }
         ]

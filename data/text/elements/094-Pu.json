@@ -15,10 +15,67 @@
           "status": "pass",
           "recordId": "Pu.discovery.story.0"
         }
+      },
+      {
+        "value": "Plutonium was named after Pluto, which was still considered a planet at the time.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Pu.discovery.story.1"
+        }
       }
     ]
   },
-  "uses": [],
+  "uses": [
+    {
+      "value": "A type of plutonium is used to provide electricity for space probes that travel too far from the sun to use solar power.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "Pu.uses.0"
+      }
+    },
+    {
+      "value": "Plutonium is used as a power and heat source for things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "Pu.uses.1"
+      }
+    },
+    {
+      "value": "Plutonium is a key material in the development of industrial nuclear reactors and nuclear power.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "Pu.uses.2"
+      }
+    }
+  ],
   "records": [
     {
       "id": "Pu.discovery.story.0",
@@ -41,6 +98,94 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Pu.discovery.story.1",
+      "subject": {
+        "entity": "element:Pu",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "Plutonium was named after Pluto, which was still considered a planet at the time.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "He suggested that the new element be named for the next planet, Pluto, which was still considered a planet at the time",
+      "evidence": "He suggested that the new element be named for the next planet, Pluto, which was still considered a planet at the time",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Pu.uses.0",
+      "subject": {
+        "entity": "element:Pu",
+        "field": "/uses/0"
+      },
+      "method": "agent",
+      "claimedValue": "A type of plutonium is used to provide electricity for space probes that travel too far from the sun to use solar power.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Plutonium-238 is used in radioisotope thermoelectric generators to provide electricity for space probes that venture too far from the sun to use solar power",
+      "evidence": "Plutonium-238 is used in radioisotope thermoelectric generators to provide electricity for space probes that venture too far from the sun to use solar power",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Pu.uses.1",
+      "subject": {
+        "entity": "element:Pu",
+        "field": "/uses/1"
+      },
+      "method": "agent",
+      "claimedValue": "Plutonium is used as a power and heat source for things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "It is also used as a power and heat source for instruments left on the Moon by Apollo astronauts, weather satellites",
+      "evidence": "It is also used as a power and heat source for instruments left on the Moon by Apollo astronauts, weather satellites",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Pu.uses.2",
+      "subject": {
+        "entity": "element:Pu",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Plutonium is a key material in the development of industrial nuclear reactors and nuclear power.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "is a key material in the development of industrial nuclear reactors and nuclear power",
+      "evidence": "is a key material in the development of industrial nuclear reactors and nuclear power",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

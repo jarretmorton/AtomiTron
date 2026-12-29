@@ -731,6 +731,28 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Ir.uses.2",
+      "subject": {
+        "entity": "element:Ir",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Iridium is alloyed with osmium to make the tips of fountain pens and compass bearings.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/77#section=Uses",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Iridium is also alloyed with osmium to make the tips of fountain pens and compass bearings.",
+      "evidence": "Iridium is also alloyed with osmium to make the tips of fountain pens and compass bearings.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

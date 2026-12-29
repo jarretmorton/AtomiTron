@@ -15,6 +15,34 @@
           "status": "pass",
           "recordId": "Ba.discovery.story.0"
         }
+      },
+      {
+        "value": "In 1772, Carl Scheele, a Swedish chemist, determined that baryte contained a new element.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/56#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Ba.discovery.story.1"
+        }
+      },
+      {
+        "value": "Davy succeeded because he used the new process of electrolysis, which uses an electric current to drive the chemical separation.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/56#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Ba.discovery.story.2"
+        }
       }
     ],
     "year": {
@@ -222,6 +250,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Ba.discovery.story.1",
+      "subject": {
+        "entity": "element:Ba",
+        "field": "/discovery/story/1"
+      },
+      "method": "agent",
+      "claimedValue": "In 1772, Carl Scheele, a Swedish chemist, determined that baryte contained a new element.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/56#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "But it wasn't until 1772 that Carl Scheele, a Swedish chemist, determined that baryte contained a new element.",
+      "evidence": "But it wasn't until 1772 that Carl Scheele, a Swedish chemist, determined that baryte contained a new element.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Ba.discovery.story.2",
+      "subject": {
+        "entity": "element:Ba",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "Davy succeeded because he used the new process of electrolysis, which uses an electric current to drive the chemical separation.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/56#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Davy succeeded because he used the new process of electrolysis—using an electric current to drive the chemical separation.",
+      "evidence": "Davy succeeded because he used the new process of electrolysis—using an electric current to drive the chemical separation.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

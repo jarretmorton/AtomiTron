@@ -297,7 +297,50 @@
           }
         }
       },
-      "uses": [],
+      "uses": [
+        {
+          "value": "A type of plutonium is used to provide electricity for space probes that travel too far from the sun to use solar power.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Jefferson Lab"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Pu.uses.0"
+          }
+        },
+        {
+          "value": "Plutonium is used as a power and heat source for things such as instruments left on the Moon by Apollo astronauts and weather satellites.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Pu.uses.1"
+          }
+        },
+        {
+          "value": "Plutonium is a key material in the development of industrial nuclear reactors and nuclear power.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Pu.uses.2"
+          }
+        }
+      ],
       "discovery": {
         "story": [
           {
@@ -312,6 +355,20 @@
             "verification": {
               "status": "pass",
               "recordId": "Pu.discovery.story.0"
+            }
+          },
+          {
+            "value": "Plutonium was named after Pluto, which was still considered a planet at the time.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/94#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Pu.discovery.story.1"
             }
           }
         ]

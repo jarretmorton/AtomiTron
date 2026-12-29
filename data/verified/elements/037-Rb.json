@@ -458,6 +458,20 @@
             "status": "pass",
             "recordId": "Rb.uses.2"
           }
+        },
+        {
+          "value": "Some atomic clocks use rubidium instead of cesium.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/37#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Rb.uses.3"
+          }
         }
       ],
       "discovery": {

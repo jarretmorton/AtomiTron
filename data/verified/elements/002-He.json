@@ -439,6 +439,20 @@
             "status": "pass",
             "recordId": "He.uses.2"
           }
+        },
+        {
+          "value": "Magnetic resonance imaging (MRI) machines, used in medicine, cannot work without helium.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "He.uses.3"
+          }
         }
       ],
       "discovery": {
@@ -469,6 +483,20 @@
             "verification": {
               "status": "pass",
               "recordId": "He.discovery.story.1"
+            }
+          },
+          {
+            "value": "Helium was discovered on the sun before it was found on the earth.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/2#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Jefferson Lab"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "He.discovery.story.2"
             }
           }
         ],

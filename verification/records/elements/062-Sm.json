@@ -1109,6 +1109,50 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Sm.uses.2",
+      "subject": {
+        "entity": "element:Sm",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Samarium is one of the rare earth elements used to make carbon arc lights, which the motion picture industry uses for studio lighting.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/62#section=Uses",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Samarium is one of the rare earth elements used to make carbon arc lights which are used in the motion picture industry for studio lighting",
+      "evidence": "Samarium is one of the rare earth elements used to make carbon arc lights which are used in the motion picture industry for studio lighting",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Sm.uses.3",
+      "subject": {
+        "entity": "element:Sm",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Samarium oxide is added to glass to absorb infrared radiation.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/62#section=Uses",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "Samarium oxide (Sm2O3) is added to glass to absorb infrared radiation",
+      "evidence": "Samarium oxide (Sm2O3) is added to glass to absorb infrared radiation",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }

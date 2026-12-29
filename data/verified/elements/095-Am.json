@@ -325,6 +325,20 @@
             "status": "pass",
             "recordId": "Am.uses.1"
           }
+        },
+        {
+          "value": "As a portable source of gamma rays, americium has medical and industrial uses, such as spectroscopy, radiography and the creation of flat glass.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Am.uses.2"
+          }
         }
       ],
       "discovery": {
@@ -341,6 +355,34 @@
             "verification": {
               "status": "pass",
               "recordId": "Am.discovery.story.0"
+            }
+          },
+          {
+            "value": "Americium was named by analogy with its twin element, europium, and because it was first produced in the United States.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Am.discovery.story.1"
+            }
+          },
+          {
+            "value": "The discovery of americium was kept secret and was not released to the public until November 1945.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/95#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Am.discovery.story.2"
             }
           }
         ],

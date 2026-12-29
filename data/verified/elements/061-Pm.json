@@ -324,6 +324,34 @@
             "status": "pass",
             "recordId": "Pm.uses.1"
           }
+        },
+        {
+          "value": "An isotope of promethium is often used to make paint glow.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Pm.uses.2"
+          }
+        },
+        {
+          "value": "Promethium could be used as a portable X-ray source.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Jefferson Lab"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Pm.uses.3"
+          }
         }
       ],
       "discovery": {
@@ -354,6 +382,20 @@
             "verification": {
               "status": "pass",
               "recordId": "Pm.discovery.story.1"
+            }
+          },
+          {
+            "value": "Promethium is named after Prometheus, who in Greek mythology stole fire from the gods.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/61#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Pm.discovery.story.2"
             }
           }
         ]

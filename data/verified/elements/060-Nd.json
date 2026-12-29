@@ -644,6 +644,34 @@
             "status": "pass",
             "recordId": "Nd.uses.1"
           }
+        },
+        {
+          "value": "Neodymium magnets are used in things such as wind turbines, computer hard drives and cell phones.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Nd.uses.2"
+          }
+        },
+        {
+          "value": "Neodymium can be added to glass to create violet, red or gray colors.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Jefferson Lab"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Nd.uses.3"
+          }
         }
       ],
       "discovery": {
@@ -674,6 +702,20 @@
             "verification": {
               "status": "pass",
               "recordId": "Nd.discovery.story.1"
+            }
+          },
+          {
+            "value": "The name \"neodidymium\" was then changed to \"neodymium,\" which is what we call the element today.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Nd.discovery.story.2"
             }
           }
         ]

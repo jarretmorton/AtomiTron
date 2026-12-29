@@ -401,6 +401,20 @@
             "status": "pass",
             "recordId": "Bi.uses.2"
           }
+        },
+        {
+          "value": "Bismuth carbonate is used to treat diarrhea and gastric ulcers.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Jefferson Lab"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Bi.uses.3"
+          }
         }
       ],
       "discovery": {
@@ -417,6 +431,34 @@
             "verification": {
               "status": "pass",
               "recordId": "Bi.discovery.story.0"
+            }
+          },
+          {
+            "value": "The French chemist Claude-Francois Geoffroy showed that bismuth was distinct from lead in 1753.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
+              "retrieved": "2026-12-29",
+              "via": "IUPAC CIAAW"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Bi.discovery.story.1"
+            }
+          },
+          {
+            "value": "Miners used to call bismuth tectum argenti, or \"silver being made,\" thinking the earth was turning the substance into silver.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/83#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Bi.discovery.story.2"
             }
           }
         ]

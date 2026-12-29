@@ -292,7 +292,25 @@
             "recordId": "Og.uses.0"
           }
         }
-      ]
+      ],
+      "discovery": {
+        "story": [
+          {
+            "value": "Danish chemist Hans Peter Jørgen Julius Thomsen hypothesized that the group of gases now called noble gases would end with an element.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/118#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Og.discovery.story.0"
+            }
+          }
+        ]
+      }
     }
   ]
 }

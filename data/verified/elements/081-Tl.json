@@ -468,6 +468,20 @@
             "status": "pass",
             "recordId": "Tl.uses.2"
           }
+        },
+        {
+          "value": "Thallium is used in low temperature thermometers and switches.",
+          "unit": null,
+          "uncertain": false,
+          "source": {
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=Uses",
+            "retrieved": "2026-12-29",
+            "via": "Los Alamos National Laboratory"
+          },
+          "verification": {
+            "status": "pass",
+            "recordId": "Tl.uses.3"
+          }
         }
       ],
       "discovery": {
@@ -498,6 +512,20 @@
             "verification": {
               "status": "pass",
               "recordId": "Tl.discovery.story.1"
+            }
+          },
+          {
+            "value": "Metallic thallium was first isolated by the French chemist Claude-Auguste Lamy in 1862.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/81#section=History",
+              "retrieved": "2026-12-29",
+              "via": "IUPAC CIAAW"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Tl.discovery.story.2"
             }
           }
         ],

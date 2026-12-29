@@ -270,7 +270,53 @@
             "recordId": "Mc.uses.0"
           }
         }
-      ]
+      ],
+      "discovery": {
+        "story": [
+          {
+            "value": "Moscovium is named in honor of the ancient land of Moscovia, which is present-day Russia, where it was first synthesized.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Mc.discovery.story.0"
+            }
+          },
+          {
+            "value": "Moscovium was originally named ununpentium, based on the Latin root for its atomic number.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Mc.discovery.story.1"
+            }
+          },
+          {
+            "value": "The existence of moscovium was finally certified in 2016.",
+            "unit": null,
+            "uncertain": false,
+            "source": {
+              "url": "https://pubchem.ncbi.nlm.nih.gov/element/115#section=History",
+              "retrieved": "2026-12-29",
+              "via": "Los Alamos National Laboratory"
+            },
+            "verification": {
+              "status": "pass",
+              "recordId": "Mc.discovery.story.2"
+            }
+          }
+        ]
+      }
     }
   ]
 }

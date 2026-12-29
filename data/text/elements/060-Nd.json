@@ -29,6 +29,20 @@
           "status": "pass",
           "recordId": "Nd.discovery.story.1"
         }
+      },
+      {
+        "value": "The name \"neodidymium\" was then changed to \"neodymium,\" which is what we call the element today.",
+        "unit": null,
+        "uncertain": false,
+        "source": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=History",
+          "retrieved": "2026-12-29",
+          "via": "Los Alamos National Laboratory"
+        },
+        "verification": {
+          "status": "pass",
+          "recordId": "Nd.discovery.story.2"
+        }
       }
     ]
   },
@@ -59,6 +73,34 @@
       "verification": {
         "status": "pass",
         "recordId": "Nd.uses.1"
+      }
+    },
+    {
+      "value": "Neodymium magnets are used in things such as wind turbines, computer hard drives and cell phones.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
+        "retrieved": "2026-12-29",
+        "via": "Los Alamos National Laboratory"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "Nd.uses.2"
+      }
+    },
+    {
+      "value": "Neodymium can be added to glass to create violet, red or gray colors.",
+      "unit": null,
+      "uncertain": false,
+      "source": {
+        "url": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
+        "retrieved": "2026-12-29",
+        "via": "Jefferson Lab"
+      },
+      "verification": {
+        "status": "pass",
+        "recordId": "Nd.uses.3"
       }
     }
   ],
@@ -150,6 +192,72 @@
       },
       "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at 5782442",
       "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-11-14-api-elements"
+    },
+    {
+      "id": "Nd.discovery.story.2",
+      "subject": {
+        "entity": "element:Nd",
+        "field": "/discovery/story/2"
+      },
+      "method": "agent",
+      "claimedValue": "The name \"neodidymium\" was then changed to \"neodymium,\" which is what we call the element today.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=History",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "The name \"neodidymium\" was then modified to \"neodymium,\" which is what we call the element today.",
+      "evidence": "The name \"neodidymium\" was then modified to \"neodymium,\" which is what we call the element today.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Nd.uses.2",
+      "subject": {
+        "entity": "element:Nd",
+        "field": "/uses/2"
+      },
+      "method": "agent",
+      "claimedValue": "Neodymium magnets are used in things such as wind turbines, computer hard drives and cell phones.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
+      "upstream": "Los Alamos National Laboratory",
+      "retrievedValue": "Neodymium magnets are used in electric or hybrid cars or electric generators and wind turbines, in computer hard drives, cell phones, and more.",
+      "evidence": "Neodymium magnets are used in electric or hybrid cars or electric generators and wind turbines, in computer hard drives, cell phones, and more.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
+    },
+    {
+      "id": "Nd.uses.3",
+      "subject": {
+        "entity": "element:Nd",
+        "field": "/uses/3"
+      },
+      "method": "agent",
+      "claimedValue": "Neodymium can be added to glass to create violet, red or gray colors.",
+      "unit": null,
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/element/60#section=Uses",
+      "upstream": "Jefferson Lab",
+      "retrievedValue": "It can also be added to glass to create violet, red or gray colors.",
+      "evidence": "It can also be added to glass to create violet, red or gray colors.",
+      "result": "pass",
+      "checkedAt": "2026-12-29T09:15:56Z",
+      "consistency": {
+        "runs": 3,
+        "agreeing": 3
+      },
+      "verifier": "Claude API: claude-opus-5-5 (effort high), 3 independent verifier calls per claim group; prompts pipeline/prompts/ at e53b9fc",
+      "notes": "prompts: pipeline/prompts/; audit trail: verification/agent-runs/2026-12-29-api-refill-52487799655"
     }
   ]
 }
