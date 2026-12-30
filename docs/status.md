@@ -42,6 +42,35 @@ challenges, badges, backup) was merged and went live on 2026-12-29. Phase 5
 - **For phase 5:** hypotheses and discovered questions join the journal, and
   its backup.
 
+## Lasting summary, flames, bonding and photos (2026-12-29)
+
+Jarret chose this from a
+[playable mockup](https://claude.ai/artifact/FqScEh8bHo5XqGkXL73oLg).
+
+- **Cards** (`app/src/ui/summary.ts`): Start with, Energy, You get (with a 3D
+  model to turn, or PubChem's drawing). They follow the stage's time forward
+  and back, and stay at the end. Upright they sit under the picture; sideways
+  the model sits beside it.
+- **Three sections replace the five numbered layers** (spec 3.3 updated): Why
+  the atoms join (only the reactions with a checked bond), Meet the
+  substances, Work out the energy. Only repeats were taken out.
+- **Burning** is drawn as a flame, and what happens is named on the picture
+  ("Burning", "Fizzing"). Each still needs the wording of a verified statement
+  (`effects.ts`). Where the source gives no color, the note says so. Rusting
+  iron and glucose in cells get no flame.
+- **Covalent bonds** show the shared electrons leaving old pairs and pairing
+  up again, drawn only when the bond is checked as covalent and the lines fit
+  each atom's verified valence electrons (`planSharing`). So carbon monoxide
+  is left without them. Water, ammonia, hydrogen chloride and hydrogen bromide
+  also get a close-up with shells. Ionic ones light up the shells that end full.
+- **Photo endings:** copper(II) oxide, rust, a water drop, calcium carbonate,
+  bromine (two reactions) and mercury join salt. Each is a figure on a
+  LibreTexts page with a stated licence, and is named in that figure's words.
+  LibreTexts serves the files from `files.mtstatic.com`.
+- **No usable photo:** calcium chloride (no licence stated), dry ice (the
+  reaction makes a gas, not the solid), sodium hydroxide pellets (the
+  reaction leaves it dissolved in water).
+
 ## The reaction stage (2026-12-29)
 
 Jarret chose all of the ideas from a
@@ -61,7 +90,7 @@ dragged forward or back, by the picture or the slider.
 - **Captions** are verified statements with citations, or counts from the
   equation. No new facts were written.
 - **Salt** ends on its crystal, then NASA's photo. A photo needs a stated
-  licence and `endsStage` in `media.ts`; salt is the only one so far.
+  licence and `endsStage` in `media.ts`.
 - **New discovery:** the first time a compound is made on a device, the stage
   says so and counts it. Ids and dates are in `localStorage` under
   `atomitron.discoveries` (`app/src/data/discoveries.ts`), read by

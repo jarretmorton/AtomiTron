@@ -22,12 +22,13 @@ import type { AtomInfo, BondPlan } from './bond-diagram';
 import { citation, el } from './fact';
 import { num } from './format';
 import { icon } from './icons';
-import { WORLD, ballRadius, clusterShape, modelShape, planMeeting, planStage, type Placed, type Shape, type Species, type StagePlan } from './stage-plan';
+import { WORLD, ballRadius, clusterShape, modelShape, planMeeting, planSharing, planStage, type Placed, type Shape, type SharedElectron, type Species, type StagePlan } from './stage-plan';
 import { MEDIA, elementColor, formulaNode, loadModel } from './visuals';
 
-const SECONDS = 9;
+const SECONDS = 11;
 const TAU = Math.PI * 2;
 type Ionic = Extract<BondPlan, { kind: 'ionic' }>;
+type Covalent = Extract<BondPlan, { kind: 'covalent' }>;
 
 interface Caption {
   at: number;
@@ -53,6 +54,8 @@ const said = (f: Fact) => [String(f.value), ' ', citation(f.source.url, f.source
 
 class Painter {
   readonly g: CanvasRenderingContext2D;
+  /** Fades everything drawn while it is set, to cross from one scene to another. */
+  fade = 1;
   private readonly colors = new Map<string, string>();
   private readonly canvas: HTMLCanvasElement;
   constructor(canvas: HTMLCanvasElement) {
@@ -82,7 +85,7 @@ class Painter {
     shine.addColorStop(0, '#fff');
     shine.addColorStop(0.3, c);
     shine.addColorStop(1, c);
-    g.globalAlpha = alpha;
+    g.globalAlpha = alpha * this.fade;
     g.fillStyle = shine;
     g.beginPath();
     g.arc(x, y, r, 0, TAU);
@@ -100,7 +103,7 @@ class Painter {
   ring(x: number, y: number, r: number, alpha: number, color = '--stage-shell', width = 1.5) {
     const { g } = this;
     if (alpha <= 0) return;
-    g.globalAlpha = alpha;
+    g.globalAlpha = alpha * this.fade;
     g.strokeStyle = this.color(color);
     g.lineWidth = width;
     g.beginPath();
@@ -111,7 +114,7 @@ class Painter {
   dot(x: number, y: number, r: number, color: string, alpha = 1) {
     const { g } = this;
     if (alpha <= 0) return;
-    g.globalAlpha = alpha;
+    g.globalAlpha = alpha * this.fade;
     g.fillStyle = this.color(color);
     g.beginPath();
     g.arc(x, y, r, 0, TAU);
@@ -127,15 +130,44 @@ class Painter {
     q.addColorStop(0, c);
     q.addColorStop(0.4, `color-mix(in srgb, ${c} 40%, transparent)`);
     q.addColorStop(1, 'transparent');
-    g.globalAlpha = alpha;
+    g.globalAlpha = alpha * this.fade;
     g.fillStyle = q;
     g.fillRect(x - r, y - r, 2 * r, 2 * r);
+    g.globalAlpha = 1;
+  }
+  /** A flame standing on y, `half` wide each side, rising to a row of tips and fading toward them. */
+  flame(tips: { x: number; h: number }[], half: number, y: number, color: string, alpha: number) {
+    const { g } = this;
+    const top = Math.max(...tips.map((a) => a.h));
+    if (alpha <= 0 || top <= 1) return;
+    const c = this.color(color);
+    const q = g.createLinearGradient(0, y, 0, y - top);
+    q.addColorStop(0, c);
+    q.addColorStop(0.45, `color-mix(in srgb, ${c} 75%, transparent)`);
+    q.addColorStop(1, `color-mix(in srgb, ${c} 12%, transparent)`);
+    g.globalAlpha = alpha * this.fade;
+    g.fillStyle = q;
+    g.beginPath();
+    g.moveTo(-half * 0.75, y);
+    let [px, ph] = [-half, 0.12 * top];
+    g.quadraticCurveTo(-half * 1.05, y - ph * 0.5, px, y - ph);
+    tips.forEach((a, i) => {
+      const next = tips[i + 1];
+      const [vx, vh] = next ? [(a.x + next.x) / 2, Math.min(a.h, next.h) * 0.62] : [half, 0.12 * top];
+      // Belly out from the dip, then draw up to a point.
+      g.bezierCurveTo(px + (a.x - px) * 0.1, y - mix(ph, a.h, 0.55), a.x - (a.x - px) * 0.12, y - a.h * 0.8, a.x, y - a.h);
+      g.bezierCurveTo(a.x + (vx - a.x) * 0.12, y - a.h * 0.8, vx - (vx - a.x) * 0.1, y - mix(vh, a.h, 0.55), vx, y - vh);
+      [px, ph] = [vx, vh];
+    });
+    g.quadraticCurveTo(half * 1.05, y - ph * 0.5, half * 0.75, y);
+    g.closePath();
+    g.fill();
     g.globalAlpha = 1;
   }
   bonds(at: { x: number; y: number }[], list: Shape['bonds'], alpha: number, scale: number) {
     const { g } = this;
     if (alpha <= 0) return;
-    g.globalAlpha = alpha;
+    g.globalAlpha = alpha * this.fade;
     g.strokeStyle = this.color('--stage-bond');
     g.lineWidth = 5 * scale;
     for (const { a, b, order } of list) {
@@ -171,8 +203,8 @@ function drawEnergy(p: Painter, t: number, share: number | null, inward: boolean
   // With no reaction energy, any light is one modest size and there are no rings.
   const reach = 40 + 400 * Math.sqrt(share ?? 0.06);
   for (const e of effects) {
-    if (e.kind !== 'light') continue;
-    p.glow(0, 0, reach * 1.25, e.colors[0], 0.85 * swell * e.strength);
+    if (e.kind !== 'light' && e.kind !== 'flame') continue;
+    p.glow(0, 0, reach * 1.25, e.colors[0], (e.kind === 'flame' ? 0.4 : 0.85) * swell * e.strength);
     const n = Math.round(20 + 130 * Math.sqrt(share ?? 0.06));
     for (let i = 0; i < n; i++) {
       const v = clamp(u * 1.5 - scatter(i + 500) * 0.5);
@@ -185,6 +217,32 @@ function drawEnergy(p: Painter, t: number, share: number | null, inward: boolean
   for (let k = 0; k < 3; k++) {
     const v = clamp(u * 1.6 - k * 0.3);
     if (v > 0 && v < 1) p.ring(0, 0, 20 + (reach - 20) * (inward ? 1 - v : v), Math.sin(Math.PI * v) * 0.9, '--stage-energy', 3);
+  }
+}
+
+/** When anything described happening is on the picture. */
+const EVENT = { from: 0.36, to: 0.8 };
+
+/** Tongues of flame rising through the middle, in the color the source gives. Drawn behind the atoms. */
+function drawFlames(p: Painter, t: number, share: number | null, effects: Effect[]) {
+  const on = during(t, EVENT.from, 0.46) * (1 - during(t, 0.68, EVENT.to));
+  if (on <= 0) return;
+  for (const e of effects) {
+    if (e.kind !== 'flame') continue;
+    const size = 0.8 + 0.3 * Math.sqrt(share ?? 0.06);
+    p.g.globalCompositeOperation = 'lighter';
+    // One flame inside another, each with its own flickering tips.
+    for (const [layer, count, wide, tall, alpha] of [[0, 6, 225, 300, 0.34], [1, 5, 165, 215, 0.46], [2, 4, 105, 130, 0.65]] as const) {
+      const tips = Array.from({ length: count }, (_, i) => {
+        const seed = scatter(i + layer * 20) * TAU;
+        const beat = t * SECONDS * (3.5 + scatter(i + 40 + layer * 9) * 3);
+        const across = (2 * (i + 0.5)) / count - 1;
+        const flicker = 0.78 + 0.16 * Math.sin(beat + seed) + 0.08 * Math.sin(beat * 1.9 + i);
+        return { x: (across * wide + Math.sin(beat * 0.6 + seed) * 10) * size, h: tall * size * (0.35 + 0.65 * on) * flicker * (1 - 0.6 * across * across) };
+      });
+      p.flame(tips, wide * size, 192, e.colors[layer === 1 ? 1 : 0], on * e.strength * alpha);
+    }
+    p.g.globalCompositeOperation = 'source-over';
   }
 }
 
@@ -268,6 +326,12 @@ function drawIonic(p: Painter, t: number, plan: Ionic, alpha: number) {
       }
     });
   });
+  // The outer shell that is left, or filled, lights up as the last electron lands.
+  const full = during(t, 0.44, 0.5) * (1 - during(t, 0.6, 0.68));
+  plan.atoms.forEach((a, i) => {
+    const s = a.shells.length - (givers.has(i) ? 2 : 1);
+    if (s >= 0) p.ring(xOf(i), 0, shellRadius(s), alpha * full, '--stage-electron', 3);
+  });
   const out = plan.atoms.map(() => 0);
   const into = plan.atoms.map((a) => a.shells.at(-1)!);
   plan.transfers.forEach((x, j) => {
@@ -309,7 +373,58 @@ function drawLattice(p: Painter, t: number, metal: string, other: string) {
     });
 }
 
-function drawSwap(p: Painter, t: number, plan: StagePlan, single: boolean) {
+/** Hydrogen atoms moving in on one atom, close up, until each pair of electrons is shared. */
+function drawCovalent(p: Painter, t: number, plan: Covalent) {
+  const outer = plan.center.shells.length - 1;
+  const R = shellRadius(outer);
+  const near = R + shellRadius(0) - 16; // the shells overlap where the pair is shared
+  const zoom = Math.min(1.45, (WORLD.h / 2 - 12) / (near + shellRadius(0)));
+  const come = during(t, 0.29, 0.46);
+  const joined = during(t, 0.44, 0.5);
+  const places = plan.hydrogens + plan.lonePairs;
+  const angle = (i: number) => (plan.hydrogens === 1 ? 0 : -Math.PI / 2) + (TAU * i) / places;
+  p.g.save();
+  p.g.scale(zoom, zoom);
+  plan.center.shells.forEach((n, s) => {
+    p.ring(0, 0, shellRadius(s), 1);
+    if (s === outer) return;
+    for (let k = 0; k < n; k++) {
+      const e = onShell(0, s, k, n, t);
+      p.dot(e.x, e.y, 4.5, '--stage-electron');
+    }
+  });
+  p.ring(0, 0, R, joined, '--stage-electron', 3);
+  const on = (a: number, r: number, x = 0, y = 0) => ({ x: x + r * Math.cos(a), y: y + r * Math.sin(a) });
+  for (let i = 0; i < places; i++) {
+    const a = angle(i);
+    if (i >= plan.hydrogens) {
+      for (const off of [-0.16, 0.16]) {
+        const e = on(a + off, R);
+        p.dot(e.x, e.y, 5, '--stage-electron');
+      }
+      continue;
+    }
+    const h = on(a, mix(near + 150, near, come));
+    p.ring(h.x, h.y, shellRadius(0), 1);
+    p.ring(h.x, h.y, shellRadius(0), joined, '--stage-electron', 3);
+    // Its electron comes round to the near side, beside the one waiting there.
+    const pair = R - 8;
+    const spot = Math.atan2(8, pair);
+    const [mine, landing] = [on(a - spot, pair), on(a + spot, pair)];
+    const riding = on(a + Math.PI - (1 - come) * 2.2, shellRadius(0), h.x, h.y);
+    const beside = during(t, 0.4, 0.46);
+    const theirs = { x: mix(riding.x, landing.x, beside), y: mix(riding.y, landing.y, beside) };
+    const mid = on(a, pair);
+    p.glow(mid.x, mid.y, 34, '--stage-electron', joined * 0.55);
+    p.dot(mine.x, mine.y, 5.5, '--stage-electron');
+    p.dot(theirs.x, theirs.y, 5.5, '--stage-electron');
+    p.ball(h.x, h.y, 14, 'H');
+  }
+  p.ball(0, 0, 21, plan.center.symbol);
+  p.g.restore();
+}
+
+function drawSwap(p: Painter, t: number, plan: StagePlan, single: boolean, shared: SharedElectron[] | null) {
   const enter = 1 - during(t, 0, 0.22);
   const go = during(t, 0.3, 0.62);
   const shake = during(t, 0.22, 0.34) * (1 - during(t, 0.58, 0.7));
@@ -328,6 +443,33 @@ function drawSwap(p: Painter, t: number, plan: StagePlan, single: boolean) {
   at.map((a, i) => ({ ...a, z: mix(plan.start[i]!.z, plan.end[i]!.z, go), symbol: plan.start[i]!.symbol }))
     .sort((a, b) => a.z - b.z)
     .forEach((a) => p.ball(a.x, a.y, ballRadius(a.symbol) * plan.scale, a.symbol));
+  if (!shared) return;
+  // Each shared electron leaves its old pair, rides on its own atom, and pairs up again.
+  const apart = during(t, 0.26, 0.38);
+  const pairing = during(t, 0.54, 0.66);
+  const r = Math.max(3, 5 * plan.scale);
+  for (const s of shared) {
+    const me = at[s.atom]!;
+    const turn = (TAU * s.k) / s.of + s.atom * 1.7 + t * SECONDS * 0.5;
+    const rim = ballRadius(plan.start[s.atom]!.symbol) * plan.scale + r;
+    let e = { x: me.x + rim * Math.cos(turn), y: me.y + rim * Math.sin(turn) };
+    const inBond = (bonds: Shape['bonds'], { bond, pair }: SharedElectron['end']) => {
+      const b = bonds[bond]!;
+      const [from, to] = [at[b.a]!, at[b.b]!];
+      const len = Math.hypot(to.x - from.x, to.y - from.y) || 1;
+      const [ux, uy] = [(to.x - from.x) / len, (to.y - from.y) / len];
+      // The middle of the gap between the two balls, not between their centres.
+      const [ra, rb] = [b.a, b.b].map((i) => ballRadius(plan.start[i!]!.symbol) * plan.scale) as [number, number];
+      const mid = (len + ra - rb) / 2 + (s.atom === b.a ? -1 : 1) * r * 1.05;
+      const off = (pair - (b.order - 1) / 2) * 10 * plan.scale * (b.order > 1 ? 1.5 : 1);
+      return { x: from.x + ux * mid - uy * off, y: from.y + uy * mid + ux * off };
+    };
+    const go2 = (to: { x: number; y: number }, u: number) => (e = { x: mix(e.x, to.x, u), y: mix(e.y, to.y, u) });
+    if (s.start && apart < 1) go2(inBond(plan.startBonds, s.start), 1 - apart);
+    if (pairing > 0) go2(inBond(plan.endBonds, s.end), pairing);
+    p.glow(e.x, e.y, r * 3.5, '--stage-electron', 0.5 * during(t, 0.6, 0.66) * (1 - during(t, 0.7, 0.78)));
+    p.dot(e.x, e.y, r, '--stage-electron');
+  }
 }
 
 /** Two substances meet, touch and part, unchanged. */
@@ -398,6 +540,8 @@ export interface StageOptions {
   photo?: Photo;
   /** The crystal pattern of the product has a verified statement. */
   lattice: boolean;
+  /** Cards laid out around the picture, told the time (0 to 1) whenever it changes. */
+  summary?: { cards: HTMLElement[]; at: (t: number) => void };
 }
 
 export async function reactionStage(r: Reaction, o: StageOptions): Promise<HTMLElement | null> {
@@ -434,11 +578,14 @@ export async function reactionStage(r: Reaction, o: StageOptions): Promise<HTMLE
     const inward = energy !== null && (isRange(energy) ? energy.min : energy) > 0;
     const share = size === null ? null : size / o.energyMax;
 
+    /** A second sentence about the bond, for when it has formed. */
+    let then: Fact | undefined;
     if (o.bond?.kind === 'ionic') {
       const plan = o.bond;
       const metal = plan.atoms[plan.transfers[0]!.from]!.symbol;
       const other = plan.atoms[plan.transfers[0]!.to]!.symbol;
       draw = (p, t) => {
+        drawFlames(p, t, share, effects);
         drawEnergy(p, t, share, inward, effects);
         drawIonic(p, t, plan, o.lattice ? 1 - during(t, 0.64, 0.72) : 1);
         if (o.lattice && t > 0.64) drawLattice(p, t, metal, other);
@@ -447,24 +594,43 @@ export async function reactionStage(r: Reaction, o: StageOptions): Promise<HTMLE
       captions.push({ at: 0, nodes: () => [`Close up: ${count(metal)} ${metal} and ${count(other)} ${other}, with the electrons in their shells.`] });
       const why = r.bonding?.why[0];
       if (why && isRenderable(why)) captions.push({ at: 0.24, nodes: () => said(why) });
+      then = r.bonding?.why[1];
     } else {
       const plan = planStage(from, to);
       if (!plan) return null;
       clusters = [...from, ...to].some((s) => !s.shape.fromModel && s.shape.atoms.length > 1);
+      // Shared pairs are drawn only where the bond is checked as covalent.
+      const covalent = r.bonding?.type && isRenderable(r.bonding.type) && r.bonding.type.value === 'covalent';
+      const valences = new Map<string, number | undefined>();
+      if (covalent) for (const s of new Set(plan.start.map((a) => a.symbol))) valences.set(s, (await o.info(s))?.valence);
+      const shared = covalent ? planSharing(plan, (s) => valences.get(s)) : null;
+      const near = o.bond?.kind === 'covalent' ? o.bond : null;
       draw = (p, t) => {
+        drawFlames(p, t, share, effects);
         drawEnergy(p, t, share, inward, effects);
-        drawSwap(p, t, plan, from.length === 1);
+        const close = near ? during(t, 0.23, 0.29) * (1 - during(t, 0.6, 0.67)) : 0;
+        p.fade = 1 - close;
+        if (close < 1) drawSwap(p, t, plan, from.length === 1, shared);
+        p.fade = close;
+        if (near && close > 0) drawCovalent(p, t, near);
+        p.fade = 1;
         drawMatter(p, t, effects);
       };
       const terms = (r.reactants ?? []).map((s) => ({ coefficient: s.coefficient, composition: parseFormula(String(data.compounds.get(s.substance)!.formula.value))! }));
       const totals = Object.entries(atomTotals(terms)).map(([s, n]) => `${n} ${s}`);
       const counted = totals.length > 1 ? `${totals.slice(0, -1).join(', ')} and ${totals.at(-1)}` : totals[0]!;
       captions.push({ at: 0, nodes: () => ['Start with ', ...amounts(r.reactants, data), '.'] });
-      captions.push({ at: 0.24, nodes: () => [`The atoms change partners. Count them: ${counted}, before and after.`] });
+      const why = shared ? r.bonding!.why[0] : undefined;
+      const sharing = why && isRenderable(why) ? why : undefined;
+      if (shared) then = r.bonding!.why[1];
+      const opening = near ? `Close up: ${near.hydrogens} H and 1 ${near.center.symbol}, with the electrons in their shells. ` : `The atoms change partners. Count them: ${counted}, before and after. `;
+      captions.push({ at: 0.24, nodes: () => [opening, ...(sharing ? said(sharing) : [])] });
     }
+    const second = then && isRenderable(then) ? then : undefined;
+    if (second) captions.push({ at: 0.44, nodes: () => said(second) });
     if (statement || (h && size !== null)) {
       captions.push({
-        at: 0.47,
+        at: second ? 0.56 : 0.47,
         nodes: () => {
           const out: (Node | string)[] = statement ? said(statement) : [];
           if (h && energy !== null) {
@@ -476,7 +642,7 @@ export async function reactionStage(r: Reaction, o: StageOptions): Promise<HTMLE
       });
     }
     const made = r.summary[0];
-    if (o.lattice) captions.push({ at: 0.68, nodes: () => [CONCEPTS.saltLattice.text, ' ', citation(CONCEPTS.saltLattice.url)] });
+    if (o.lattice) captions.push({ at: 0.7, nodes: () => [CONCEPTS.saltLattice.text, ' ', citation(CONCEPTS.saltLattice.url)] });
     if (made && isRenderable(made)) captions.push({ at: o.lattice ? 0.9 : 0.76, nodes: () => said(made) });
   }
   return player(r, o, captions, draw, clusters);
@@ -498,6 +664,14 @@ function player(r: Reaction, o: StageOptions, captions: Caption[], draw: (p: Pai
     photo.alt = '';
     view.append(photo);
   }
+  // What a source says is happening is also named, so it isn't left to a color.
+  const { effects } = effectsFor(r);
+  const event = el('p', 'stage-event');
+  if (effects.length) {
+    if (effects.some((e) => e.kind === 'flame')) event.append(icon('flame', 20));
+    event.append(effects.map((e) => e.label).join(', '));
+    view.append(event);
+  }
   const bar = el('div', 'stage-bar');
   const button = el('button', 'stage-play', 'Play');
   button.type = 'button';
@@ -510,12 +684,14 @@ function player(r: Reaction, o: StageOptions, captions: Caption[], draw: (p: Pai
   bar.append(button, slider);
   const caption = el('p', 'stage-caption');
   const energyShown = r.energy?.enthalpy && isRenderable(r.energy.enthalpy);
-  const lit = effectsFor(r).effects.some((e) => e.kind === 'light');
+  const lit = effects.filter((e) => e.kind === 'light' || e.kind === 'flame');
   const notes = ['Drag the picture to run it forward or back. The paths, sizes and distances are simplified.'];
   if (energyShown) notes.push('The rings show energy moving, and their area follows the reaction energy.');
-  else if (lit) notes.push('There is no reaction energy for this one, so its light is not to scale.');
+  else if (lit.length) notes.push('There is no reaction energy for this one, so its light is not to scale.');
+  if (lit.some((e) => e.colorUnknown)) notes.push('The source doesn’t give the color of the light, so it is drawn in a plain one.');
   if (clusters) notes.push('Touching atoms with no line between them are only grouped as in the formula.');
-  root.append(view, bar, caption, el('figcaption', 'stage-note', notes.join(' ')));
+  if (o.summary) root.classList.add('with-cards');
+  root.append(view, bar, ...(o.summary?.cards ?? []), caption, el('figcaption', 'stage-note', notes.join(' ')));
 
   const painter = new Painter(canvas);
   const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -532,7 +708,9 @@ function player(r: Reaction, o: StageOptions, captions: Caption[], draw: (p: Pai
     painter.clear();
     draw(painter, t);
     if (photo) photo.style.opacity = String(during(t, 0.88, 0.97));
+    event.style.opacity = String(during(t, EVENT.from, 0.42) * (1 - during(t, 0.74, EVENT.to)));
     slider.value = String(Math.round(t * 1000));
+    o.summary?.at(t);
     const label = playing ? 'Pause' : t >= 1 ? 'Play again' : 'Play';
     if (button.textContent !== label) button.textContent = label;
     let i = 0;
@@ -543,7 +721,7 @@ function player(r: Reaction, o: StageOptions, captions: Caption[], draw: (p: Pai
       shown = i;
       caption.replaceChildren(...(captions[i]?.nodes() ?? []));
       if (photo && i === captions.length - 1) {
-        caption.append(' ', el('span', 'note', o.photo!.credit), ' ', citation(o.photo!.sourceUrl));
+        caption.append(' ', el('span', 'note', `Photo: ${o.photo!.endsStage}. ${o.photo!.credit}`), ' ', citation(o.photo!.sourceUrl));
       }
     }
     if (t >= 0.995 && !ended) {
